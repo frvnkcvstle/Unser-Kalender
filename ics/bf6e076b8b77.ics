@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bf6e076b8b77@unsere-unternehmungen
+DTSTAMP:20261217T235226Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Mädchen Klamotte - Der Mädelsflohmarkt @Paunsdorf Center Leipzig
+LOCATION:Mädchen Klamotte - Höfges Event Group GmbH (überdacht)\, Leip
+ zig
+DESCRIPTION:https://www.marktcom.de/veranstaltung/maedchen-klamotte-der-m
+ aedelsflohmarkt-paunsdorf-center-leipzig-in-04329-leipzig-ost
+URL:https://www.marktcom.de/veranstaltung/maedchen-klamotte-der-maedelsfl
+ ohmarkt-paunsdorf-center-leipzig-in-04329-leipzig-ost
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
