@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Unsere Unternehmungen</title>
+<meta name="description" content="Märkte, Feste, Ausstellungen und Shows in Leipzig und 100 km Umkreis – jeden Tag frisch.">
+<meta name="theme-color" content="#1f4fd8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Wir zwei">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1 id="apptitle">Unsere Unternehmungen</h1>
+    <p id="upd">Märkte, Feste und Kultur · Leipzig + 100 km</p>
+    <div class="tabs" role="tablist">
+      <button role="tab" id="t-find" aria-selected="true">Entdecken</button>
+      <button role="tab" id="t-plan" aria-selected="false">Unsere Pläne<b id="pcount" hidden>0</b></button>
+    </div>
+  </div>
+</header>
+
+<div id="v-find">
+  <section class="wrap filters">
+    <div class="chips quick" id="quick">
+      <button data-q="today">Heute</button>
+      <button data-q="tomorrow">Morgen</button>
+      <button data-q="weekend">Wochenende</button>
+      <button data-q="week">7 Tage</button>
+    </div>
+    <div class="chips" id="cats"></div>
+    <label class="km">Umkreis <input type="range" id="km" min="5" max="100" step="5" value="100"><b id="kmv">100 km</b></label>
+  </section>
+
+  <main class="wrap main">
+    <section class="cal">
+      <div class="mhead">
+        <button id="prev" aria-label="Vorheriger Monat">‹</button>
+        <h2 id="mname"></h2>
+        <button id="next" aria-label="Nächster Monat">›</button>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="legend">Gelb = Angebote, ♥ = gemerkt. Tag antippen für die Liste.</p>
+    </section>
+    <section class="list">
+      <h2 id="ltitle"></h2>
+      <p class="sub" id="lsub"></p>
+      <div id="items"></div>
+      <p class="src">Quellen: <a href="https://rausgegangen.de/leipzig/">rausgegangen.de</a> und <a href="https://www.marktcom.de/">marktcom.de</a>. Angaben ohne Gewähr – bitte beim Veranstalter prüfen.</p>
+    </section>
+  </main>
+</div>
+
+<div id="v-plan" hidden>
+  <section class="wrap plan">
+    <div>
+      <h2>Unsere Pläne</h2>
+      <p class="hint">Alles mit ♥ und eure eigenen Ideen. Mit ↗ schickt ihr euch einen Termin gegenseitig.</p>
+      <div id="plans"></div>
+    </div>
+    <form id="own">
+      <h3>Eigene Idee eintragen</h3>
+      <label>Was?<input id="o-title" required placeholder="z. B. Schlittschuhlaufen"></label>
+      <div class="row2">
+        <label>Datum<input id="o-d" type="date" required></label>
+        <label>Uhrzeit<input id="o-t" type="time"></label>
+      </div>
+      <label>Wo?<input id="o-venue" placeholder="Ort"></label>
+      <label>Notiz<textarea id="o-note" rows="2" placeholder="optional"></textarea></label>
+      <button type="submit">Zu unseren Plänen</button>
+    </form>
+  </section>
+</div>
+
+<div class="greet" id="greet" hidden role="dialog" aria-modal="true" aria-labelledby="g-h">
+  <div class="gcard">
+    <div class="gheart" aria-hidden="true">♥</div>
+    <h2 id="g-h"></h2>
+    <p id="g-t"></p>
+    <p class="gfrom" id="g-f"></p>
+    <button id="g-ok">Los geht’s</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
