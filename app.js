@@ -38,13 +38,11 @@ function evRow(e,{showDate=false}={}){
   const sub=showDate?(e.t?esc(e.t):'ganztags'):(e.km?esc(e.km)+' km':'Leipzig');
   return `<div class="ev" data-id="${esc(e.id)}">
     <div class="tm">${when}<small>${sub}</small></div>
-    <div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(e.title)}</a>`:esc(e.title)}</h3>
+    <div><h3>${esc(e.title)}</h3>
       <p><span class="tag ${esc(e.cat)}">${esc(LBL[e.cat]||e.cat)}</span>${where}${end}</p>
-      ${e.note?`<p class="note">${esc(e.note)}</p>`:''}</div>
+      ${e.note?`<p class="note">${esc(e.note)}</p>`:''}${e.desc?`<p class="teaser">${esc(e.desc)}</p>`:''}</div>
     <div class="acts">
       <button class="heart" data-act="like" aria-pressed="${liked}" aria-label="${liked?'Nicht mehr merken':'Merken'}">${liked?'♥':'♡'}</button>
-      <button data-act="ics" aria-label="In den Kalender">📅</button>
-      <button data-act="share" aria-label="Teilen">↗</button>
     </div></div>`;
 }
 function renderCats(){$('cats').innerHTML=CATS.map(c=>`<button data-c="${c}" aria-pressed="${st.cats.has(c)}">${LBL[c]}</button>`).join('')}
@@ -108,7 +106,7 @@ function ics(e){
   if(e.t){const[h,m]=e.t.split(':').map(Number);const s=parse(e.d);s.setHours(h,m);const en=new Date(s.getTime()+2*3600e3);const f=x=>`${ymd(iso(x))}T${f2(x.getHours())}${f2(x.getMinutes())}00`;ds=`DTSTART;TZID=Europe/Berlin:${f(s)}`;de=`DTEND;TZID=Europe/Berlin:${f(en)}`}
   else{ds=`DTSTART;VALUE=DATE:${ymd(e.d)}`;de=`DTEND;VALUE=DATE:${ymd(iso(add(parse(e.e||e.d),1)))}`}
   const stamp=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
-  const loc=[e.venue,e.city].filter(Boolean).join(', '),desc=[e.price,e.note,e.url].filter(Boolean).join('\n');
+  const loc=[e.venue,e.city].filter(Boolean).join(', '),desc=[e.desc,e.note,e.price,e.url].filter(Boolean).join('\n\n');
   return['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Unsere Unternehmungen//DE',
     'BEGIN:VTIMEZONE','TZID:Europe/Berlin','BEGIN:DAYLIGHT','TZOFFSETFROM:+0100','TZOFFSETTO:+0200','TZNAME:CEST','DTSTART:19700329T020000','RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU','END:DAYLIGHT','BEGIN:STANDARD','TZOFFSETFROM:+0200','TZOFFSETTO:+0100','TZNAME:CET','DTSTART:19701025T030000','RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU','END:STANDARD','END:VTIMEZONE',
     'BEGIN:VEVENT',`UID:${e.id}@unsere-unternehmungen`,`DTSTAMP:${stamp}`,ds,de,'SUMMARY:'+icsEsc(e.title),
@@ -131,16 +129,49 @@ async function share(e){
 
 /* ---------- interactions ---------- */
 const PICK=['id','d','e','t','title','venue','city','km','cat','price','url','note','src'];
-document.addEventListener('click',ev=>{
-  const b=ev.target.closest('[data-act]');if(!b)return;
-  const id=b.closest('.ev').dataset.id,e=PL.get(id)||EV.find(x=>x.id===id);if(!e)return;
-  const act=b.dataset.act;
-  if(act==='ics')return toCalendar(e);
-  if(act==='share')return share(e);
-  if(PL.has(id)){PL.delete(id);toast('Aus den Plänen entfernt')}
-  else{const p={};PICK.forEach(k=>{if(e[k]!==undefined)p[k]=e[k]});p.added=new Date().toISOString();PL.set(id,p);toast('♥ Zu euren Plänen hinzugefügt')}
+const find=id=>PL.get(id)||EV.find(x=>x.id===id);
+function toggleLike(e){
+  if(PL.has(e.id)){PL.delete(e.id);toast('Aus den Plänen entfernt')}
+  else{const p={};PICK.forEach(k=>{if(e[k]!==undefined)p[k]=e[k]});p.added=new Date().toISOString();PL.set(e.id,p);toast('♥ Zu euren Plänen hinzugefügt')}
   savePlans();all();
+}
+document.addEventListener('click',ev=>{
+  const row=ev.target.closest('.ev');if(!row)return;
+  const e=find(row.dataset.id);if(!e)return;
+  if(ev.target.closest('[data-act=like]'))return toggleLike(e);
+  openSheet(e);
 });
+
+/* ---------- Detail-Pop-up ---------- */
+let cur=null;
+function fillLike(){const on=cur&&PL.has(cur.id);const b=$('s-like');b.setAttribute('aria-pressed',on);b.innerHTML=on?'<span>♥</span>Gemerkt':'<span>♡</span>Merken'}
+function openSheet(e){
+  cur=e;
+  const d=parse(e.d);
+  const when=`${WD[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]} ${d.getFullYear()}`+(e.e?` – ${short(e.e)}${parse(e.e).getFullYear()}`:'')+(e.t?` · ${e.t} Uhr`:'');
+  const where=[e.venue,e.city&&e.city!=='Leipzig'?`${e.city}${e.km?' ('+e.km+' km)':''}`:''].filter(Boolean).join(', ');
+  $('s-cat').className='tag '+(e.cat||'');$('s-cat').textContent=LBL[e.cat]||e.cat||'';
+  $('s-title').textContent=e.title;
+  $('s-meta').innerHTML=[['Wann',when],['Wo',where],['Eintritt',e.price]].filter(x=>x[1]).map(([k,v])=>`<div><b>${k}:</b> ${esc(v)}</div>`).join('');
+  const txt=e.desc||e.note||'';
+  $('s-desc').textContent=txt||'Noch keine Beschreibung – mehr Infos auf der Veranstaltungsseite.';
+  $('s-desc').classList.toggle('none',!txt);
+  const u=safeUrl(e.url);$('s-link').hidden=!u;if(u)$('s-link').href=u;
+  fillLike();
+  $('sheet').hidden=false;$('sheetbg').hidden=false;
+  requestAnimationFrame(()=>{$('sheet').classList.add('on');$('sheetbg').classList.add('on')});
+}
+function closeSheet(){
+  $('sheet').classList.remove('on');$('sheetbg').classList.remove('on');
+  setTimeout(()=>{$('sheet').hidden=true;$('sheetbg').hidden=true},250);cur=null;
+}
+$('sheetbg').addEventListener('click',closeSheet);
+$('s-close').addEventListener('click',closeSheet);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)closeSheet()});
+$('s-like').addEventListener('click',()=>{if(cur){toggleLike(cur);fillLike()}});
+$('s-ics').addEventListener('click',()=>cur&&toCalendar(cur));
+$('s-share').addEventListener('click',()=>cur&&share(cur));
+{let y0=null;const sh=$('sheet');sh.addEventListener('touchstart',e=>{y0=sh.scrollTop<=0?e.touches[0].clientY:null},{passive:true});sh.addEventListener('touchend',e=>{if(y0!==null&&e.changedTouches[0].clientY-y0>80)closeSheet();y0=null},{passive:true})}
 $('quick').addEventListener('click',e=>{const b=e.target.closest('button');if(b)quick(b.dataset.q)});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;st.cats.has(c)?st.cats.delete(c):st.cats.add(c);if(!st.cats.size)st.cats.add(c);savePrefs();renderCats();renderGrid();renderList()});
 $('km').addEventListener('input',e=>{st.km=+e.target.value;$('kmv').textContent=st.km+' km';savePrefs();renderGrid();renderList()});

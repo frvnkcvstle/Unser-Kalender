@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Unsere Unternehmungen</title>
 <meta name="description" content="Märkte, Feste, Ausstellungen und Shows in Leipzig und 100 km Umkreis – jeden Tag frisch.">
-<meta name="theme-color" content="#1f4fd8">
+<meta name="theme-color" content="#efe6d6">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Wir zwei">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -91,6 +91,22 @@
     <p class="gfrom" id="g-f"></p>
     <button id="g-ok">Los geht’s</button>
   </div>
+</div>
+
+<div class="sheetbg" id="sheetbg" hidden></div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="s-title">
+  <div class="grab"></div>
+  <button class="sclose" id="s-close" aria-label="Schließen">×</button>
+  <span class="tag" id="s-cat"></span>
+  <h2 id="s-title"></h2>
+  <div class="meta" id="s-meta"></div>
+  <p class="sdesc" id="s-desc"></p>
+  <div class="sbtns">
+    <button class="heart" id="s-like" aria-pressed="false"><span>♡</span>Merken</button>
+    <button id="s-ics"><span>📅</span>Kalender</button>
+    <button id="s-share"><span>↗</span>Teilen</button>
+  </div>
+  <a class="slink" id="s-link" target="_blank" rel="noopener">Zur Veranstaltungsseite</a>
 </div>
 
 <div class="toast" id="toast" role="status"></div>

@@ -257,6 +257,226 @@ def scrape_marktcom(session):
     return merged
 
 
+# ---------------------------------------------------------------- leipzig.de
+LZ_BASE = "https://www.leipzig.de"
+LZ_PAGES = ["/kultur-und-freizeit/veranstaltungen",
+            f"/kultur-und-freizeit/veranstaltungen/hoehepunkte-{TODAY.year}",
+            f"/kultur-und-freizeit/veranstaltungen/hoehepunkte-{TODAY.year + 1}",
+            "/kultur-und-freizeit/veranstaltungen/termine-heute",
+            "/kultur-und-freizeit/veranstaltungen/termine-dieses-wochenende"]
+LZ_SEARCH = "/searchresults?mksearch[submitted]=1"
+LZ_SEARCH_DAYS = 10
+LZ_ICONS = {"event", "location_on", "topic", "arrow_forward", "calendar_month", "schedule", "Uhr"}
+LZ_DATE = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})(?:\s*[–-]\s*(\d{2})\.(\d{2})\.(\d{4}))?(?:\s*·\s*(\d{1,2}:\d{2}))?(?:\s*[–-]\s*\d{1,2}:\d{2})?(?:\s*Uhr)?")
+LZ_SKIP_TOPIC = re.compile(r"senior|bürgerservice|verwaltung|beratung|gesprächsrunde|sprechstunde|sport|wirtschaft|wissenschaft|politik|stadtrat|kurs|workshop|selbsthilfe|gottesdienst", re.I)
+LZ_SKIP_TITLE = re.compile(r"wochenmarkt|ratsversammlung|sprechstunde|beratung|bürgerinfo|jobmesse|seniorentreff|selbsthilfe", re.I)
+
+
+def lz_category(topic, title):
+    t = (topic or "").lower()
+    if LZ_SKIP_TITLE.search(title) or (t and LZ_SKIP_TOPIC.search(t)):
+        return None
+    if re.search(r"markt|märkte|basar", t + " " + title, re.I):
+        return "Kreativ" if re.search(r"kunst|kreativ|handwerk|design|handmade", title, re.I) else ("Fest" if re.search(r"weihnachtsmarkt", title, re.I) else "Markt")
+    if re.search(r"fest|parade|umzug|circus|zirkus|eistraum|rundgang|lichterfest|feuerwerk|silvester", t + " " + title, re.I):
+        return "Fest"
+    if re.search(r"ausstellung|museum|führung|rundgang|galerie", t + " " + title, re.I):
+        return "Ausstellung"
+    if re.search(r"schauspiel|theater|bühne|kabarett|comedy|musical|oper|ballett|tanz|lesung|film|kino|varieté|puppen|show", t + " " + title, re.I):
+        return "Bühne"
+    if re.search(r"konzert|musik|chor|orchester", t, re.I) or CLASSIC.search(title):
+        return "Musik" if CLASSIC.search(title) else None
+    return None
+
+
+def parse_leipzigde(html):
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "html.parser")
+    out, nxt = [], None
+    for a in soup.select('a[href*="/eventsingle"]'):
+        h = a.find(["h2", "h3", "h4"])
+        title = (h.get_text(" ", strip=True) if h else "") or a.get_text(" ", strip=True)
+        box, txt = a, ""
+        for _ in range(5):
+            txt = " | ".join(lines_of(box))
+            if LZ_DATE.search(txt):
+                break
+            box = box.parent
+            if box is None:
+                break
+        m = LZ_DATE.search(txt)
+        if not m or not title:
+            continue
+        title = re.sub(r"\s*arrow_forward\s*$", "", title).strip()
+        d = dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        e = dt.date(int(m.group(6)), int(m.group(5)), int(m.group(4))) if m.group(4) else None
+        t = m.group(7) or ""
+        ls = [l for l in lines_of(box) if l not in LZ_ICONS and l != title]
+        topic = ""
+        if "topic" in lines_of(box):
+            li = lines_of(box)
+            i = li.index("topic")
+            topic = li[i + 1] if i + 1 < len(li) else ""
+        venue = ""
+        for l in ls:
+            if LZ_DATE.search(l):
+                rest = LZ_DATE.sub("", l).strip(" |·–-")
+                if rest:
+                    venue = rest
+                continue
+            if l != topic and not venue:
+                venue = l
+        cat = lz_category(topic, title)
+        if not cat:
+            continue
+        href = a.get("href", "")
+        url = href if href.startswith("http") else LZ_BASE + href
+        ev = {"d": d.isoformat(), "t": t, "title": title, "venue": venue, "city": "Leipzig", "km": 0, "cat": cat,
+              "price": "", "src": "leipzig.de", "url": url}
+        if e and e > d:
+            ev["e"] = e.isoformat()
+        out.append(ev)
+    for a in soup.find_all("a", href=True):
+        if "pointer" in a["href"] and "Mehr" in a.get_text(" ", strip=True):
+            nxt = a["href"] if a["href"].startswith("http") else LZ_BASE + a["href"]
+    return out, nxt
+
+
+def scrape_leipzigde(session):
+    found = {}
+    for p in LZ_PAGES:
+        try:
+            evs, _ = parse_leipzigde(get(session, LZ_BASE + p))
+        except Exception as e:
+            log(f"  übersprungen: {e}")
+            continue
+        for ev in evs:
+            found.setdefault((ev["title"], ev["d"]), ev)
+    url, limit = LZ_BASE + LZ_SEARCH, TODAY + dt.timedelta(days=LZ_SEARCH_DAYS)
+    for _ in range(80):
+        try:
+            evs, url = parse_leipzigde(get(session, url))
+        except Exception as e:
+            log(f"  Suche abgebrochen: {e}")
+            break
+        for ev in evs:
+            found.setdefault((ev["title"], ev["d"]), ev)
+        if not url or (evs and max(ev["d"] for ev in evs) > limit.isoformat()):
+            break
+    log(f"leipzig.de: {len(found)} Termine")
+    return list(found.values())
+
+
+# ---------------------------------------------------------------- Beschreibungen
+DESC_MAX_NEW = 250
+DESC_DAYS = 30
+GENERIC = re.compile(r"^(veranstaltungen|events?|tickets?|termine)\b|offizielle[ns]? (website|portal)|stadt leipzig – |flohmarkt- und trödelmarkttermine", re.I)
+
+
+def norm_title(t):
+    t = re.sub(r"\b(19|20)\d{2}(/\d{2,4})?\b", "", t.lower())
+    return re.sub(r"[^a-z0-9äöüß]", "", t)[:40]
+
+
+def clean_desc(s):
+    s = re.sub(r"\s+", " ", s or "").strip()
+    if len(s) < 40 or GENERIC.search(s):
+        return ""
+    if len(s) > 480:
+        cut = s[:480]
+        s = cut[:cut.rfind(". ") + 1] if ". " in cut[200:] else cut.rsplit(" ", 1)[0] + " …"
+    return s
+
+
+def extract_desc(html):
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "html.parser")
+    for sc in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(sc.string or "")
+        except Exception:
+            continue
+        for item in (data if isinstance(data, list) else data.get("@graph", [data])):
+            if isinstance(item, dict) and "Event" in str(item.get("@type", "")) and item.get("description"):
+                d = clean_desc(BeautifulSoup(item["description"], "html.parser").get_text(" "))
+                if d:
+                    return d
+    for sel in ('meta[property="og:description"]', 'meta[name="description"]'):
+        m = soup.select_one(sel)
+        if m and clean_desc(m.get("content")):
+            return clean_desc(m.get("content"))
+    main = soup.find("main") or soup
+    for p in main.find_all("p"):
+        d = clean_desc(p.get_text(" "))
+        if d and len(d) > 80:
+            return d
+    return ""
+
+
+def add_descriptions(session, events, old):
+    cache = {}
+    for e in old:
+        if e.get("desc"):
+            cache[norm_title(e["title"]) + "|" + (e.get("venue") or "")[:20]] = e["desc"]
+            cache.setdefault(norm_title(e["title"]), e["desc"])
+    todo = []
+    for e in events:
+        k = norm_title(e["title"]) + "|" + (e.get("venue") or "")[:20]
+        if k in cache or norm_title(e["title"]) in cache:
+            e["desc"] = cache.get(k) or cache[norm_title(e["title"])]
+        elif e.get("url") and e["d"] <= (TODAY + dt.timedelta(days=DESC_DAYS)).isoformat():
+            todo.append((e["d"], k, e))
+    todo.sort(key=lambda x: x[0])
+    fetched = 0
+    for _, k, e in todo:
+        if fetched >= DESC_MAX_NEW:
+            break
+        if k in cache:
+            e["desc"] = cache[k]
+            continue
+        try:
+            r = session.get(e["url"], headers=HEADERS, timeout=20)
+            fetched += 1
+            time.sleep(0.5)
+            if r.ok:
+                cache[k] = extract_desc(r.text)
+        except Exception:
+            cache[k] = ""
+        if cache.get(k):
+            e["desc"] = cache[k]
+    log(f"Beschreibungen: {fetched} Seiten neu abgerufen, {sum(1 for e in events if e.get('desc'))} Termine mit Text")
+
+
+def dedupe(events):
+    """Gleiche Veranstaltung aus mehreren Quellen nur einmal (leipzig.de > rausgegangen > marktcom)."""
+    prio = {"leipzig.de": 0, "rausgegangen": 1, "marktcom": 2}
+    best = {}
+    for e in sorted(events, key=lambda e: prio.get(e["src"], 9)):
+        k = (norm_title(e["title"]), e["d"])
+        if k in best:
+            b = best[k]
+            for f in ("price", "t", "desc"):
+                if not b.get(f) and e.get(f):
+                    b[f] = e[f]
+            continue
+        best[k] = e
+    ranges = {}
+    for e in best.values():
+        if e.get("e"):
+            ranges.setdefault(norm_title(e["title"]), []).append(e)
+    out = []
+    for e in best.values():
+        covering = [r for r in ranges.get(norm_title(e["title"]), []) if r is not e and r["d"] <= e["d"] <= r["e"]]
+        if not e.get("e") and covering:
+            r = covering[0]
+            for f in ("price", "desc"):
+                if not r.get(f) and e.get(f):
+                    r[f] = e[f]
+            continue
+        out.append(e)
+    return out
+
+
 # ---------------------------------------------------------------- output
 def ics_escape(s):
     return str(s or "").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
@@ -295,7 +515,7 @@ def ics_for(e):
         last = dt.date.fromisoformat(e.get("e") or e["d"]) + dt.timedelta(days=1)
         ds, de = f"DTSTART;VALUE=DATE:{d:%Y%m%d}", f"DTEND;VALUE=DATE:{last:%Y%m%d}"
     loc = ", ".join(x for x in (e.get("venue"), e.get("city")) if x)
-    desc = "\n".join(x for x in (e.get("price"), e.get("url")) if x)
+    desc = "\n\n".join(x for x in (e.get("desc"), e.get("price"), e.get("url")) if x)
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Unsere Unternehmungen//DE", "CALSCALE:GREGORIAN", *VTZ,
              "BEGIN:VEVENT", f"UID:{e['id']}@unsere-unternehmungen", f"DTSTAMP:{dt.datetime.now(dt.timezone.utc):%Y%m%dT%H%M%SZ}",
              ds, de, fold("SUMMARY:" + ics_escape(e["title"]))]
@@ -333,14 +553,14 @@ def main():
     if not offline:
         import requests
         s = requests.Session()
-        for name, fn in (("marktcom", scrape_marktcom), ("rausgegangen", scrape_rausgegangen)):
+        for name, fn in (("marktcom", scrape_marktcom), ("rausgegangen", scrape_rausgegangen), ("leipzig.de", scrape_leipzigde)):
             try:
                 results[name] = fn(s)
             except Exception as e:
                 log(f"{name}: Fehler {e!r}")
                 results[name] = []
     events = []
-    for src in ("marktcom", "rausgegangen"):
+    for src in ("marktcom", "rausgegangen", "leipzig.de"):
         if results.get(src):
             events += results[src]
             notes.append(f"{src}: {len(results[src])} neu")
@@ -349,7 +569,14 @@ def main():
             events += kept
             if not offline:
                 notes.append(f"{src}: nicht erreichbar, {len(kept)} alte behalten")
-    events = finalize(events)
+    events = finalize(dedupe(events))
+    if not offline:
+        add_descriptions(s, events, old)
+    else:
+        keep = {(o.get("url"), o["d"]): o.get("desc") for o in old}
+        for e in events:
+            if keep.get((e.get("url"), e["d"])):
+                e["desc"] = keep[(e.get("url"), e["d"])]
     DATA.parent.mkdir(parents=True, exist_ok=True)
     DATA.write_text(json.dumps({"updated": NOW.isoformat(timespec="minutes"), "note": "; ".join(notes),
                                 "events": events}, ensure_ascii=False, indent=1), "utf-8")
