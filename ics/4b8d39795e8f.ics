@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4b8d39795e8f@unsere-unternehmungen
+DTSTAMP:20261218T134246Z
+DTSTART;TZID=Europe/Berlin:20261223T203000
+DTEND;TZID=Europe/Berlin:20261223T223000
+SUMMARY:Open Mic Tyson - Die Comedy Show
+LOCATION:Hebeda's\, Dresden
+DESCRIPTION:Dresden ist um eine Comedy Show reicher! Immer Mittwoch stell
+ en wir im Hebedas in ungezwungener Atmosphäre\, eure Lachmuskeln auf die
+  Probe. Seid dabei wie auf unserer Testbühne Neues entsteht. Vom kleinen
+  Schmunzler bis zum Riesen-Lacher. Hier seht ihr Stand Up-Comedy von der 
+ Pike auf. Die verschiedensten Künstler! Unser stets wechselndes Line-Up 
+ sorgt dafür\, dass es niemals langweilig wird. Alt\, Jung\, Groß\, Klei
+ n - hier geben sich Profis und Anfänger die Klinke in die Hand.\n\nfrei\
+ n\nhttps://rausgegangen.de/events/comedy-open-mic-tyson-25/
+URL:https://rausgegangen.de/events/comedy-open-mic-tyson-25/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

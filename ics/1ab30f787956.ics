@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1ab30f787956@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261227T140000
 DTEND;TZID=Europe/Berlin:20261227T160000
 SUMMARY:Südfriedhof – Kulturhistorische Führung
 LOCATION:Leipzig Details\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/suedfriedhof-kulturhistorische-fuehrung-20261227-1
+DESCRIPTION:Der 1886 geweihte Leipziger Südfriedhof gehört zu den grö
+ ßten und kunstgeschichtlich bedeutendsten europäischen Friedhöfen. Er 
+ ist mit seiner herausragenden Parkschöpfung\, mit etwa 500 bedeutenden K
+ unstwerken und dem größten europäischen Friedhofsbauwerk ein großes F
+ lächendenkmal. 560.000 Leipziger haben hier bisher ihre letzte Ruhe gefu
+ nden – darunter viele bedeutende Unternehmer\, Wissenschaftler\, Künst
+ ler und Architekten.\n\nhttps://www.leipzig.de/kultur-und-freizeit/verans
+ taltungen/eventsingle/event/suedfriedhof-kulturhistorische-fuehrung-20261
+ 227-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/suedfriedhof-kulturhistorische-fuehrung-20261227-1
 BEGIN:VALARM

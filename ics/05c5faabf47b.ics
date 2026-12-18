@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:05c5faabf47b@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261228T170000
 DTEND;TZID=Europe/Berlin:20261228T190000
 SUMMARY:Die Schneekönigin
 LOCATION:Theater der Jungen Welt\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/die-schneekoenigin-14
+DESCRIPTION:Im Auge von Kay hat sich ein Glassplitter festgesetzt und geh
+ t nicht mehr weg. Er trübt die Sicht und lässt aus dem Herz des Jungen 
+ einen Eisklumpen werden. Brrrr\, die Welt wird kalt und Kay zum Kotzbrock
+ en. Bäh\, Rosen! Bäh\, nette Menschen! Sogar zu seiner allerliebsten Fr
+ eundin Gerda wird Kay schrecklich fies. Als er eines Tages mit dem Schlit
+ ten auszieht und nicht mehr zurückkommt\, trauert niemand mehr um ihn. A
+ ußer Gerda.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltunge
+ n/eventsingle/event/die-schneekoenigin-14
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/die-schneekoenigin-14
 BEGIN:VALARM

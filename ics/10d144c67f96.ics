@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:10d144c67f96@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261218T130000
 DTEND;TZID=Europe/Berlin:20261218T150000
 SUMMARY:"Tickle the twine" - Friederike von Hellermann
 LOCATION:Raw Lemon Gallery\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/tickle-the-twine-fried
- erike-von-hellermann-8/
+DESCRIPTION:Tickle the Twine Friederike von Hellermann @friederike_von_he
+ llermann Eröffnung: 13. November 2026\, 19 Uhr Friederike von Hellermann
+  bewegt sich zwischen Druckgrafik\, Künstlerbüchern und räumlichen Ins
+ tallationen. Dabei dienen ihr Literatur\, Sprache und wissenschaftliche P
+ hänomene als Bezugspunkte. Mit ihrer ganz eigenen Pochoir-Technik schaff
+ t sie präzise\, vielschichtige Kompositionen\, in denen Farbe\, Form und
+  Text in einen lebendigen\, spannungsvollen Dialog treten.\n\nfrei\n\nhtt
+ ps://rausgegangen.de/events/tickle-the-twine-friederike-von-hellermann-8/
 URL:https://rausgegangen.de/events/tickle-the-twine-friederike-von-heller
  mann-8/
 BEGIN:VALARM

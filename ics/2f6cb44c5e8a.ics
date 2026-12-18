@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2f6cb44c5e8a@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:KÖRPERWELTEN der Tiere | Chemnitz | Zeitfensterticket
 LOCATION:Markthalle\, Chemnitz
-DESCRIPTION:14\,00–16\,00 €\n\nhttps://rausgegangen.de/events/korperw
- elten-der-tiere-chemnitz-zeitfensterticket-99/
+DESCRIPTION:KÖRPERWELTEN der Tiere: Ab 24. Juli 26Die KÖRPERWELTEN de
+ r Tiere geben den Blick frei auf das geheimnisvolle Innenleben – ohne F
+ edern\, Fell und Haut. Auf einer unvergesslichen Expedition treffen die B
+ esucher auf über 100 Exponate – von der winzigen Maus bis zur 6 Meter
+  hohen Giraffe.So ist die Ausstellung eine abenteuerliche Reise durch das
+  tierische Innere und zeigt im wahrsten Sinne unverhüllt\, was Tiere le
+ ben und atmen\, laufen und schwimmen\, fliegen und fühlen …\n\n14\,00
+ –16\,00 €\n\nhttps://rausgegangen.de/events/korperwelten-der-tiere-ch
+ emnitz-zeitfensterticket-99/
 URL:https://rausgegangen.de/events/korperwelten-der-tiere-chemnitz-zeitfe
  nsterticket-99/
 BEGIN:VALARM

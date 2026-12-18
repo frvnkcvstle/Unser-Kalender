@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d2aa012c0a05@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261219T140000
 DTEND;TZID=Europe/Berlin:20261219T160000
 SUMMARY:WINTERTRAUM AM PARKSCHLOSS LEIPZIG
 LOCATION:Parkschloss Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/wintertraum-am-parksch
- loss-leipzig-6/
+DESCRIPTION:WINTERTRAUM AM PARKSCHLOSS LEIPZIG Eintritt frei · 1.-4. Adv
+ entswochenende immer SA & SO ab 14:00 Uhr Termine: • 28./29. November 
+ • 5./6. Dezember • 12./13. Dezember • 19./20. Dezember Taucht ein i
+ n unseren stimmungsvollen Wintertraum – mit warmem Lichterglanz\, weihn
+ achtlicher Musik und duftenden Leckereien im historischen Parkschloss Lei
+ pzig.\n\nfrei\n\nhttps://rausgegangen.de/events/wintertraum-am-parkschlos
+ s-leipzig-6/
 URL:https://rausgegangen.de/events/wintertraum-am-parkschloss-leipzig-6/
 BEGIN:VALARM
 ACTION:DISPLAY

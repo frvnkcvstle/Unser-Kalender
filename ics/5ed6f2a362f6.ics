@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5ed6f2a362f6@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261219T120000
 DTEND;TZID=Europe/Berlin:20261219T140000
 SUMMARY:Christmas Market - fashion and fancy stuff
 LOCATION:Lookbook Store\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/christmas-market-fashi
- on-and-fancy-stuff-1/
+DESCRIPTION:Wir haben was ganz neues für euch in der Weihnachtszeit 💫
+  Am 05.12. und 19.12. findet jeweils von 12 bis 21 Uhr direkt im Westwerk
+  (Passage Lookbook Store) unser Fashion and Fancy Stuff Christmasmarket s
+ tatt. Hier findet ihr besondere handgemachte Artikel und könnt gemütlic
+ h mit einem Glühwein aus der Kokille durch Fashion\, Accessoires\, Schmu
+ ck und vieles mehr stöbern.\n\nfrei\n\nhttps://rausgegangen.de/events/ch
+ ristmas-market-fashion-and-fancy-stuff-1/
 URL:https://rausgegangen.de/events/christmas-market-fashion-and-fancy-stu
  ff-1/
 BEGIN:VALARM

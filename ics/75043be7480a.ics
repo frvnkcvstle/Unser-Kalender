@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:75043be7480a@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261221T100000
 DTEND;TZID=Europe/Berlin:20261221T120000
 SUMMARY:Emil und die Detektive [8 plus]
 LOCATION:Theater der Jungen Welt\, Leipzig
-DESCRIPTION:6\,00–37\,00 €\n\nhttps://rausgegangen.de/events/emil-und
- -die-detektive-8-plus-9/
+DESCRIPTION:Von Erich Kästner | In einer Bearbeitung von Julia Brettschn
+ eider [8 plus] Emil Tischbein fährt zum ersten Mal allein nach Berlin. M
+ it dem Zug. Und im Gepäck ein kleines Vermögen von 250 Euro für seine 
+ Oma. Vorsichtshalber sind die Scheine mit einer Sicherheitsnadel am Anzug
+  befestigt. Doch das Unglück passiert. Emil schläft während der Zugfah
+ rt ein und das ganze Geld ist weg.\n\n6\,00–37\,00 €\n\nhttps://rausg
+ egangen.de/events/emil-und-die-detektive-8-plus-9/
 URL:https://rausgegangen.de/events/emil-und-die-detektive-8-plus-9/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8b2b9f3766b0@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:Traditionelles Weihnachtsliedersingen
 LOCATION:Peterskirche Leipzig\, Leipzig
-DESCRIPTION:18\,00 €\n\nhttps://rausgegangen.de/events/traditionelles-w
- eihnachtsliedersingen-1/
+DESCRIPTION:Der Mädchen- und Frauenchor der Schola Cantorum Leipzig geh
+ ört zu den renommierten Chören seiner Kategorie. Die beiden Chöre k
+ önnen auf zahlreiche Konzerte\, internationale und nationale Wettbewerb
+ e sowie CD- und Fernsehaufnahmen zurückblicken. Derzeit singen hier ca.
+  60 Mitglieder im Alter von zwölf Jahren bis ins Erwachsenenalter.\n\n1
+ 8\,00 €\n\nhttps://rausgegangen.de/events/traditionelles-weihnachtslied
+ ersingen-1/
 URL:https://rausgegangen.de/events/traditionelles-weihnachtsliedersingen-
  1/
 BEGIN:VALARM

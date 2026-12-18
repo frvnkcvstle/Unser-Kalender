@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0de75ddd87c4@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Dauerausstellung: 5.000 Jahre Mediengeschichte kostenfrei erleben
 LOCATION:Deutsches Buch- und Schriftmuseum\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/zeichen-bucher-netze-5
- 000-jahre-mediengeschichte-492/
+DESCRIPTION:Die Dauerausstellung des Deutschen Buch- und Schriftmuseums d
+ er Deutschen Nationalbibliothek\, „Zeichen – Bücher – Netze: von d
+ er Keilschrift zum Binärcode“\, erzählt entlang der drei Medien-Innov
+ ationen Schrift\, Buchdruck und digitale Netze eine kurze Mediengeschicht
+ e der Menschheit.\n\nfrei\n\nhttps://rausgegangen.de/events/zeichen-buche
+ r-netze-5000-jahre-mediengeschichte-492/
 URL:https://rausgegangen.de/events/zeichen-bucher-netze-5000-jahre-medien
  geschichte-492/
 BEGIN:VALARM

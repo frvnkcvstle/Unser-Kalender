@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f9740c7d2562@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261229T100000
 DTEND;TZID=Europe/Berlin:20261229T120000
 SUMMARY:Der Kleine Prinz auf Reisen - Multimediales Ausstellungserlebnis
 LOCATION:Kunstkraftwerk Leipzig\, Leipzig
-DESCRIPTION:14\,00–20\,00 €\n\nhttps://rausgegangen.de/events/der-kle
- ine-prinz-auf-reisen-multimediales-ausstellungserlebn-82/
+DESCRIPTION:Der Weltklassiker als eindrucksvolle Multimedia-Ausstellung i
+ m Kunstkraftwerk Leipzig Der Kleine Prinz auf Reisen lädt dich ein\, ein
+ en der bedeutendsten Klassiker der Weltliteratur auf völlig neue Weise z
+ u entdecken. Die Multimedia-Ausstellung erweckt die poetische Welt des Kl
+ einen Prinzen durch eindrucksvolle Projektionen zum Leben und schafft ein
+  Erlebnis\, das alle Sinne berührt.\n\n14\,00–20\,00 €\n\nhttps://ra
+ usgegangen.de/events/der-kleine-prinz-auf-reisen-multimediales-ausstellun
+ gserlebn-82/
 URL:https://rausgegangen.de/events/der-kleine-prinz-auf-reisen-multimedia
  les-ausstellungserlebn-82/
 BEGIN:VALARM

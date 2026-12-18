@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9867508bb313@unsere-unternehmungen
+DTSTAMP:20261218T134246Z
+DTSTART;TZID=Europe/Berlin:20261219T110000
+DTEND;TZID=Europe/Berlin:20261219T130000
+SUMMARY:Why so serious?
+LOCATION:Galerie Waidspeicher\, Erfurt
+DESCRIPTION:Die Ausstellung „Why so serious?“ verzichtet auf die übl
+ ichen Verbotshinweise in Galerie- und Museumsräumen und bittet stattdess
+ en\, die ausgestellten Kunstwerke zu berühren\, in die Hand zu nehmen od
+ er auszuprobieren. Ob Hüpfburg\, Schießbude\, Tischtennisplatte oder Vi
+ deospiel – Humor und Ironie dienen als Strategien\, um allzu traditione
+ lle Vorstellungen von Kunst als Teil einer unantastbaren Hochkultur in Fr
+ age zu stellen.\n\nPreis an AK\n\nhttps://rausgegangen.de/events/why-so-s
+ erious-101/
+URL:https://rausgegangen.de/events/why-so-serious-101/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

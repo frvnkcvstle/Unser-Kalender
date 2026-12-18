@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e6d49d680363@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T220000
 SUMMARY:Cinesque | Leipzig Burlesque Club
 LOCATION:die naTo\, Leipzig
-DESCRIPTION:22\,00–27\,00 €\n\nhttps://rausgegangen.de/events/cinesqu
- e-leipzig-burlesque-club-0/
+DESCRIPTION:Lasst euch entführen in die Welt der Leinwand und verführen
+  in burlesquer Manier. Der Leipzig Burlesque Club bereitet euch eine unve
+ rgessliche Show für die Sinne: Erspäht einen Augenschmaus aus atemberau
+ benden Kostümen und fesselnden Choreografien. Lauscht den euch gebotenen
+  Ohrwürmern. Nascht aus eurer Popcorntüte. Labt euch an einem Potpourri
+  ikonischer Filmcharaktere: ob romantisch\, komödiantisch\, politisch od
+ er einfach nur zauberhaft – zweifellos wird es glamourös.\n\n22\,00–
+ 27\,00 €\n\nhttps://rausgegangen.de/events/cinesque-leipzig-burlesque-c
+ lub-0/
 URL:https://rausgegangen.de/events/cinesque-leipzig-burlesque-club-0/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dcde758b68f1@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261218T110000
 DTEND;TZID=Europe/Berlin:20261218T130000
 SUMMARY:Freier Eintritt Capa Haus
 LOCATION:CAPA-HAUS\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/freier-eintritt-capa-h
- aus-63/
+DESCRIPTION:Das Capa-Haus in Leipzig erinnert an Nationalsozialismus\, Zw
+ eiten Weltkrieg\, Widerstand und Befreiung 1945. Robert Capas Fotoserie 
+ »Last Man to Die« dokumentiert die letzten Kämpfe und den Tod Raymond 
+ J. Bowmans. Die Dauerausstellung »War is Over« zeigt Entstehung und Ges
+ chichte der Bilder.\n\nfrei\n\nhttps://rausgegangen.de/events/freier-eint
+ ritt-capa-haus-63/
 URL:https://rausgegangen.de/events/freier-eintritt-capa-haus-63/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,14 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:654bc7cb78c3@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261218T180000
 DTEND;TZID=Europe/Berlin:20261218T200000
 SUMMARY:Lichterglanz und Saitenklang - Adventskonzert des Fachbereiches S
  treichinstrumente
 LOCATION:Gewandhaus zu Leipzig\, Leipzig
-DESCRIPTION:12\,00 €\n\nhttps://rausgegangen.de/events/lichterglanz-und
- -saitenklang-adventskonzert-des-fachbereiche-0/
+DESCRIPTION:Erleben Sie ein Konzert des Fachbereiches Streichinstrumente.
+  Mit dabei:\n\n12\,00 €\n\nhttps://rausgegangen.de/events/lichterglanz-
+ und-saitenklang-adventskonzert-des-fachbereiche-0/
 URL:https://rausgegangen.de/events/lichterglanz-und-saitenklang-adventsko
  nzert-des-fachbereiche-0/
 BEGIN:VALARM

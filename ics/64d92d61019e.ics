@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:64d92d61019e@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Die (n)A(c)kte Nonne | Das legendäre verko(r)kste Krippenspiel
 LOCATION:Horns Erben\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/die-nackte-nonne-das-legendaere-verkorkste-krippenspiel-1
+DESCRIPTION:An diesem Abend werden so manche christliche und vorwiegend n
+ ichtchristliche Legenden mit gewohntem Dilettantismus ans Licht gebracht.
+  Mit dabei: The Moinis\, Knalltheaterensemble\n\nhttps://www.leipzig.de/k
+ ultur-und-freizeit/veranstaltungen/eventsingle/event/die-nackte-nonne-das
+ -legendaere-verkorkste-krippenspiel-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/die-nackte-nonne-das-legendaere-verkorkste-krippenspiel-1
 BEGIN:VALARM

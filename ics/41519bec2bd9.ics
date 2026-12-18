@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:41519bec2bd9@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261218T130000
 DTEND;TZID=Europe/Berlin:20261218T150000
 SUMMARY:Weihnachten am Kreuz 2026- Hospiz meets Kita
 LOCATION:WERK 2 – Kulturfabrik Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/weihnachten-am-kreuz-2
- 026-hospiz-meets-kita-0/
+DESCRIPTION:Weihnachten am Kreuz 2026 - Besuchen Sie unseren Stand am 18.
+ DezemberDer beliebte Kreativweihnachtsmarkt "Weihnachten am Kreuz" findet
+  in diesem Jahr vom 11. bis 20. Dezember 2026 auf dem Gelände des WERK 
+ 2 – Kulturfabrik Leipzig (Kochstraße 132\, 04277 Leipzig-Connewitz) st
+ att! Wir sind in diesem Jahr zusammen mit der Känguru Kita am Freitag\,
+  den 18. Dezember ab 13 Uhr vor Ort und freuen uns auf alle\, die vorbeik
+ ommen.\n\nfrei\n\nhttps://rausgegangen.de/events/weihnachten-am-kreuz-202
+ 6-hospiz-meets-kita-0/
 URL:https://rausgegangen.de/events/weihnachten-am-kreuz-2026-hospiz-meets
  -kita-0/
 BEGIN:VALARM

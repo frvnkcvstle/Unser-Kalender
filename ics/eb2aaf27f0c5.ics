@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eb2aaf27f0c5@unsere-unternehmungen
+DTSTAMP:20261218T134246Z
+DTSTART;TZID=Europe/Berlin:20261219T160000
+DTEND;TZID=Europe/Berlin:20261219T180000
+SUMMARY:Spuk unterm Riesenrad
+LOCATION:tjg. theater junge generation\, Dresden
+DESCRIPTION:Die Geschwister Keks\, Umbo und Tammi kennen die Dresdner Gei
+ sterbahn ihrer Oma in- und auswendig. Die quietschenden Monster mit den g
+ ruseligen Gesichtern jagen ihnen keinen Schrecken mehr ein. Doch als die 
+ Geschwister die menschengroßen Geisterbahnfiguren nach einer Puddingschl
+ acht in der Elbe waschen wollen\, erwachen die Hexe Emma\, der Riese und 
+ das Rumpelstilzchen plötzlich zum Leben.\n\n8\,00–16\,00 €\n\nhttps:
+ //rausgegangen.de/events/spuk-unterm-riesenrad-16/
+URL:https://rausgegangen.de/events/spuk-unterm-riesenrad-16/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

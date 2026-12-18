@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d55c2763646c@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Das Entomonische Varieté
 LOCATION:LOFFT - DAS THEATER\, Leipzig
-DESCRIPTION:7\,50–25\,00 €\n\nhttps://rausgegangen.de/events/das-ento
- monische-variete-0/
+DESCRIPTION:Ein turbulenter Theater-Abend zur Poesie und Philosophie der 
+ Insekten und zu neuen Möglichkeiten des Zusammenlebens – mit uns und m
+ it Ihnen. Magie\, Diskurs und Anverwandlung! Mit Kurt Mondaugen\, Dorit L
+ öffler\, Michael Berninger\, Jirko Krauß\, Michael Ludwig\, Larsen Sech
+ ert\, Rainer Totzke\, Simone Weißenfels u.a. DAS ENTOMONISCHE VARIETÉ l
+ ädt dazu ein\, das eigene Vorstellungs- und Wahrnehmungsvermögen in Bez
+ ug auf Insekten auf radikal fantasievolle Weise zu erweitern.\n\n7\,50–
+ 25\,00 €\n\nhttps://rausgegangen.de/events/das-entomonische-variete-0/
 URL:https://rausgegangen.de/events/das-entomonische-variete-0/
 BEGIN:VALARM
 ACTION:DISPLAY

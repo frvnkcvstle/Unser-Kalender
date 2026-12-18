@@ -21,14 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8310ebfd47b1@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:Alte Weihnachtslieder Neu - Christian Steyer & Der Berliner Solis
  tenchor
 LOCATION:Evangelisch Reformierte Kirche zu Leipzig\, Leipzig
-DESCRIPTION:18\,00–25\,00 €\n\nhttps://rausgegangen.de/events/alte-we
- ihnachtslieder-neu-christian-steyer-der-berliner-soli-2/
+DESCRIPTION:Die Dresdner Neueste Nachrichten titelten: „Christian Steye
+ r schafft es\, Menschen in einer Weise zum Singen zu bringen\, die sie se
+ lbst kaum für möglich gehalten hätten“\, die Sächsische Zeitung „
+ Überraschung und Gänsehaut“ und die TAZ schließt mit „Einzigartig 
+ in der deutschen Musikszene“. Von Schauspieler\, Komponist und Sprecher
+  Christian Steyer gegründet\, begeht sein Ensemble Der Berliner Solisten
+ chor mit 7 Auftritten das 26. Konzertjahr.\n\n18\,00–25\,00 €\n\nhttp
+ s://rausgegangen.de/events/alte-weihnachtslieder-neu-christian-steyer-der
+ -berliner-soli-2/
 URL:https://rausgegangen.de/events/alte-weihnachtslieder-neu-christian-st
  eyer-der-berliner-soli-2/
 BEGIN:VALARM

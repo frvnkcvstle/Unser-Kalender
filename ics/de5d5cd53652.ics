@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:de5d5cd53652@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Die Rückwärtsmaschine
 LOCATION:Neues Schauspiel Leipzig\, Leipzig
-DESCRIPTION:11\,00–18\,00 €\n\nhttps://rausgegangen.de/events/die-ruc
- kwartsmaschine-1/
+DESCRIPTION:Das Flitz und Glotz Figurentheaterkollektiv spielt: Die Rück
+ wärtsmaschine – auditives Science-Fiction Theaterstück mit Licht\, Sc
+ hatten und Projektionen . Mit Musik von Jonas Wehner (Warm Graves). In na
+ her Zukunft entwickelt das Start-Up Wayback die Rückwärtsmaschine - ein
+ en Supercomputer\, der die Zeit umkehren kann. Nach dessen Aktivierung li
+ efe die Zeit nicht mehr linear in Richtung Zukunft\, sondern linear in Ri
+ chtung Vergangenheit.\n\n11\,00–18\,00 €\n\nhttps://rausgegangen.de/e
+ vents/die-ruckwartsmaschine-1/
 URL:https://rausgegangen.de/events/die-ruckwartsmaschine-1/
 BEGIN:VALARM
 ACTION:DISPLAY

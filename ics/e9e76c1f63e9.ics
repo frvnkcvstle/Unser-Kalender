@@ -21,14 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e9e76c1f63e9@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261219T120000
 DTEND;TZID=Europe/Berlin:20261219T140000
 SUMMARY:Sara Sejin Chang (Sara van der Heide): Dismemberment – eine Üb
  erblicksausstellung
 LOCATION:Galerie für Zeitgenössische Kunst Leipzig\, Leipzig
-DESCRIPTION:5\,00–7\,00 €\n\nhttps://rausgegangen.de/events/sara-seji
- n-chang-sara-van-der-heide-dismemberment-eine-uberb-30/
+DESCRIPTION:Die GfZK zeigt die erste Überblicksausstellung der koreanisc
+ h-niederländischen Künstlerin Sara Sejin Chang (Sara van der Heide) in 
+ Deutschland. In poetischen Arbeiten legt sie Aspekte des eurozentrischen 
+ Denkens und koloniale Strukturen offen\, die bis heute in der Welt fortwi
+ rken.\n\n5\,00–7\,00 €\n\nhttps://rausgegangen.de/events/sara-sejin-c
+ hang-sara-van-der-heide-dismemberment-eine-uberb-30/
 URL:https://rausgegangen.de/events/sara-sejin-chang-sara-van-der-heide-di
  smemberment-eine-uberb-30/
 BEGIN:VALARM

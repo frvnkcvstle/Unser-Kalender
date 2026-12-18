@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6face8c1a9d0@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261218T140000
 DTEND;TZID=Europe/Berlin:20261218T160000
 SUMMARY:11. Community Ausstellung - Material in Motion
 LOCATION:SKM-Galerie\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/11-community-ausstellu
- ng-material-in-motion-9/
+DESCRIPTION:Die 11. SKM Community Ausstellung mit dem Titel Material in M
+ otion lädt dich ein\, in die vielfältige Welt der Kunst von sieben unse
+ rer talentierten Künstler*innen einzutauchen. Manche Kunstwerke beginnen
+  mit einer Idee\, für die dann das passende Material gesucht wird. Ander
+ e beginnen mit einem vorhandenen Material\, aus dem sich erst eine Idee e
+ ntwickeln muss. Was am Ende daraus wird\, entscheidet sich oft erst währ
+ end des Arbeitens.\n\nfrei\n\nhttps://rausgegangen.de/events/11-community
+ -ausstellung-material-in-motion-9/
 URL:https://rausgegangen.de/events/11-community-ausstellung-material-in-m
  otion-9/
 BEGIN:VALARM

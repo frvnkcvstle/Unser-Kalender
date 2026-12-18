@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f91d46bcae02@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T130000
 SUMMARY:Puppentheater «Красавица и Чудовище»
 LOCATION:Puppentheater Buratino\, Leipzig
-DESCRIPTION:18\,00 €\n\nhttps://rausgegangen.de/events/puppentheater-14
- 7/
+DESCRIPTION:„Die Schöne und das Biest“ mit Kinderweihnachtsfeier Р
+ ождественский спектакль «Красавица и Ч
+ удовище» bei uns im Puppentheater „Buratino“ in russischer Sp
+ rache stattfinden. Anschließend findet bei uns eine kleine Kinderweihnac
+ htsfeier statt.\n\n18\,00 €\n\nhttps://rausgegangen.de/events/puppenthe
+ ater-147/
 URL:https://rausgegangen.de/events/puppentheater-147/
 BEGIN:VALARM
 ACTION:DISPLAY

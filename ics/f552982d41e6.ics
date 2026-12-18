@@ -21,12 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f552982d41e6@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261218T140000
 DTEND;TZID=Europe/Berlin:20261218T160000
 SUMMARY:Escape_Practice
 LOCATION:HGB Galerie\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/escape-practice-16/
+DESCRIPTION:Mit „Escape_Practice“ startet die HGB-Galerie ein neues F
+ ormat\, das eine von Studierenden hergestellte kuratorische Situation als
+  Ausgangspunkt nimmt. Nicht das bloße Ausstellen\, sondern das Einladen 
+ im Sinne einer veränderten Host-Guest-Beziehung soll zwischen HGB-Studie
+ renden und Akteur:innen verwandter Disziplinen erprobt\, performt und era
+ rbeitet werden.\n\nfrei\n\nhttps://rausgegangen.de/events/escape-practice
+ -16/
 URL:https://rausgegangen.de/events/escape-practice-16/
 BEGIN:VALARM
 ACTION:DISPLAY

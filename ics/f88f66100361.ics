@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f88f66100361@unsere-unternehmungen
-DTSTAMP:20261218T040557Z
+DTSTAMP:20261218T134246Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:Die Csárdásfürstin
 LOCATION:Musikalische Komödie\, Leipzig
-DESCRIPTION:12\,00–69\,00 €\n\nhttps://rausgegangen.de/events/die-csa
- rdasfurstin-46/
+DESCRIPTION:Operette in drei Akten | Text von Leo Stein und Béla Jenbac
+ hDauer: 2 1/2 Stunden | 1 Pause | ab 14 JahrenMit der »Csárdásfürs
+ tin« etablierte sich Emmerich Kálmán endgültig als einer der ganz 
+ Großen in der Traumfabrik der Operette.\n\n12\,00–69\,00 €\n\nhttps:
+ //rausgegangen.de/events/die-csardasfurstin-46/
 URL:https://rausgegangen.de/events/die-csardasfurstin-46/
 BEGIN:VALARM
 ACTION:DISPLAY
