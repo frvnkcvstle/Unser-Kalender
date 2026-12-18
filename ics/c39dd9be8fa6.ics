@@ -21,18 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c39dd9be8fa6@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:Schottische Weihnacht
 LOCATION:Mückenschlösschen\, Leipzig
-DESCRIPTION:<b>Schottische Weihnacht<br></b><br>Unter dem Schottenrock is
- t gar nichts ... das wollen wir an diesem Abend mal klarstellen und lüft
- en sozusagen dieses Geheimnis für Sie.<br><br>Am offenen Feuer bei Eierp
- unsch und Glühwein empfängt Sie der „Chief of the clan“ im Original
-  Kilt\, live mit Dudelsackmusik. Weiter geht es im Rosentalsaal mit Malt 
- Whiskey aus den Highlands.\n\nhttps://www.leipzig.de/kultur-und-freizeit/
- veranstaltungen/eventsingle/event/schottische-weihnacht-1
+DESCRIPTION:Schottische Weihnacht Unter dem Schottenrock ist gar nichts .
+ .. das wollen wir an diesem Abend mal klarstellen und lüften sozusagen d
+ ieses Geheimnis für Sie. Am offenen Feuer bei Eierpunsch und Glühwein e
+ mpfängt Sie der „Chief of the clan“ im Original Kilt\, live mit Dude
+ lsackmusik. Weiter geht es im Rosentalsaal mit Malt Whiskey aus den Highl
+ ands.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/event
+ single/event/schottische-weihnacht-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/schottische-weihnacht-1
 BEGIN:VALARM

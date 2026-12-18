@@ -21,20 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9ac6df9f1b95@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270705
 SUMMARY:Johann Christian Bach - Der Kosmopolit
 LOCATION:Bach-Museum\, Leipzig
-DESCRIPTION:<p>Ein Bach\, der die Welt eroberte! Von Leipzig nach London\
- , von der Oper bis an den Königshof: Johann Christian Bach war ein echte
- r Kosmopolit und einer der Wegbereiter der Wiener Klassik. Als Opernkompo
- nist und Klaviervirtuose begeisterte er das Publikum in ganz Europa\, bee
- influsste Mozart und ging musikalisch ganz eigene Wege.</p><p>Die Sondera
- usstellung „Johann Christian Bach – Der Kosmopolit“ im Bach-Museum 
- Leipzig nimmt mit auf eine faszinierende Reise durch sein …\n\nhttps://
- www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/joha
- nn-christian-bach-der-kosmopolit
+DESCRIPTION:Ein Bach\, der die Welt eroberte! Von Leipzig nach London\, v
+ on der Oper bis an den Königshof: Johann Christian Bach war ein echter K
+ osmopolit und einer der Wegbereiter der Wiener Klassik. Als Opernkomponis
+ t und Klaviervirtuose begeisterte er das Publikum in ganz Europa\, beeinf
+ lusste Mozart und ging musikalisch ganz eigene Wege. Die Sonderausstellun
+ g „Johann Christian Bach – Der Kosmopolit“ im Bach-Museum Leipzig n
+ immt mit auf eine faszinierende Reise durch sein …\n\nhttps://www.leipz
+ ig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/johann-christ
+ ian-bach-der-kosmopolit
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/johann-christian-bach-der-kosmopolit
 BEGIN:VALARM

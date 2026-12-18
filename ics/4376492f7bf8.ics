@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4376492f7bf8@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T090000
 DTEND;TZID=Europe/Berlin:20261220T110000
 SUMMARY:Leipzig im Winterzauber – Deine Weihnachtsschatzsuche
 LOCATION:Kurt-Masur-Platz\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/leipzig-im-winterzauber-deine-weihnachtsschatzsuche-5
+DESCRIPTION:Entdeckt Leipzig bei einer Weihnachtsschatzsuche. Löst Räts
+ el und erkundet gemeinsam die Stadt. 25 € pro Team für 1–4 Personen.
+  Täglich flexibel von 09:00 bis 23:00 Uhr bis zum 12.01.2027 buchbar.\n\
+ nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/e
+ vent/leipzig-im-winterzauber-deine-weihnachtsschatzsuche-5
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/leipzig-im-winterzauber-deine-weihnachtsschatzsuche-5
 BEGIN:VALARM

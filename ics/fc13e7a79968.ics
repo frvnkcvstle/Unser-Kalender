@@ -21,18 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fc13e7a79968@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:Weihnachten am Kreuz 2026
 LOCATION:Werk 2\, Leipzig
-DESCRIPTION:<p>Das gesamte Gelände vom Werk 2 wird wieder zum wundervoll
- en Connewitzer Weihnachtsmarkt. Vom 11.12. bis 20.12.2026 präsentieren z
- ahlreiche Händler/-innen ihre handgemachten\, kreativen\, leckeren und d
- uftenden Produkte. In gemütlicher Atmosphäre warten zudem Mitmachangebo
- te und Veranstaltungen auf die Besucher/-innen.</p>\n\nfrei\n\nhttps://ww
- w.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihna
- chten-am-kreuz-2026
+DESCRIPTION:Das gesamte Gelände vom Werk 2 wird wieder zum wundervollen 
+ Connewitzer Weihnachtsmarkt. Vom 11.12. bis 20.12.2026 präsentieren zahl
+ reiche Händler/-innen ihre handgemachten\, kreativen\, leckeren und duft
+ enden Produkte. In gemütlicher Atmosphäre warten zudem Mitmachangebote 
+ und Veranstaltungen auf die Besucher/-innen.\n\nfrei\n\nhttps://www.leipz
+ ig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachten-a
+ m-kreuz-2026
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/weihnachten-am-kreuz-2026
 BEGIN:VALARM

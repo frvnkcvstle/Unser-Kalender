@@ -21,20 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dac83ec4159b@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T173000
 DTEND;TZID=Europe/Berlin:20261219T193000
 SUMMARY:Comedy Happy Hour Stand-Up Comedy Show
 LOCATION:Karli Comedy Club\, Leipzig
 DESCRIPTION:Beste Stand-Up Comedy bei Karli Comedy! Jeden Samstag gibt es
   die Karli Comedy Happy Hour. Hier heißt es eine Stunde Lachen ohne Paus
- e! <br><br> Auf der Bühne erwarten euch immer vier Comedians aus ganz De
- utschland & der Region und spielen ihr bestes Material. Das Besondere: We
- r an den jeweiligen Abenden auftritt\, bleibt eine Überraschung. Es komm
- t auch immer wieder vor\, dass bekannte Stars die Bühne betreten und das
-  Publikum mit ihren Auftritten begeistern.\n\nhttps://www.leipzig.de/kult
- ur-und-freizeit/veranstaltungen/eventsingle/event/comedy-happy-hour-stand
- -up-comedy-show-9
+ e! Auf der Bühne erwarten euch immer vier Comedians aus ganz Deutschland
+  & der Region und spielen ihr bestes Material. Das Besondere: Wer an den 
+ jeweiligen Abenden auftritt\, bleibt eine Überraschung. Es kommt auch im
+ mer wieder vor\, dass bekannte Stars die Bühne betreten und das Publikum
+  mit ihren Auftritten begeistern.\n\nhttps://www.leipzig.de/kultur-und-fr
+ eizeit/veranstaltungen/eventsingle/event/comedy-happy-hour-stand-up-comed
+ y-show-9
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/comedy-happy-hour-stand-up-comedy-show-9
 BEGIN:VALARM

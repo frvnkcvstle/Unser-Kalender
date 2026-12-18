@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e9da14a95dfb@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T130000
 SUMMARY:Frau Holle
 LOCATION:Puppentheater Sterntaler\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/frau-holle-20261220-1
+DESCRIPTION:Gesungen und gespielt nach dem Märchen der Brüder Grimm fü
+ r Zuschauer ab 4 Jahre. Aus den Betten der Frau Holle schüttelt die flei
+ ßige Marie den Schnee auf die Erde. Mit viel Gold\, als Lohn für ihre D
+ ienste\, kehrt sie heim und ihre Stiefschwester platzt fast vor Neid. Sie
+  will doch auch Gold nach Hause bringen\, mindestens dreimal so viel wie 
+ die Marie! Ohne Zögern macht sich die faule Paula auf den Weg zu Frau Ho
+ lle.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/events
+ ingle/event/frau-holle-20261220-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/frau-holle-20261220-1
 BEGIN:VALARM

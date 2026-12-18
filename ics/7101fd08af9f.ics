@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7101fd08af9f@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Freier Eintritt im Alten Rathaus
 LOCATION:Altes Rathaus Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/freier-eintritt-im-alt
- en-rathaus-420/
+DESCRIPTION:Das Alte Rathaus ist ein Wahrzeichen der Bürgerstadt Leipzig
+ . Der Renaissancebau mit barock gestaltetem Turm prägt das Bild des Mark
+ tplatzes. Vom historischen Keller mit alten Gefängniszellen bis hinauf z
+ ur Turmkugel erzählt das Gebäude selbst Leipziger Stadtgeschichte und i
+ st damit zugleich das bedeutendste Exponat des Stadtgeschichtlichen Museu
+ ms Leipzig. Die Ausstellung im Alten Rathaus präsentiert auf zwei Etagen
+  unter den Titeln »Leipzig Original.\n\nfrei\n\nhttps://rausgegangen.de/
+ events/freier-eintritt-im-alten-rathaus-420/
 URL:https://rausgegangen.de/events/freier-eintritt-im-alten-rathaus-420/
 BEGIN:VALARM
 ACTION:DISPLAY

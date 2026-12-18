@@ -21,19 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c1f246f9a463@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261221
 SUMMARY:Weihnachtsduft und Lichterglanz
 LOCATION:Gohliser Schlösschen\, Leipzig
-DESCRIPTION:<p>Unter dem Motto „Weihnachten für alle“ laden wir Sie 
- gemeinsam mit der Johanniter-Hilfsgemeinschaft Leipzig herzlich zu unsere
- r Eröffnungsveranstaltung ein. Wir bieten kulinarische Köstlichkeiten w
- ie frisch zubereiteter Flammkuchen aus dem Pizzaofen und feine Currywurst
- \, Ausschank von Glühwein und Weihnachtsbier (gebraut von der Lebenshilf
- e Halle e.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/
- eventsingle/event/weihnachtsduft-und-lichterglanz-eroeffnungsfeier-weihna
- chten-fuer-alle
+DESCRIPTION:Unter dem Motto „Weihnachten für alle“ laden wir Sie gem
+ einsam mit der Johanniter-Hilfsgemeinschaft Leipzig herzlich zu unserer E
+ röffnungsveranstaltung ein. Wir bieten kulinarische Köstlichkeiten wie 
+ frisch zubereiteter Flammkuchen aus dem Pizzaofen und feine Currywurst\, 
+ Ausschank von Glühwein und Weihnachtsbier (gebraut von der Lebenshilfe H
+ alle e.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eve
+ ntsingle/event/weihnachtsduft-und-lichterglanz-eroeffnungsfeier-weihnacht
+ en-fuer-alle
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/weihnachtsduft-und-lichterglanz-eroeffnungsfeier-weihnachten-fuer
  -alle

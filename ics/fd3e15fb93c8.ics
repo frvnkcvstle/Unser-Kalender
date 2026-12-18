@@ -21,17 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fd3e15fb93c8@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261224
 SUMMARY:Felsenkeller Weihnachtsmarkt 2026
 LOCATION:Felsenkeller\, Leipzig
-DESCRIPTION:<p>Der Biergarten des Felsenkellers verwandelt sich alljährl
- ich in einen romantischen Kiez-Weihnachtsmarkt und gilt als besonderer Ti
- pp für Leipziger/-innen und ihre Gäste.</p><p>In diesem Jahr stehen run
- d fünfzehn Marktstände unter dem Sternenhimmel zwischen den alten Kasta
- nien.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/event
- single/event/felsenkeller-weihnachtsmarkt-2026-20261126
+DESCRIPTION:Der Biergarten des Felsenkellers verwandelt sich alljährlich
+  in einen romantischen Kiez-Weihnachtsmarkt und gilt als besonderer Tipp 
+ für Leipziger/-innen und ihre Gäste. In diesem Jahr stehen rund fünfze
+ hn Marktstände unter dem Sternenhimmel zwischen den alten Kastanien.\n\n
+ https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/ev
+ ent/felsenkeller-weihnachtsmarkt-2026-20261126
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/felsenkeller-weihnachtsmarkt-2026-20261126
 BEGIN:VALARM

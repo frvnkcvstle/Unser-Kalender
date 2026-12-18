@@ -21,20 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5aa9579639c0@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:SingAlong - Das große Mitsing-Event / Weihnachtssingen
 LOCATION:Eisengießerei Westwerk\, Leipzig
 DESCRIPTION:Bist du bereit für ein unvergessliches Mitsing-Event mitten 
- in Leipzig?<br><br>SingAlong - Das große Mitsing-Event lädt dich ein\, 
- gemeinsam mit Hunderten von Menschen die größten Weihnachts-Hits zu sin
- gen!Die Songauswahl und der Moderator vor Ort sorgen für ein unvergessli
- ches Mitsing-Erlebnis!<br><br>Alle Songtexte werden zum Mitsingen auf ein
- er großen Leinwand visualisiert.Entfliehe dem Alltag und schaffe gemeins
- am mit hunderten Gleichgesinnten neue wunderbare …\n\nhttps://www.leipz
- ig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/singalong-das
- -grosse-mitsing-event-weihnachtssingen
+ in Leipzig? SingAlong - Das große Mitsing-Event lädt dich ein\, gemeins
+ am mit Hunderten von Menschen die größten Weihnachts-Hits zu singen!Die
+  Songauswahl und der Moderator vor Ort sorgen für ein unvergessliches Mi
+ tsing-Erlebnis! Alle Songtexte werden zum Mitsingen auf einer großen Lei
+ nwand visualisiert.Entfliehe dem Alltag und schaffe gemeinsam mit hundert
+ en Gleichgesinnten neue wunderbare …\n\nhttps://www.leipzig.de/kultur-u
+ nd-freizeit/veranstaltungen/eventsingle/event/singalong-das-grosse-mitsin
+ g-event-weihnachtssingen
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/singalong-das-grosse-mitsing-event-weihnachtssingen
 BEGIN:VALARM

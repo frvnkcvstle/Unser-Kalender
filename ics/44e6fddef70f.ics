@@ -21,20 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:44e6fddef70f@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Comedy Show Leipzig - Karli Comedy
 LOCATION:Moritzbastei\, Leipzig
-DESCRIPTION:Erlebe beste Stand-Up Comedy im Herzen Leipzigs!<br>Bei der K
- arli Comedy Show erwarten euch bei jeder Show vier Comedians aus ganz Deu
- tschland\, die nur eines möchten: euch zum Lachen bringen! <br> Lass dic
- h begeistern von moderner Stand-Up Comedy und sichere dir jetzt dein Tick
- et für einen unvergesslichen Abend mit Karli Comedy! <br> Auf unseren B
- ühnen standen schon Comedy-Größen wie Filiz Tasdan\, Jerry Vsan\, Bjö
- rn von Morgenstern\, Alex Stoldt\, André Herrmann\, Kawus …\n\n16\,00
- –19\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltung
- en/eventsingle/event/comedy-show-leipzig-karli-comedy-2
+DESCRIPTION:Erlebe beste Stand-Up Comedy im Herzen Leipzigs! Bei der Karl
+ i Comedy Show erwarten euch bei jeder Show vier Comedians aus ganz Deutsc
+ hland\, die nur eines möchten: euch zum Lachen bringen! Lass dich begeis
+ tern von moderner Stand-Up Comedy und sichere dir jetzt dein Ticket für 
+ einen unvergesslichen Abend mit Karli Comedy! Auf unseren Bühnen standen
+  schon Comedy-Größen wie Filiz Tasdan\, Jerry Vsan\, Björn von Morgens
+ tern\, Alex Stoldt\, André Herrmann\, Kawus …\n\n16\,00–19\,00 €\n
+ \nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/
+ event/comedy-show-leipzig-karli-comedy-2
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/comedy-show-leipzig-karli-comedy-2
 BEGIN:VALARM

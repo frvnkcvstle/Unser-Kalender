@@ -21,15 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f268fb1aabe5@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T190000
 DTEND;TZID=Europe/Berlin:20261220T210000
 SUMMARY:Lydia Benecke - Psychologie der Manipulation - Hochstapelei\, Bet
  rug\, Gaslighting
 LOCATION:Haus Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/lydia-benecke-psychologie-der-manipulation-hochstapelei-b
- etrug-gaslighting
+DESCRIPTION:Lydia Benecke (43) ist Kriminalpsychologin. Sie arbeitet seit
+  vielen Jahren in einer Ambulanz für Menschen\, die Sexualstraftaten beg
+ angen haben\, sowie mit männlichen Gewaltstraftätern in einer sozialthe
+ rapeutischen Anstalt (einer speziellen Form der JVA).\n\nhttps://www.leip
+ zig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/lydia-beneck
+ e-psychologie-der-manipulation-hochstapelei-betrug-gaslighting
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/lydia-benecke-psychologie-der-manipulation-hochstapelei-betrug-ga
  slighting

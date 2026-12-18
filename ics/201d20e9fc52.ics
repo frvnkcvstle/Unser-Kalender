@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:201d20e9fc52@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:39. Leipziger Grafikbörse "formverloren"
 LOCATION:Museum für Druckkunst\, Leipzig
-DESCRIPTION:8\,00 €\n\nhttps://rausgegangen.de/events/39-leipziger-graf
- ikborse-formverloren-25/
+DESCRIPTION:Ausstellungseröffnung: 13.11.2029\, 19:00 Uhr Ausstellungdau
+ er: 14.11.26 – 17.01.27 Unter dem Titel „formverloren“ widmet sich 
+ die 39. Leipziger Grafikbörse verschiedenen Vorstellungen davon\, was 
+ „Form“ sein und werden kann. Dabei versteht sich „Form“ nicht all
+ ein als sichtbare Gestalt. Sie kann sich verändern\, fragmentieren\, ver
+ schieben oder ganz verschwinden und dadurch neue Bildräume eröffnen.\n\
+ n8\,00 €\n\nhttps://rausgegangen.de/events/39-leipziger-grafikborse-for
+ mverloren-25/
 URL:https://rausgegangen.de/events/39-leipziger-grafikborse-formverloren-
  25/
 BEGIN:VALARM

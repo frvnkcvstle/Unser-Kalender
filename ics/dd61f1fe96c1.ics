@@ -21,18 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dd61f1fe96c1@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:GANS GANZ ANDERS - Eisen\, Dampf und roter Plüsch - Die extravag
  ante Dinnershow
 LOCATION:Historischer Spiegelpalast\, Leipzig
-DESCRIPTION:In unserem Veranstaltungskalender finden Sie auch Termine\, d
- ie nicht von der Stadt Leipzig organisiert sind. Die Stadt Leipzig übern
- immt keine Verantwortung\, Haftung oder Gewähr für die Inhalte dieser V
- eranstaltungen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltu
- ngen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die
- -extravagante-dinnershow-22
+DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
+ entsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extrav
+ agante-dinnershow-22
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-d
  innershow-22

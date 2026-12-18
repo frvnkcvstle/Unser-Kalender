@@ -21,14 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:af5e7f09a9ba@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T080000
 DTEND;TZID=Europe/Berlin:20261218T100000
 SUMMARY:„Jetzt erst recht“ – Die Wiedergründung der Jüdischen Gem
  einde Chemnitz –
 LOCATION:Neues Rathaus\, Chemnitz
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/jetzt-erst-recht-die-w
- iedergrundung-der-judischen-gemeinde-c-17/
+DESCRIPTION:Die Ausstellung erinnert an die Wiedergründung der Jüdische
+ n Gemeinde Chemnitz nach der Shoah. Am 7. September 1945 kamen 18 jüdisc
+ he Überlebende zusammen\, um einen Neuanfang jüdischen Lebens in Chemni
+ tz zu ermöglichen. Historische Fotografien und Dokumente zeigen\, wie di
+ e Überlebenden trotz Verfolgung\, Verlust und Zerstörung mit Mut\, Zusa
+ mmenhalt und Glauben eine neue Gemeinschaft aufbauten. Die Ausstellung ba
+ siert auf der langjährigen Forschung des Historikers Dr.\n\nfrei\n\nhttp
+ s://rausgegangen.de/events/jetzt-erst-recht-die-wiedergrundung-der-judisc
+ hen-gemeinde-c-17/
 URL:https://rausgegangen.de/events/jetzt-erst-recht-die-wiedergrundung-de
  r-judischen-gemeinde-c-17/
 BEGIN:VALARM

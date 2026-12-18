@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c2ed8c24df70@unsere-unternehmungen
+DTSTAMP:20261218T040557Z
+DTSTART;TZID=Europe/Berlin:20261222T160000
+DTEND;TZID=Europe/Berlin:20261222T180000
+SUMMARY:J. S. Bach live in concert: Virtual Bach Experience
+LOCATION:Bach-Museum\, Leipzig
+DESCRIPTION:Eintritt: € 25\,00. Der Eintritt in das Bach-Museum ist inb
+ egriffen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/j-s-bach-live-in-concert-virtual-bach-experience-2026122
+ 2-1
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/j-s-bach-live-in-concert-virtual-bach-experience-20261222-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

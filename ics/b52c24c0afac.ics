@@ -21,15 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b52c24c0afac@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T130000
 DTEND;TZID=Europe/Berlin:20261218T150000
 SUMMARY:Paunsdorfer Weihnachtsmarkt
 LOCATION:Heilsarmee in Leipzig\, Leipzig
-DESCRIPTION:<p>Neben weihnachtlichen Kamishibai-Geschichten gibt es ein B
- astelangebot. Kommt vorbei und entdeckt das weihnachtliche Angebot der Ak
- teure und Initiativen.</p>\n\nhttps://www.leipzig.de/kultur-und-freizeit/
- veranstaltungen/eventsingle/event/paunsdorfer-weihnachtsmarkt
+DESCRIPTION:Neben weihnachtlichen Kamishibai-Geschichten gibt es ein Bast
+ elangebot. Kommt vorbei und entdeckt das weihnachtliche Angebot der Akteu
+ re und Initiativen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranst
+ altungen/eventsingle/event/paunsdorfer-weihnachtsmarkt
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/paunsdorfer-weihnachtsmarkt
 BEGIN:VALARM

@@ -21,20 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4be90b3f20e1@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:Christian Steyer & Der Berliner Solistenchor - Alte Weihnachtslie
  der Neu
 LOCATION:Evangelisch Reformierte Kirche zu Leipzig\, Leipzig
-DESCRIPTION:<b>Alte Weihnachtslieder Neu - Christian Steyer & Der Berline
- r Solistenchor</b><br><br>Die Dresdner Neueste Nachrichten titelten: „C
- hristian Steyer schafft es\, Menschen in einer Weise zum Singen zu bringe
- n\, die sie selbst kaum für möglich gehalten hätten“\, die Sächsisc
- he Zeitung „Überraschung und Gänsehaut“ und die TAZ schließt mit 
- „Einzigartig in der deutschen Musikszene“.\n\nhttps://www.leipzig.de/
- kultur-und-freizeit/veranstaltungen/eventsingle/event/christian-steyer-de
- r-berliner-solistenchor-alte-weihnachtslieder-neu
+DESCRIPTION:Alte Weihnachtslieder Neu - Christian Steyer & Der Berliner S
+ olistenchor Die Dresdner Neueste Nachrichten titelten: „Christian Steye
+ r schafft es\, Menschen in einer Weise zum Singen zu bringen\, die sie se
+ lbst kaum für möglich gehalten hätten“\, die Sächsische Zeitung „
+ Überraschung und Gänsehaut“ und die TAZ schließt mit „Einzigartig 
+ in der deutschen Musikszene“.\n\nhttps://www.leipzig.de/kultur-und-frei
+ zeit/veranstaltungen/eventsingle/event/christian-steyer-der-berliner-soli
+ stenchor-alte-weihnachtslieder-neu
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/christian-steyer-der-berliner-solistenchor-alte-weihnachtslieder-
  neu

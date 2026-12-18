@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f4a09e28fe2@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Advent im Kindermuseum
 LOCATION:UNIKATUM Kindermuseum\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/advent-im-kindermuseum
+DESCRIPTION:Adventliches Basteln für Kinder im Museumscafé\n\nhttps://w
+ ww.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/adven
+ t-im-kindermuseum
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/advent-im-kindermuseum
 BEGIN:VALARM

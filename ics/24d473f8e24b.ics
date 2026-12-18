@@ -21,17 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:24d473f8e24b@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T110000
 DTEND;TZID=Europe/Berlin:20261218T130000
 SUMMARY:Weihnachtskunstmarkt
 LOCATION:20blue.arts - Raum für Kunst und Gesellschaft\, Leipzig
-DESCRIPTION:<p>Alles Original - auch unter dem Weihnachtsbaum. Kleine Kun
- st\, große Freude. Handsignierte Editionen\, besondere Einzelstücke und
-  Tassen mit Charakter: Bei 20blue arts findet ihr Kunst zum Verschenken 
- – oder Selbstbehalten. Von Mini Art Works ab 15 Euro bis zu limitierten
-  Signature Art Works.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veran
- staltungen/eventsingle/event/weihnachtskunstmarkt-20261218-25
+DESCRIPTION:Alles Original - auch unter dem Weihnachtsbaum. Kleine Kunst\
+ , große Freude. Handsignierte Editionen\, besondere Einzelstücke und Ta
+ ssen mit Charakter: Bei 20blue arts findet ihr Kunst zum Verschenken – 
+ oder Selbstbehalten. Von Mini Art Works ab 15 Euro bis zu limitierten Sig
+ nature Art Works.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstal
+ tungen/eventsingle/event/weihnachtskunstmarkt-20261218-25
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/weihnachtskunstmarkt-20261218-25
 BEGIN:VALARM

@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1c0bb421b608@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261224T233000
 DTEND;TZID=Europe/Berlin:20261225T013000
 SUMMARY:Geburtstagsfeier für Jesus
 LOCATION:Philippuskirche\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/geburtstagsfeier-fur-j
- esus-0/
+DESCRIPTION:Wir feiern die Heilige Nacht - anders\, fröhlich\, mit guten
+  Worten\, Musik und einer Flasche Sekt. In der tiefsten Dunkelheit und St
+ ille der Heiligen Nacht begrüßen wir das Kind in der Krippe mit seinem 
+ Licht für diese Welt - mit einer Geburtstagsfeier der anderen Art um kur
+ z vor Mitternacht. Mit Pfarrer Enno Haaks\, mit Musik\, mit Weihnachtlied
+ ern und einem Prosit auf das Geburtstagkind!\n\nfrei\n\nhttps://rausgegan
+ gen.de/events/geburtstagsfeier-fur-jesus-0/
 URL:https://rausgegangen.de/events/geburtstagsfeier-fur-jesus-0/
 BEGIN:VALARM
 ACTION:DISPLAY

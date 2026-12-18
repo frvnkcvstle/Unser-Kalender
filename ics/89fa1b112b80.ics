@@ -21,19 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:89fa1b112b80@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:Leise rieselt der Putz
 LOCATION:Beyerhaus\, Leipzig
-DESCRIPTION:Leise rieselt der Putz Ein Theaterkurs bricht aus <br><br> Al
- le Jahre wieder trifft sich die Familie Krause zum Weihnachtsfest. Und al
- le Jahre wieder liegen die Nerven blank. Opa Willi zweifelt an der Erzieh
- ung der neuen Generation\, alte Konflikte kommen auf den Tisch und Enkeli
- n Iris sorgt mit ihrem ganz eigenen Weihnachtsgeschenk für zusätzlichen
-  Wirbel\, denn sie hat kurzerhand beschlossen\, einen obdachlosen Mann mi
- t nach Hause zu bringen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/ve
- ranstaltungen/eventsingle/event/leise-rieselt-der-putz
+DESCRIPTION:Leise rieselt der Putz Ein Theaterkurs bricht aus Alle Jahre 
+ wieder trifft sich die Familie Krause zum Weihnachtsfest. Und alle Jahre 
+ wieder liegen die Nerven blank. Opa Willi zweifelt an der Erziehung der n
+ euen Generation\, alte Konflikte kommen auf den Tisch und Enkelin Iris so
+ rgt mit ihrem ganz eigenen Weihnachtsgeschenk für zusätzlichen Wirbel\,
+  denn sie hat kurzerhand beschlossen\, einen obdachlosen Mann mit nach Ha
+ use zu bringen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltu
+ ngen/eventsingle/event/leise-rieselt-der-putz
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/leise-rieselt-der-putz
 BEGIN:VALARM

@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c2c4116f2cd7@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Yadegar Asisis 360°-Panorama "ANTARKTIS"
 LOCATION:Panometer Leipzig - 360°-Panoramaausstellungen\, Leipzig
-DESCRIPTION:8\,00–16\,00 €\n\nhttps://rausgegangen.de/events/yadegar-
- asisis-360-panorama-antarktis-244/
+DESCRIPTION:Erkundet eine der lebensfeindlichsten und zugleich fasziniere
+ ndsten Regionen unseres Planeten im neuen 360°-Panorama im Panometer Lei
+ pzig - die ANTARKTIS . Im aktuellen Rundbild des Berliner Künstlers Yade
+ gar Asisi reist Ihr zum südlichsten Kontinent. Im Mittelpunkt steht die 
+ antarktische Küstenlandschaft – dort\, wo Gletscher\, Schelfeis und Ei
+ sberge aufeinandertreffen und sich in einer reduzierten Farbpalette aus W
+ eiß- und Blautönen entfalten.\n\n8\,00–16\,00 €\n\nhttps://rausgega
+ ngen.de/events/yadegar-asisis-360-panorama-antarktis-244/
 URL:https://rausgegangen.de/events/yadegar-asisis-360-panorama-antarktis-
  244/
 BEGIN:VALARM

@@ -21,16 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:720f43e99b6a@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
 SUMMARY:Orgelstunde zum 4. Advent
 LOCATION:Gewandhaus zu Leipzig\, Leipzig
-DESCRIPTION:In unserem Veranstaltungskalender finden Sie auch Termine\, d
- ie nicht von der Stadt Leipzig organisiert sind. Die Stadt Leipzig übern
- immt keine Verantwortung\, Haftung oder Gewähr für die Inhalte dieser V
- eranstaltungen.\n\nin Beschreibung\n\nhttps://www.leipzig.de/kultur-und-f
- reizeit/veranstaltungen/eventsingle/event/orgelstunde-zum-4-advent
+DESCRIPTION:in Beschreibung\n\nhttps://www.leipzig.de/kultur-und-freizeit
+ /veranstaltungen/eventsingle/event/orgelstunde-zum-4-advent
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/orgelstunde-zum-4-advent
 BEGIN:VALARM

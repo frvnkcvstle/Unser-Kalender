@@ -21,16 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7cdf1006bdfc@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T130000
 SUMMARY:VorLeseLust am Samstag
 LOCATION:Stadtbibliothek\, Leipzig
-DESCRIPTION:<p>Vorlesepatin Petra Paula Schwab des LeseLust Leipzig e. V.
-  liest "Wem gehört das Weihnachtsdings?" von Madlen Ottenschläger und M
- areike Ammersken (Esslinger).</p><p>Alter: ab 4 Jahren</p>\n\nhttps://www
- .leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/vorlese
- lust-am-samstag-88-1
+DESCRIPTION:Vorlesepatin Petra Paula Schwab des LeseLust Leipzig e. V. li
+ est "Wem gehört das Weihnachtsdings?" von Madlen Ottenschläger und Mare
+ ike Ammersken (Esslinger). Alter: ab 4 Jahren\n\nhttps://www.leipzig.de/k
+ ultur-und-freizeit/veranstaltungen/eventsingle/event/vorleselust-am-samst
+ ag-88-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/vorleselust-am-samstag-88-1
 BEGIN:VALARM

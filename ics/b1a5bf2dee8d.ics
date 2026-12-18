@@ -21,16 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b1a5bf2dee8d@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Adventskonzert des Vokalensembles „Klanggewandt“
 LOCATION:Pankratiuskirche Engelsdorf\, Leipzig
-DESCRIPTION:In unserem Veranstaltungskalender finden Sie auch Termine\, d
- ie nicht von der Stadt Leipzig organisiert sind. Die Stadt Leipzig übern
- immt keine Verantwortung\, Haftung oder Gewähr für die Inhalte dieser V
- eranstaltungen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltu
- ngen/eventsingle/event/adventskonzert-des-vokalensembles-klanggewandt
+DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
+ entsingle/event/adventskonzert-des-vokalensembles-klanggewandt
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/adventskonzert-des-vokalensembles-klanggewandt
 BEGIN:VALARM

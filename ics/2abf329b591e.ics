@@ -21,17 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2abf329b591e@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T113000
 DTEND;TZID=Europe/Berlin:20261218T133000
 SUMMARY:Leipziger Stadt- und Weihnachtsgeschichte(n)
 LOCATION:Leipzig Erleben\, Leipzig
-DESCRIPTION:<p>Spätestens im November wächst die Vorfreude auf die wohl
-  gemütlichste Zeit des Jahres mit jedem Tag. Der Duft von Lebkuchen und 
- Glühwein\, festlich geschmückte Plätze und Gassen sowie zauberhafte Ge
- schichten machen die Adventszeit zu etwas ganz Besonderem.\n\nhttps://www
- .leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipzig
- er-stadt-und-weihnachtsgeschichten-20261218-6
+DESCRIPTION:Spätestens im November wächst die Vorfreude auf die wohl ge
+ mütlichste Zeit des Jahres mit jedem Tag. Der Duft von Lebkuchen und Gl
+ ühwein\, festlich geschmückte Plätze und Gassen sowie zauberhafte Gesc
+ hichten machen die Adventszeit zu etwas ganz Besonderem.\n\nhttps://www.l
+ eipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger
+ -stadt-und-weihnachtsgeschichten-20261218-6
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/leipziger-stadt-und-weihnachtsgeschichten-20261218-6
 BEGIN:VALARM

@@ -21,17 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5ef7421d909a@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
 SUMMARY:Kinder- & Familienweihnacht mit dem Frauenchor Wolteritz
 LOCATION:Kirche Wolteritz\, Leipzig
-DESCRIPTION:In unserem Veranstaltungskalender finden Sie auch Termine\, d
- ie nicht von der Stadt Leipzig organisiert sind. Die Stadt Leipzig übern
- immt keine Verantwortung\, Haftung oder Gewähr für die Inhalte dieser V
- eranstaltungen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltu
- ngen/eventsingle/event/kinder-familienweihnacht-mit-dem-frauenchor-wolter
- itz
+DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
+ entsingle/event/kinder-familienweihnacht-mit-dem-frauenchor-wolteritz
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/kinder-familienweihnacht-mit-dem-frauenchor-wolteritz
 BEGIN:VALARM

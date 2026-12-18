@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0dbc84a9d43c@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T200000
 SUMMARY:Viel Lärm um Nichts
 LOCATION:Haus Steinstraße\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/viel-laerm-um-nichts-20261220-4
+DESCRIPTION:„Böse Reden sind nur böse Luft“ … ist es wirklich nur
+  „Viel Lärm um Nichts“ oder verbirgt sich hinter Beatrices Ironie un
+ d Spott über die Marotten und Leitbilder der Männerwelt nicht vor allem
+  eine Abwehr gegen traditionelles Rollenverhalten und Bevormundung? Mit S
+ hakespeares Stück aus dem Jahr 1599 finden die Jugendlichen der Theaterg
+ ruppe unterStrom eine Textvorlage\, die mit Leichtigkeit und gewandtem Wo
+ rt fein gesponnene Bezüge ins heute zieht.\n\nhttps://www.leipzig.de/kul
+ tur-und-freizeit/veranstaltungen/eventsingle/event/viel-laerm-um-nichts-2
+ 0261220-4
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/viel-laerm-um-nichts-20261220-4
 BEGIN:VALARM

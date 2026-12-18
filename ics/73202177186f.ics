@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:73202177186f@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T143000
 DTEND;TZID=Europe/Berlin:20261220T163000
 SUMMARY:Animal Love Stories - tierisches Liebenleben in der Antarktis
 LOCATION:Panometer Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/animal-love-stories-tierisches-liebenleben-in-der-antarkt
- is
+DESCRIPTION:nur mit Voranmeldung über service@panometer.de\n\nhttps://ww
+ w.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/animal
+ -love-stories-tierisches-liebenleben-in-der-antarktis
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/animal-love-stories-tierisches-liebenleben-in-der-antarktis
 BEGIN:VALARM

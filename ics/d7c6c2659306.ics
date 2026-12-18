@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d7c6c2659306@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T130000
 SUMMARY:Offener Sonntag im Capa-Haus
 LOCATION:Capa-Haus\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/offener-sonntag-im-capa-haus
+DESCRIPTION:Am 3. Sonntag im Monat öffnet das Capa-Haus seine Türen neb
+ en den regulären Öffnungszeiten Dienstag bis Freitag\, 11 bis 16 Uhr. W
+ o im April 1945 der US-amerikanische Kriegsfotograf Robert Capa seine wel
+ tbekannte Fotoserie „Last Man to Die“ vom Ende des Zweiten Weltkriege
+ s in Leipzig machte\, ist heute die Dauerausstellung „War is Over“ zu
+  sehen\, die nicht nur Robert Capa\, sondern auch seiner Partnerin\, der 
+ (Kriegs-)Fotografin Gerda Taro\, gewidmet ist.\n\nhttps://www.leipzig.de/
+ kultur-und-freizeit/veranstaltungen/eventsingle/event/offener-sonntag-im-
+ capa-haus
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/offener-sonntag-im-capa-haus
 BEGIN:VALARM

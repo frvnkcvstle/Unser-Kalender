@@ -21,15 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dc9520734a00@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T101500
 DTEND;TZID=Europe/Berlin:20261220T121500
 SUMMARY:Kinder und Familien\, Führung - Auf zur Antarktis! - Bambini-Fü
  hrung für Mini-Kids
 LOCATION:Panometer Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/kinder-und-familien-fuehrung-auf-zur-antarktis-bambini-fu
- ehrung-fuer-mini-kids-20261220-1
+DESCRIPTION:Wackeln\, Zappeln\, Staunen – bei diesem neuen Führungsang
+ ebot dreht sich alles um Spaß\, Bewegung und gemeinsames Erleben. Die Ba
+ mbini-Führungen wurden speziell für Kinder im Alter von drei bis fünf 
+ Jahren entwickelt und eignen sich perfekt für einen ersten Museumsbesuch
+ .\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsing
+ le/event/kinder-und-familien-fuehrung-auf-zur-antarktis-bambini-fuehrung-
+ fuer-mini-kids-20261220-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/kinder-und-familien-fuehrung-auf-zur-antarktis-bambini-fuehrung-f
  uer-mini-kids-20261220-1

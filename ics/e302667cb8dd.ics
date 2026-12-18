@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e302667cb8dd@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20270108T200000
 DTEND;TZID=Europe/Berlin:20270108T220000
 SUMMARY:Prime Cats - Comedy Show
 LOCATION:Phat Cat Comedy Club\, Leipzig
-DESCRIPTION:17\,50–85\,40 €\n\nhttps://rausgegangen.de/events/prime-c
- ats-comedy-show-0/
+DESCRIPTION:Phat Cat Comedy Club - LIVE Stand-Up Comedy im Herzen Leipzig
+ s! Schnappt euch euer Lieblingsgetränk und erlebt einen tollen Abend mit
+  einer bunten Mischung aus bekannten Comedians und Newcomer*innen! Euch e
+ rwartet ein intensives Lachmuskeltraining\, bei dem ihr garantiert einen 
+ Muskelkater davon tragt - mit bester Live-Unterhaltung durch die heißest
+ en Comedians aus ganz Deutschland und der Leipziger Szene.\n\n17\,50–85
+ \,40 €\n\nhttps://rausgegangen.de/events/prime-cats-comedy-show-0/
 URL:https://rausgegangen.de/events/prime-cats-comedy-show-0/
 BEGIN:VALARM
 ACTION:DISPLAY

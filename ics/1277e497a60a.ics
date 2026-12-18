@@ -21,20 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1277e497a60a@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
 SUMMARY:Große Erzgebirgische Bergparade
 LOCATION:Leipziger Innenstadt\, Leipzig
-DESCRIPTION:<p>Aller zwei Jahre bietet die “Große Erzgebirgische Bergp
- arade” einen festlichen Abschluss und Höhepunkt des Leipziger Weihnach
- tsmarktes.</p><p>Am Samstag\, 19. Dezember 2026 nehmen rund 800 Bergmusik
- er\, Uniform- und Trachtenträger aus sieben verschiedenen Bergmannskapel
- len und Vereinen den Weg durch die weihnachtliche Innenstadt und spielen 
- traditionelle erzgebirgische Lieder und Märsche.</p><h2>Route</h2><p>Sta
- rt ist 16 Uhr in der Richard-Wagner-Straße/ Nikolaistraße.\n\nhttps://w
- ww.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gross
- e-erzgebirgische-bergparade
+DESCRIPTION:Aller zwei Jahre bietet die “Große Erzgebirgische Bergpara
+ de” einen festlichen Abschluss und Höhepunkt des Leipziger Weihnachtsm
+ arktes. Am Samstag\, 19. Dezember 2026 nehmen rund 800 Bergmusiker\, Unif
+ orm- und Trachtenträger aus sieben verschiedenen Bergmannskapellen und V
+ ereinen den Weg durch die weihnachtliche Innenstadt und spielen tradition
+ elle erzgebirgische Lieder und Märsche. Route Start ist 16 Uhr in der Ri
+ chard-Wagner-Straße/ Nikolaistraße.\n\nhttps://www.leipzig.de/kultur-un
+ d-freizeit/veranstaltungen/eventsingle/event/grosse-erzgebirgische-bergpa
+ rade
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/grosse-erzgebirgische-bergparade
 BEGIN:VALARM

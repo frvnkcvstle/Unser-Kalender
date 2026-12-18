@@ -21,14 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:53ba57ef0fb7@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Die Weihnachtsbaumkönigin
 LOCATION:Frauenzimmertheater in Wagners Restaurant und Weinwirtschaft\, L
  eipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/die-weihnachtsbaumkoenigin-9
+DESCRIPTION:Richard-Wagner-Platz 1 04109 Leipzig 0176 29485677 www.frauen
+ zimmertheater-leipzig.de\n\nhttps://www.leipzig.de/kultur-und-freizeit/ve
+ ranstaltungen/eventsingle/event/die-weihnachtsbaumkoenigin-9
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/die-weihnachtsbaumkoenigin-9
 BEGIN:VALARM

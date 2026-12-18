@@ -21,18 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3e94001cc759@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261224
 SUMMARY:Leipziger Weihnachtsmarkt 2026
 LOCATION:Leipziger Innenstadt\, Leipzig
-DESCRIPTION:<p>Die Tradition des <a href="t3://page?uid=427">Leipziger We
- ihnachtsmarktes</a> reicht bis in das Jahr 1458 zurück\, womit er der zw
- eitälteste in Deutschland ist. Aufgrund seines einzigartigen kulturellen
-  und kulinarischen Angebotes in der fußgängerfreundlichen\, illuminiert
- en Innenstadt hat er sich einen legendären Ruf erworben.\n\nfrei\n\nhttp
- s://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/
- leipziger-weihnachtsmarkt-2026
+DESCRIPTION:Die Tradition des Leipziger Weihnachtsmarktes reicht bis in d
+ as Jahr 1458 zurück\, womit er der zweitälteste in Deutschland ist. Auf
+ grund seines einzigartigen kulturellen und kulinarischen Angebotes in der
+  fußgängerfreundlichen\, illuminierten Innenstadt hat er sich einen leg
+ endären Ruf erworben.\n\nfrei\n\nhttps://www.leipzig.de/kultur-und-freiz
+ eit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-2026
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/leipziger-weihnachtsmarkt-2026
 BEGIN:VALARM

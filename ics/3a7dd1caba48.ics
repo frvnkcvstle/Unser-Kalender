@@ -21,17 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3a7dd1caba48@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Das kalte Herz
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:Familienstück <br> Das kalte Herz <br> von Wilhelm Hauff <br
- > Regie: Enrico Lübbe <br><br> In dunkel leuchtender Sprache und großen
-  Bildern entwirft Hauffs legendäre Geschichte vom Glasmännlein und vom 
- Holländer-Michel ein sehr erwachsenes Märchen über den schönen Schein
-  und Herzen aus Stein.\n\n12\,00–31\,00 €\n\nhttps://www.leipzig.de/k
- ultur-und-freizeit/veranstaltungen/eventsingle/event/das-kalte-herz-8
+DESCRIPTION:Familienstück Das kalte Herz von Wilhelm Hauff Regie: Enrico
+  Lübbe In dunkel leuchtender Sprache und großen Bildern entwirft Hauffs
+  legendäre Geschichte vom Glasmännlein und vom Holländer-Michel ein se
+ hr erwachsenes Märchen über den schönen Schein und Herzen aus Stein.\n
+ \n12\,00–31\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veran
+ staltungen/eventsingle/event/das-kalte-herz-8
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/das-kalte-herz-8
 BEGIN:VALARM

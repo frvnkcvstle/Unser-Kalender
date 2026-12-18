@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5ae37d6a2998@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Dauerausstellung - Kulturerbe Drucktechnik erleben!
 LOCATION:Museum für Druckkunst\, Leipzig
-DESCRIPTION:https://rausgegangen.de/events/dauerausstellung-kulturerbe-dr
- ucktechnik-erleben-201/
+DESCRIPTION:Das 1994 gegründete Museum für Druckkunst präsentiert mit 
+ der Kombination einer produzierenden Werkstatt und eines Museums 500 Jahr
+ e Druckgeschichte zum Anfassen. Rund 100 funktionierende Maschinen und Pr
+ essen aus dem druckgrafischen Bereich vermitteln in einmaliger Werkstatta
+ tmosphäre historische Schriftguss-\, Satz- und Druckverfahren. Wir freue
+ n uns auf Ihren Besuch!\n\nhttps://rausgegangen.de/events/dauerausstellun
+ g-kulturerbe-drucktechnik-erleben-201/
 URL:https://rausgegangen.de/events/dauerausstellung-kulturerbe-drucktechn
  ik-erleben-201/
 BEGIN:VALARM

@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4d717ae41657@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T200000
 DTEND;TZID=Europe/Berlin:20261220T220000
 SUMMARY:Test Cats - Comedy Show
 LOCATION:Phat Cat Comedy Club\, Leipzig
-DESCRIPTION:2\,72–5\,90 €\n\nhttps://www.leipzig.de/kultur-und-freize
- it/veranstaltungen/eventsingle/event/test-cats-comedy-show-23
+DESCRIPTION:TEST CATS AM DIENSTAG Die perfekte Mischung aus Comedy und Ba
+ d-Vibe-Detox: 4 Comedians präsentieren je bis zu 15 Minuten ihr neues un
+ d bestes Material. Dazu das Rage-Cats-Special: Gäste schreiben ihren All
+ tagsfrust auf einen Zettel – Gemeinsam mit dem Publikum befreien wir di
+ ch von deinem Rage und dein schlechter Tag wird zur besten Pointe des Abe
+ nds.\n\n2\,72–5\,90 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/v
+ eranstaltungen/eventsingle/event/test-cats-comedy-show-23
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/test-cats-comedy-show-23
 BEGIN:VALARM

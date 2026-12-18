@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:965bcf22a52f@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Das entomonische Variete - Der Forschungsstation - vom Verschwind
@@ -30,12 +30,12 @@ LOCATION:Lofft - Das Theater\, Leipzig
 DESCRIPTION:DAS ENTOMONISCHE VARIETÉ lädt dazu ein\, das eigene Vorstel
  lungs- und Wahrnehmungsvermögen in Bezug auf Insekten auf radikal fantas
  ievolle Weise zu erweitern. Das alles geschieht vor dem Hintergrund des w
- eltweiten Artensterbens bzw. konkreter: des Insektensterbens.<br><br>Eine
-  stille\, oft unsichtbare ökologische Katastrophe und zugleich ein Weltv
- erlust. Denn was verschwindet\, sind nicht nur die Insekten\, sondern ebe
- nso Wahrnehmungsräume.\n\nhttps://www.leipzig.de/kultur-und-freizeit/ver
- anstaltungen/eventsingle/event/das-entomonische-variete-der-forschungssta
- tion-vom-verschwinden
+ eltweiten Artensterbens bzw. konkreter: des Insektensterbens. Eine stille
+ \, oft unsichtbare ökologische Katastrophe und zugleich ein Weltverlust.
+  Denn was verschwindet\, sind nicht nur die Insekten\, sondern ebenso Wah
+ rnehmungsräume.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstalt
+ ungen/eventsingle/event/das-entomonische-variete-der-forschungsstation-vo
+ m-verschwinden
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/das-entomonische-variete-der-forschungsstation-vom-verschwinden
 BEGIN:VALARM

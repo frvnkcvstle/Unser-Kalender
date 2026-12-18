@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e03c956a6f3b@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:MOMENTAUFNAHME Das Fotoarchiv Mittelmann
 LOCATION:Haus Böttchergäßchen - Stadtgeschichtliches Museum\, Leipzig
-DESCRIPTION:0\,00–3\,00 €\n\nhttps://rausgegangen.de/events/momentauf
- nahme-das-fotoarchiv-mittelmann-171/
+DESCRIPTION:Mehr als 2.000 Glasnegative wurden 1988 auf dem Dachboden des
+  Wohnhauses Peterssteinweg 15 in der Leipziger Südvorstadt entdeckt\, da
+ runter etwa 1.800 Porträts von Frauen\, Männern und Kindern um 1930\, v
+ iele von ihnen Jüdinnen und Juden. Es handelt sich um das Archiv des jü
+ dischen Fotografen Abram Mittelmann\, der von 1909 bis 1938 in dem Haus m
+ it seiner Familie lebte und arbeitete.\n\n0\,00–3\,00 €\n\nhttps://ra
+ usgegangen.de/events/momentaufnahme-das-fotoarchiv-mittelmann-171/
 URL:https://rausgegangen.de/events/momentaufnahme-das-fotoarchiv-mittelma
  nn-171/
 BEGIN:VALARM

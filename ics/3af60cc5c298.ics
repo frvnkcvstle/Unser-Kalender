@@ -21,19 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3af60cc5c298@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T130000
 SUMMARY:Weihnachtsmarkt auf der Feinkost
 LOCATION:Feinkost\, Leipzig
-DESCRIPTION:<p>Der Weihnachtsmarkt auf dem Gelände der Feinkost in Leipz
- ig\, einem ehemaligen Brauereiareal\, begeistert mit seiner besonderen At
- mosphäre und einer wunderbaren Auswahl an einzigartigen Produkten.&nbsp\
- ;</p><p>Ob Porzellan\, Keramik und Schmuck\, Gestricktes und Gehäkeltes\
- , künstlerische Grafiken oder Zeichnungen – zahlreiche Kunsthandwerker
- /-innen und Händler/-innen bieten ihre kreativen Unikate an.\n\nfrei\n\n
- https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/ev
- ent/weihnachtsmarkt-1-20261219-3
+DESCRIPTION:Der Weihnachtsmarkt auf dem Gelände der Feinkost in Leipzig\
+ , einem ehemaligen Brauereiareal\, begeistert mit seiner besonderen Atmos
+ phäre und einer wunderbaren Auswahl an einzigartigen Produkten. Ob Porze
+ llan\, Keramik und Schmuck\, Gestricktes und Gehäkeltes\, künstlerische
+  Grafiken oder Zeichnungen – zahlreiche Kunsthandwerker/-innen und Hän
+ dler/-innen bieten ihre kreativen Unikate an.\n\nfrei\n\nhttps://www.leip
+ zig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsma
+ rkt-1-20261219-3
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/weihnachtsmarkt-1-20261219-3
 BEGIN:VALARM

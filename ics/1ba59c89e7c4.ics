@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1ba59c89e7c4@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T130000
 SUMMARY:Der Passagen-Rundgang in der Altstadt
 LOCATION:Leipzig Details\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/der-passagen-rundgang-in-der-altstadt-20261220
+DESCRIPTION:Wir nehmen Sie mit auf einem Spaziergang durch die zahlreiche
+ n Passagen\, Höfe und Durchgänge in der Leipziger Innenstadt. Dabei kö
+ nnen Sie die Vielfalt der architektonischen Gestaltung bestaunen und erfa
+ hren Wissenswertes über Geschichte und Gegenwart\, hören spannende Gesc
+ hichten über berühmte Bewohner und Besucher. Auf unserem Rundgang stell
+ en wir Ihnen die bekanntesten Passagen vor wie etwa Specks Hof oder die M
+ ädler-Passage mit Auerbachs Keller.\n\nhttps://www.leipzig.de/kultur-und
+ -freizeit/veranstaltungen/eventsingle/event/der-passagen-rundgang-in-der-
+ altstadt-20261220
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/der-passagen-rundgang-in-der-altstadt-20261220
 BEGIN:VALARM

@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:48c31c90af9f@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T213000
 SUMMARY:The Rock Christmas Dinner Show
@@ -29,12 +29,12 @@ LOCATION:Pentahotel\, Leipzig
 DESCRIPTION:Unsere Rock Christmas Dinner Show“ vereint in der Vorweihna
  chtszeit im Dezember die legendären Christmas-Songs und kulinarischen K
  östlichkeiten zu einer Komposition aus berauschendem Ohrenschmaus und fe
- insten Tafelfreuden\, welche Sie sich nicht entgehen lassen sollten.<br><
- br>Es duftet nach Bratensoße und frischen Knödeln\, der Tisch ist festl
- ich gedeckt und um Sie herum trägt jeder ein Lächeln im Gesicht. Nein\,
-  es ist noch nicht der 24. Dezember.\n\nAbgesagt\n\nhttps://www.leipzig.d
- e/kultur-und-freizeit/veranstaltungen/eventsingle/event/the-rock-christma
- s-dinner-show
+ insten Tafelfreuden\, welche Sie sich nicht entgehen lassen sollten. Es d
+ uftet nach Bratensoße und frischen Knödeln\, der Tisch ist festlich ged
+ eckt und um Sie herum trägt jeder ein Lächeln im Gesicht. Nein\, es ist
+  noch nicht der 24. Dezember.\n\nAbgesagt\n\nhttps://www.leipzig.de/kultu
+ r-und-freizeit/veranstaltungen/eventsingle/event/the-rock-christmas-dinne
+ r-show
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/the-rock-christmas-dinner-show
 BEGIN:VALARM

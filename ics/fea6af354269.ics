@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fea6af354269@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T130000
 SUMMARY:Bach in Leipzig
 LOCATION:Bach-Museum\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/bach-in-leipzig-20261220
+DESCRIPTION:thematische Führung durch die Dauerausstellung\n\nhttps://ww
+ w.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/bach-i
+ n-leipzig-20261220
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/bach-in-leipzig-20261220
 BEGIN:VALARM

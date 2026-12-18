@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a0417a240d54@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T200000
 SUMMARY:Gina & Glinda - im Winterwunderland
 LOCATION:Kammertheater\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/gina-glinda-im-winterwunderland
+DESCRIPTION:Es ist wieder soweit: Deutschlands bestes live singendes Drag
+  Duo kommt endlich wieder nach LEIPZIG! Lasst Euch diese fulminante Live 
+ Show von GINA COLADA und GLINDA GLANZ nicht entgehen. Schillernde Kleider
+ \, unzählige Anekdoten\, dunkle Geheimnisse sowie witzige Kapitel ihres 
+ Lebens warten auf Euch! Das sind 100% Travestie\, 100% Comedy und 100% li
+ ve Gesang\, kurzum: ein Garant für einen Lachmuskelkater! Gina & Glinda 
+ verstehen es\, aus dem Nähkästchen zu plaudern und dabei …\n\nhttps:/
+ /www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gin
+ a-glinda-im-winterwunderland
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/gina-glinda-im-winterwunderland
 BEGIN:VALARM

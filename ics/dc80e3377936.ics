@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dc80e3377936@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T190000
 DTEND;TZID=Europe/Berlin:20261220T210000
 SUMMARY:Konzert mit dem Böhlener Kammerchor
 LOCATION:Kirche Großstädteln\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/konzert-mit-dem-boehlener-kammerchor
+DESCRIPTION:Es erklingen adventliche und weihnachtliche Chorstücke von H
+ . Schütz\, M. Praetorius\, J. Eccard\, R. Jones\, Mendelssohn Bartholdy 
+ und anderen. Kammerchor Böhlen Kai Nestler\, Orgel Andreas Moritz\, Musi
+ kalische Leitung Carolin Creutz-Moritz\, Geistliches Wort.\n\nhttps://www
+ .leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/konzert
+ -mit-dem-boehlener-kammerchor
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/konzert-mit-dem-boehlener-kammerchor
 BEGIN:VALARM

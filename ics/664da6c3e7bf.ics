@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:664da6c3e7bf@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Sonderausstellung "Liebe auf den ersten Blick"
 LOCATION:GRASSI Museum für Angewandte Kunst Leipzig\, Leipzig
-DESCRIPTION:Preis an AK\n\nhttps://rausgegangen.de/events/sonderausstellu
- ng-liebe-auf-den-ersten-blick-20/
+DESCRIPTION:Das Museum zeigt Kunst\, Design und Fotografien des Sammlers 
+ Prof. Jochen Voigt. Im Zentrum der Ausstellung stehen frühe Fotografieve
+ rfahren\, Handzeichnungen\, Aquarellen und Radierungen des 19. Jahrhunder
+ ts sowie Industriedesign der 1920er und 30er Jahre.\n\nPreis an AK\n\nhtt
+ ps://rausgegangen.de/events/sonderausstellung-liebe-auf-den-ersten-blick-
+ 20/
 URL:https://rausgegangen.de/events/sonderausstellung-liebe-auf-den-ersten
  -blick-20/
 BEGIN:VALARM

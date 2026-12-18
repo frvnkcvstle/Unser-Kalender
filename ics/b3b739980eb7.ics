@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b3b739980eb7@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Ausstellung: GOLD. MACHT. PAPIER. Blick in die Sammlung
 LOCATION:Deutsches Buch- und Schriftmuseum\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/ausstellung-gold-macht
- -papier-blick-in-die-sammlung-16/
+DESCRIPTION:Ausstellung im Deutschen Buch- und Schriftmuseum der Deutsche
+ n Nationalbibliothek in Leipzig 29. November 2026 bis 14. März 2027 Seit
+  Jahrtausenden fasziniert das glänzende Gold: als Symbol von Schönheit 
+ und Macht\, von Transzendenz und Wissen\, aber auch von Hybris und Habgie
+ r. Die Ausstellung „ GOLD. MACHT.\n\nfrei\n\nhttps://rausgegangen.de/ev
+ ents/ausstellung-gold-macht-papier-blick-in-die-sammlung-16/
 URL:https://rausgegangen.de/events/ausstellung-gold-macht-papier-blick-in
  -die-sammlung-16/
 BEGIN:VALARM

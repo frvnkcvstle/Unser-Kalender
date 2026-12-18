@@ -21,17 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0465cbe5062b@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T140000
 DTEND;TZID=Europe/Berlin:20261218T160000
 SUMMARY:Öffentliche Führung zum Panorama „Antarktis“
 LOCATION:Panometer Leipzig\, Leipzig
-DESCRIPTION:In unserem Veranstaltungskalender finden Sie auch Termine\, d
- ie nicht von der Stadt Leipzig organisiert sind. Die Stadt Leipzig übern
- immt keine Verantwortung\, Haftung oder Gewähr für die Inhalte dieser V
- eranstaltungen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltu
- ngen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261
- 218-6
+DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
+ entsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261218-6
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261218-6
 BEGIN:VALARM

@@ -21,14 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0a8770c68bdf@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Vier Wände voller Kunst. Jüdische Familien und ihre Sammlungen 
  in Leipzig
 LOCATION:Museum der bildenden Künste Leipzig\, Leipzig
-DESCRIPTION:6\,00–12\,00 €\n\nhttps://rausgegangen.de/events/vier-wan
- de-voller-kunst-judische-familien-und-ihre-sammlunge-69/
+DESCRIPTION:Vier Wände voller Kunst präsentiert Gemälde\, Skulpturen u
+ nd Arbeiten auf Papier aus den Privatsammlungen von elf jüdischen Famili
+ en aus Leipzig: Erna und Wilhelm Breslauer\, Antonie (Toni) und Hermann H
+ alberstam\, Franziska und Max Heilpern\, Margarete und Max Hermann Heine\
+ , Martha und Henri Hinrichsen\, Clara (Cläre) und Gustav Kirstein\, Mori
+ tz Kraemer\, Karl Lilienfeld\, Marie und Friedrich Nachod\, Laura (Lore) 
+ und Carl Sonntag sowie die Brüder Moritz und Julius Ury.\n\n6\,00–12\,
+ 00 €\n\nhttps://rausgegangen.de/events/vier-wande-voller-kunst-judische
+ -familien-und-ihre-sammlunge-69/
 URL:https://rausgegangen.de/events/vier-wande-voller-kunst-judische-famil
  ien-und-ihre-sammlunge-69/
 BEGIN:VALARM

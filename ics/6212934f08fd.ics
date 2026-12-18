@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6212934f08fd@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Oberuferer Paradai- und Christgeburt Spiel
 LOCATION:Die Christengemeinschaft\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/oberuferer-paradai-und-christgeburt-spiel
+DESCRIPTION:Diese Weihnachtsspiele sind ein Zyklus aus spätmittelalterli
+ chen Mysterienspielen\, die erzählen biblische Geschichten in volkstüml
+ ichen Reimen und Liedern\, durchsetzt mit humorvollen Elementen.\n\nhttps
+ ://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/o
+ beruferer-paradai-und-christgeburt-spiel
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/oberuferer-paradai-und-christgeburt-spiel
 BEGIN:VALARM

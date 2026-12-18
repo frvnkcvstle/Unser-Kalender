@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3d3fa3397b24@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T104500
 DTEND;TZID=Europe/Berlin:20261220T124500
 SUMMARY:Emil und die Detektive
 LOCATION:Theater der Jungen Welt\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/emil-und-die-detektive-8
+DESCRIPTION:Emil Tischbein fährt zum ersten Mal allein nach Berlin. Mit 
+ dem Zug. Und im Gepäck ein kleines Vermögen von 250 Euro für seine Oma
+ . Vorsichtshalber sind die Scheine mit einer Sicherheitsnadel am Anzug be
+ festigt. Doch das Unglück passiert. Emil schläft während der Zugfahrt 
+ ein und das ganze Geld ist weg. Das kann nur einer gewesen sein: der Mann
+  mit dem karierten Hut! Emil nimmt kurzerhand die Verfolgung auf.\n\nhttp
+ s://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/
+ emil-und-die-detektive-8
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/emil-und-die-detektive-8
 BEGIN:VALARM

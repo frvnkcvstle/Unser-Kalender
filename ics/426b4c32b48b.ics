@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:426b4c32b48b@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T200000
 DTEND;TZID=Europe/Berlin:20261220T220000
 SUMMARY:Nachtwächter-Rundgang Leipzig
 LOCATION:Leipzig Erleben\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/nachtwaechter-rundgang-leipzig-20261220-3
+DESCRIPTION:Still ist die Stadt – doch ihre Geschichten sind wach\, so 
+ das Motto des Nachtwächters in Leipzig. „Eh das elektrische Licht die 
+ Dunkelheit vertreibt\, will ich euch erzählen\, wie’s einst war in Lei
+ pzigs finstren Gassen. Seit Jahrhunderten wacht meine Familie über Leipz
+ igs Nächte – nun ist’s an mir\, von alten Zeiten zu berichten.“ We
+ nn diese Worte in der abendlichen Dämmerung des Barthels Hofs erklingen\
+ , beginnt eine ganz besondere Reise durch das historische Leipzig.\n\nhtt
+ ps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event
+ /nachtwaechter-rundgang-leipzig-20261220-3
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/nachtwaechter-rundgang-leipzig-20261220-3
 BEGIN:VALARM

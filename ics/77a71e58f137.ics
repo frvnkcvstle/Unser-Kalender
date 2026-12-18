@@ -21,18 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:77a71e58f137@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T153000
 DTEND;TZID=Europe/Berlin:20261219T173000
 SUMMARY:„Orgel Spezial“ - mit alten und neuen Stücken zur Weihnacht 
  - Rico Feist an der Orgel
 LOCATION:Kirche Althen\, Leipzig
-DESCRIPTION:In unserem Veranstaltungskalender finden Sie auch Termine\, d
- ie nicht von der Stadt Leipzig organisiert sind. Die Stadt Leipzig übern
- immt keine Verantwortung\, Haftung oder Gewähr für die Inhalte dieser V
- eranstaltungen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltu
- ngen/eventsingle/event/orgel-spezial-mit-alten-und-neuen-stuecken-zur-wei
- hnacht-rico-feist-an-der-orgel
+DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
+ entsingle/event/orgel-spezial-mit-alten-und-neuen-stuecken-zur-weihnacht-
+ rico-feist-an-der-orgel
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/orgel-spezial-mit-alten-und-neuen-stuecken-zur-weihnacht-rico-fei
  st-an-der-orgel

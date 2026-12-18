@@ -21,13 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:09fd0bef2bf3@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T220000
 DTEND;TZID=Europe/Berlin:20261220T000000
 SUMMARY:Schwarzes Leipzig tanzt!
 LOCATION:Moritzbastei\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/schwarzes-leipzig-tanzt
+DESCRIPTION:Party auf 3 Floors mit Musik von Gothic\, Electro\, Industria
+ l bis Dark Rock\, Metal und Alternative präsentiert in den atmosphärisc
+ hen Räumen der Moritzbastei.\n\nhttps://www.leipzig.de/kultur-und-freize
+ it/veranstaltungen/eventsingle/event/schwarzes-leipzig-tanzt
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/schwarzes-leipzig-tanzt
 BEGIN:VALARM

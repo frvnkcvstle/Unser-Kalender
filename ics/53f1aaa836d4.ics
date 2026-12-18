@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:53f1aaa836d4@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T130000
 DTEND;TZID=Europe/Berlin:20261220T150000
 SUMMARY:Es bla einmal
 LOCATION:Cammerspiele Leipzig\, Leipzig
-DESCRIPTION:Bezahl so viel du magst\n\nhttps://www.leipzig.de/kultur-und-
- freizeit/veranstaltungen/eventsingle/event/es-bla-einmal-20261220-1
+DESCRIPTION:Es war einmal…blablabla: so fangen gewöhnliche Märchen an
+ \, nicht aber dieses. Gemeinsam mit dem Brotkäppchen schwappen wir ins S
+ chwappseits\, dem geheimen Land der Missverständnisse. Das Schwappseits 
+ wird bewohnt von fehlerhaften Charakteren\, welche durch Falschversteher\
+ , Buchstabendreher oder blühende Fantasien aus ihren ursprünglichen Ges
+ chichten gerissen werden und nun in veränderter Gestalt dort leben müss
+ en\, von wo es für sie kein Entkommen mehr gibt.\n\nBezahl so viel du ma
+ gst\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsi
+ ngle/event/es-bla-einmal-20261220-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/es-bla-einmal-20261220-1
 BEGIN:VALARM

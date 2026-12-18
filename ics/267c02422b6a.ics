@@ -21,17 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:267c02422b6a@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T130000
 DTEND;TZID=Europe/Berlin:20261219T150000
 SUMMARY:adventskonzert mit dem Kammerchor Madrigio und Regiobrass Leipzig
 LOCATION:Kirchenruine Wachau\, Leipzig
-DESCRIPTION:In unserem Veranstaltungskalender finden Sie auch Termine\, d
- ie nicht von der Stadt Leipzig organisiert sind. Die Stadt Leipzig übern
- immt keine Verantwortung\, Haftung oder Gewähr für die Inhalte dieser V
- eranstaltungen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltu
- ngen/eventsingle/event/adventskonzert-mit-dem-kammerchor-madrigio-und-reg
- iobrass-leipzig
+DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
+ entsingle/event/adventskonzert-mit-dem-kammerchor-madrigio-und-regiobrass
+ -leipzig
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/adventskonzert-mit-dem-kammerchor-madrigio-und-regiobrass-leipzig
 BEGIN:VALARM

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:348bbc010c2e@unsere-unternehmungen
+DTSTAMP:20261218T040557Z
+DTSTART;TZID=Europe/Berlin:20261226T103000
+DTEND;TZID=Europe/Berlin:20261226T123000
+SUMMARY:Familienführung „Tierische Helden im Eis - Auf zu Robbe\, Wal 
+ und Pinguin“ (45 Minuten)
+LOCATION:Panometer Leipzig\, Leipzig
+DESCRIPTION:Eis\, Schnee und heftige Winterstürme - die Antarktis ersche
+ int wie eine der lebensfeindlichsten Regionen unserer Erde. Und doch ist 
+ sie voller Leben. In dieser packenden Familienführung durch die Panorama
+ ausstellung ANTARKTIS begebt Ihr Euch auf eine spannende Entdeckungsreise
+  zu den tierischen Einwohnern des kältesten Kontinents.\n\nhttps://www.l
+ eipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/familienf
+ uehrung-tierische-helden-im-eis-auf-zu-robbe-wal-und-pinguin-45-minuten-2
+ 0261226-1
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/familienfuehrung-tierische-helden-im-eis-auf-zu-robbe-wal-und-pin
+ guin-45-minuten-20261226-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

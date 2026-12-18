@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8a5ae9e0613b@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:KRIPPENWELTEN - Zusatzausstellung
 LOCATION:Kunstkraftwerk Leipzig\, Leipzig
-DESCRIPTION:2\,00 €\n\nhttps://rausgegangen.de/events/krippenwelten-zus
- atzausstellung-9/
+DESCRIPTION:Die Ausstellung „Krippenwelten” präsentiert eine vielfä
+ ltige Auswahl an Krippen aus zahlreichen Ländern und Kontinenten. Tauche
+  ein in eine außergewöhnliche Weihnachtswelt und entdecke die faszinier
+ ende Vielfalt internationaler Krippenkunst. Die einzigartige Zusammenstel
+ lung von Kunstwerken verschiedener Künstler aus aller Welt nimmt dich mi
+ t auf eine Reise durch unterschiedliche Länder\, Kulturen und Weihnachts
+ traditionen.\n\n2\,00 €\n\nhttps://rausgegangen.de/events/krippenwelten
+ -zusatzausstellung-9/
 URL:https://rausgegangen.de/events/krippenwelten-zusatzausstellung-9/
 BEGIN:VALARM
 ACTION:DISPLAY

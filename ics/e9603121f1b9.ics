@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e9603121f1b9@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Der Hobbit (8+)
 LOCATION:Figurentheaterzentrum Westflügel\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/der-hobbit-8-20261220-1
+DESCRIPTION:Weit über die Nebelberge kalt Zu Kerkern tief und Höhlen al
+ t Da zieh’n wir hin eh’ der Tag beginnt Zu suchen das bleich-verwunsc
+ h’ne Gold. Bilbo Beutlin\, ein Hobbit in den besten Jahren\, ist gar ke
+ in Freund von Aufregungen. Wenn er daher geahnt hätte\, was der Zauberer
+  Gandalf bei seinem überraschenden Besuch im Schilde führte\, wer weiß
+  – vielleicht hätte er ihm die Tür seiner beschaulichen Höhle vor de
+ r Nase zugeschlagen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/verans
+ taltungen/eventsingle/event/der-hobbit-8-20261220-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/der-hobbit-8-20261220-1
 BEGIN:VALARM

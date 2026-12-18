@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:84f8b566687c@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T093000
 DTEND;TZID=Europe/Berlin:20261218T113000
 SUMMARY:ANOUK - für Schulen und Kindergärten
 LOCATION:Historischer Spiegelpalast Leipzig\, Leipzig
-DESCRIPTION:12\,90 €\n\nhttps://rausgegangen.de/events/anouk-fur-schule
- n-und-kindergarten-11/
+DESCRIPTION:Anouk ist ein hilfsbereites Mädchen\, das Schlafengehen hass
+ t - bis sie eines Nachts voller Vorfreude ins Bett geht. Ihre Eltern ahne
+ n nicht\, dass sich jede Nacht eine magische Tür öffnet\, die Anouk in 
+ fantasievolle Abenteuer führt. Sie erlebt aufregende Piraten-Schatzsuche
+ n\, Dschungelprüfungen und trifft bunte Charaktere auf einem Jahrmarkt. 
+ Anouk hilft anderen Kindern und lernt\, dass Mut oft bedeutet\, sich den 
+ eigenen Ängsten zu stellen.\n\n12\,90 €\n\nhttps://rausgegangen.de/eve
+ nts/anouk-fur-schulen-und-kindergarten-11/
 URL:https://rausgegangen.de/events/anouk-fur-schulen-und-kindergarten-11/
 BEGIN:VALARM
 ACTION:DISPLAY

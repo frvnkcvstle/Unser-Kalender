@@ -21,19 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:adc234da8dba@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T220000
 SUMMARY:Prime Cats - Comedy Show
 LOCATION:Phat Cat Comedy Club\, Leipzig
-DESCRIPTION:<b>Phat Cat Comedy Club</b> - LIVE Stand-Up Comedy im Herzen 
- Leipzigs!<br>Schnappt euch euer Lieblingsgetränk und erlebt einen tollen
-  Abend mit einer bunten Mischung aus bekannten Comedians und Newcomer*inn
- en! <br>Euch erwartet ein intensives Lachmuskeltraining\, bei dem ihr gar
- antiert einen Muskelkater davon tragt - mit bester Live-Unterhaltung durc
- h die heißesten Comedians aus ganz Deutschland und der Leipziger Szene.\
- n\n17\,50–85\,40 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/vera
- nstaltungen/eventsingle/event/prime-cats-comedy-show-24
+DESCRIPTION:Phat Cat Comedy Club - LIVE Stand-Up Comedy im Herzen Leipzig
+ s! Schnappt euch euer Lieblingsgetränk und erlebt einen tollen Abend mit
+  einer bunten Mischung aus bekannten Comedians und Newcomer*innen! Euch e
+ rwartet ein intensives Lachmuskeltraining\, bei dem ihr garantiert einen 
+ Muskelkater davon tragt - mit bester Live-Unterhaltung durch die heißest
+ en Comedians aus ganz Deutschland und der Leipziger Szene.\n\n17\,50–85
+ \,40 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
+ entsingle/event/prime-cats-comedy-show-24
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/prime-cats-comedy-show-24
 BEGIN:VALARM

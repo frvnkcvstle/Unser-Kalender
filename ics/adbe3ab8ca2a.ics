@@ -21,19 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:adbe3ab8ca2a@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T213000
 SUMMARY:Stand-Up Comedyshow - Karli Comedy Club
 LOCATION:Karli Comedy Club\, Leipzig
 DESCRIPTION:Jeden Freitag und Samstag erwarten euch im Leipziger Comedy C
  lub ein Mix aus 4-6 deutschlandweiten Comedians und regionalen Newcomern.
-  <br>Das Besondere: Wer an den jeweiligen Abenden auftritt\, bleibt eine 
- Überraschung. Es kommt auch immer wieder vor\, dass bekannte Stars die B
- ühne betreten und das Publikum mit ihren Auftritten begeistern. So wird 
- jeder Abend zu einem einzigartigen Erlebnis voller Humor und Unterhaltung
- .\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsing
- le/event/stand-up-comedyshow-karli-comedy-club-25
+  Das Besondere: Wer an den jeweiligen Abenden auftritt\, bleibt eine Übe
+ rraschung. Es kommt auch immer wieder vor\, dass bekannte Stars die Bühn
+ e betreten und das Publikum mit ihren Auftritten begeistern. So wird jede
+ r Abend zu einem einzigartigen Erlebnis voller Humor und Unterhaltung.\n\
+ nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/e
+ vent/stand-up-comedyshow-karli-comedy-club-25
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/stand-up-comedyshow-karli-comedy-club-25
 BEGIN:VALARM

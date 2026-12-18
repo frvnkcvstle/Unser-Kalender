@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:925f0f506f1c@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Gabriela Jolowicz. Pool und Prime
 LOCATION:Museum für Druckkunst\, Leipzig
-DESCRIPTION:8\,00 €\n\nhttps://rausgegangen.de/events/gabriela-jolowicz
- -pool-und-prime-69/
+DESCRIPTION:Gabriela Jolowicz. Pool und PrimeAusstellungsdauer: 12.09.202
+ 6 – 14.02.2027Eröffnung: 11.09.\, 19:00 Uhr (kostenfrei) Mit „Pool 
+ and Prime“ präsentiert das Museum für Druckkunst Leipzig großforma
+ tige Holzschnitte der Berliner Künstlerin Gabriela Jolowicz. Die Absolv
+ entin der HGB gehört heute zu den wichtigsten Stimmen des zeitgenössi
+ schen Holzschnitts in Deutschland.\n\n8\,00 €\n\nhttps://rausgegangen.d
+ e/events/gabriela-jolowicz-pool-und-prime-69/
 URL:https://rausgegangen.de/events/gabriela-jolowicz-pool-und-prime-69/
 BEGIN:VALARM
 ACTION:DISPLAY

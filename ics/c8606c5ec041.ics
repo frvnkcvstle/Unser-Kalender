@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c8606c5ec041@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T163000
 DTEND;TZID=Europe/Berlin:20261220T183000
 SUMMARY:Orgelmusik im Advent
 LOCATION:Kirche Dölzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/orgelmusik-im-advent
+DESCRIPTION:Paul-Wäge-Str. 2 04435 Schkeuditz 0341 9410232 www.kirche-ma
+ rkranstädterland-rückmarsdorf-dölzig.de\n\nhttps://www.leipzig.de/kult
+ ur-und-freizeit/veranstaltungen/eventsingle/event/orgelmusik-im-advent
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/orgelmusik-im-advent
 BEGIN:VALARM

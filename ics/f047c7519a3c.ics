@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f047c7519a3c@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Dauerausstellung kostenfrei für alle
 LOCATION:GRASSI Museum für Angewandte Kunst Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/dauerausstellung-koste
- nfrei-fur-alle-867/
+DESCRIPTION:Ab 2024 ist der Eintritt in die Ständige Ausstellung für al
+ le kostenfrei! Die Dauerausstellung des Museums zeigt auf zwei Etagen und
+  insgesamt 3.500 Quadratmetern Kunsthandwerk und Design von der Antike bi
+ s zur Gegenwart.\n\nfrei\n\nhttps://rausgegangen.de/events/dauerausstellu
+ ng-kostenfrei-fur-alle-867/
 URL:https://rausgegangen.de/events/dauerausstellung-kostenfrei-fur-alle-8
  67/
 BEGIN:VALARM

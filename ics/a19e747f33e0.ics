@@ -21,17 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a19e747f33e0@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20261224
 SUMMARY:"Elster\, Marder\, Hand und Fuß“ - Siebdruckausstellung von An
  drea Rausch
 LOCATION:Bibliothek Plagwitz "Georg Maurer"\, Leipzig
-DESCRIPTION:<p>Andrea Rausch ist Künstlerin aus Leipzig und verbindet Na
- tur\, Tiere und Anatomie in ihren Siebdrucken. Präzision trifft auf Fant
- asie und feinen Humor. So entstehen neue Blickwinkel auf das Vertraute.</
- p>\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsin
- gle/event/elster-marder-hand-fuss-siebdruckausstellung-von-andrea-rausch
+DESCRIPTION:Andrea Rausch ist Künstlerin aus Leipzig und verbindet Natur
+ \, Tiere und Anatomie in ihren Siebdrucken. Präzision trifft auf Fantasi
+ e und feinen Humor. So entstehen neue Blickwinkel auf das Vertraute.\n\nh
+ ttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/eve
+ nt/elster-marder-hand-fuss-siebdruckausstellung-von-andrea-rausch
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/elster-marder-hand-fuss-siebdruckausstellung-von-andrea-rausch
 BEGIN:VALARM

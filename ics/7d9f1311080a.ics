@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7d9f1311080a@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T200000
 SUMMARY:Kameleon Comedy - präsentiert vom TheaterPACK
 LOCATION:Laden auf Zeit\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/kameleon-comedy-praesentiert-vom-theaterpack-2
+DESCRIPTION:Open Mic für verschiedene Genres\, moderiert und veranstalte
+ t von Karl Röthner und Ray\, beide seit Jahren in der Leipziger Comedysz
+ ene aktiv. Die erste Hälfte ist ein eher klassisches Stand Up Comedy Ope
+ n Mic\, bei dem vier Comedians neues Material austesten oder rundspielen 
+ können. Der zweite Teil wird eine Überraschung – musikalische Einlage
+ \, Improvisationsspiel mit dem Publikum oder etwas vollkommen anderes.\n\
+ nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/e
+ vent/kameleon-comedy-praesentiert-vom-theaterpack-2
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/kameleon-comedy-praesentiert-vom-theaterpack-2
 BEGIN:VALARM

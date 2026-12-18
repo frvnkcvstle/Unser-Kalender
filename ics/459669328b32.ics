@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:459669328b32@unsere-unternehmungen
+DTSTAMP:20261218T040557Z
+DTSTART;TZID=Europe/Berlin:20261222T200000
+DTEND;TZID=Europe/Berlin:20261222T220000
+SUMMARY:Test Cats - Comedy Show
+LOCATION:Phat Cat Comedy Club\, Leipzig
+DESCRIPTION:TEST CATS AM DIENSTAG Die perfekte Mischung aus Comedy und Ba
+ d-Vibe-Detox: 4 Comedians präsentieren je bis zu 15 Minuten ihr neues un
+ d bestes Material. Dazu das Rage-Cats-Special: Gäste schreiben ihren All
+ tagsfrust auf einen Zettel – Gemeinsam mit dem Publikum befreien wir di
+ ch von deinem Rage und dein schlechter Tag wird zur besten Pointe des Abe
+ nds.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/events
+ ingle/event/test-cats-comedy-show-24
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/test-cats-comedy-show-24
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

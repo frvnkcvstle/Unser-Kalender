@@ -21,16 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fb3b67e47e15@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:Die Csardasfürstin
 LOCATION:Musikalische Komödie\, Leipzig
-DESCRIPTION:Operette in drei Akten Text von Leo Stein und Béla Jenbac<br
- >hDauer: 2 1?/?2 Stunden 1 Pause ab 14 Jahren<br><br>Mit der „Csárdás
- fürstin“ etablierte sich Emmerich Kálmán endgültig als einer der ga
- nz Großen in der Traumfabrik der Operette.\n\nhttps://www.leipzig.de/kul
- tur-und-freizeit/veranstaltungen/eventsingle/event/die-csardasfuerstin-1
+DESCRIPTION:Operette in drei Akten Text von Leo Stein und Béla Jenbac hD
+ auer: 2 1?/?2 Stunden 1 Pause ab 14 Jahren Mit der „Csárdásfürstin
+ “ etablierte sich Emmerich Kálmán endgültig als einer der ganz Groß
+ en in der Traumfabrik der Operette.\n\nhttps://www.leipzig.de/kultur-und-
+ freizeit/veranstaltungen/eventsingle/event/die-csardasfuerstin-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/die-csardasfuerstin-1
 BEGIN:VALARM

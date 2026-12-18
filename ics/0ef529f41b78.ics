@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0ef529f41b78@unsere-unternehmungen
+DTSTAMP:20261218T040557Z
+DTSTART;TZID=Europe/Berlin:20261226T200000
+DTEND;TZID=Europe/Berlin:20261226T220000
+SUMMARY:Roman Raschke - ICH MUSS HIER NICHTS!
+LOCATION:Kabarett SanftWut in der Mädler-Passage\, Leipzig
+DESCRIPTION:ROMAN RASCHKE wurde die Kunst buchstäblich in die Wiege gele
+ gt. In einer Künstlerfamilie aufgewachsen\, erhielt er durch seine Groß
+ mutter\, eine Musikpädagogin\, früh Klavierunterricht. Doch statt sich 
+ ausschließlich der Klassik zu widmen\, entdeckte er schon bald seine Lei
+ denschaft für Rock und Pop.\n\nhttps://www.leipzig.de/kultur-und-freizei
+ t/veranstaltungen/eventsingle/event/roman-raschke-ich-muss-hier-nichts-8
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/roman-raschke-ich-muss-hier-nichts-8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

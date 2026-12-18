@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:99adb54774cc@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T130000
 SUMMARY:Hochgestapelt! Etageren Workshop
 LOCATION:Tirod Art Keramik\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/hochgestapelt-etageren-workshop-1
+DESCRIPTION:Aus Tellern\, Schalen und Tassen entsteht dein ganz persönli
+ ches Lieblingsstück! Ob für Süßes\, Schmuck oder kleine Schätze: Du 
+ stellst deine Etagere nach deinen Vorstellungen zusammen. Dabei hast du z
+ wei Möglichkeiten: Variante 1: Aussuchen\, zusammenbauen und mitnehmen D
+ u wählst aus unseren bereits fertig glasierten und gebrannten Keramikst
+ ücken deine Lieblingskombination aus.\n\nhttps://www.leipzig.de/kultur-u
+ nd-freizeit/veranstaltungen/eventsingle/event/hochgestapelt-etageren-work
+ shop-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/hochgestapelt-etageren-workshop-1
 BEGIN:VALARM

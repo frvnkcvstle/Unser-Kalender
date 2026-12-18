@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:25afe4ef3a61@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T203000
 DTEND;TZID=Europe/Berlin:20261219T223000
 SUMMARY:ComedyTour Leipzig
 LOCATION:Westseite Thomaskirche\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/comedytour-leipzig-1
+DESCRIPTION:ComedyTour Leipzig – Das Original Leipzigs rollende ComedyS
+ how! Wenn Sie auf Humor abfahren\, dürfen Sie diesen Bus nicht verpassen
+ . Rollen Sie mit unseren Comedy-Experten durch Leipzig und entdecken Sie 
+ die Stadt von ihrer witzigsten Seite. Zahlreiche Gags\, Geschichten und u
+ ngewöhnliche Aktionen machen die Tour zu einem innovativen Comedy Erlebn
+ is. Zudem können Sie während unserer Bus-Show einen Blick auf einige Si
+ ghtseeing Highlights der Stadt erhaschen.\n\nhttps://www.leipzig.de/kultu
+ r-und-freizeit/veranstaltungen/eventsingle/event/comedytour-leipzig-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/comedytour-leipzig-1
 BEGIN:VALARM

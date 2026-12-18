@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7c2092f4a12c@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Anouk - Das Kindermusical
@@ -29,10 +29,9 @@ LOCATION:Historischer Spiegelpalast\, Leipzig
 DESCRIPTION:Entdecken Sie mit ANOUK das neue und mit Spannung erwartete K
  indermusical für die ganze Familie. Basierend auf den beliebten Kinderb
  üchern von Hendrikje Balsmeyer und Peter Maffay entsteht derzeit eine be
- eindruckende Inszenierung für Kinder ab vier Jahren.<br><br>Anouk ist ei
- n liebenswertes und hilfsbereites Mädchen.\n\nhttps://www.leipzig.de/kul
- tur-und-freizeit/veranstaltungen/eventsingle/event/anouk-das-kindermusica
- l-5
+ eindruckende Inszenierung für Kinder ab vier Jahren. Anouk ist ein liebe
+ nswertes und hilfsbereites Mädchen.\n\nhttps://www.leipzig.de/kultur-und
+ -freizeit/veranstaltungen/eventsingle/event/anouk-das-kindermusical-5
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/anouk-das-kindermusical-5
 BEGIN:VALARM

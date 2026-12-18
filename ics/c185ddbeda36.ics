@@ -21,14 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c185ddbeda36@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261221T190000
 DTEND;TZID=Europe/Berlin:20261221T210000
 SUMMARY:Eisen\, Dampf und roter Plüsch - Die extravagante Dinnershow GAN
  Z GANS ANDERS
 LOCATION:Wilhelm-Leuschner-Platz\, Leipzig
-DESCRIPTION:94€–154€\n\nhttps://rausgegangen.de/events/eisen-dampf-
- und-roter-plusch-die-extravagante-dinnershow-gan-58/
+DESCRIPTION:Die extravagante Dinnershow entführt Sie 2026 in die Pionier
+ zeit der Eisenbahn. In eine Zeit\, als die Lokomotiven noch Dampfross hie
+ ßen und roter Samt in holzgetäfelten Abteilen schimmerte. Der Spiegelpa
+ last auf dem Wilhelm-Leuschner-Platz wird zum Salonwagen erster Klasse un
+ d unser Sternekoch Lord Stone lädt zum Dinner in den Speisewagen. Erlebe
+ n Sie eine Reise in die Vergangenheit und um die halbe Welt.\n\n94€–1
+ 54€\n\nhttps://rausgegangen.de/events/eisen-dampf-und-roter-plusch-die-
+ extravagante-dinnershow-gan-58/
 URL:https://rausgegangen.de/events/eisen-dampf-und-roter-plusch-die-extra
  vagante-dinnershow-gan-58/
 BEGIN:VALARM

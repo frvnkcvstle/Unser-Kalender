@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2e249ffae502@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T090000
 DTEND;TZID=Europe/Berlin:20261219T110000
 SUMMARY:„Stadtraum - Beat“ / Farbholzschnitte von Sebastian Harwardt
 LOCATION:Globus Galerie / Dependance im M.F.G.\, Leipzig
-DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/stadtraum
- -beat-farbholzschnitte-von-sebastian-harwardt-35/
+DESCRIPTION:Zur Ausstellung STADTRAUM - BEAT: Sebastian Harwardt konnte i
+ n den letzten Jahren ringsum viel Aufmerksamkeit und Anerkennung erfahren
+  – mit Würdigungen\, Ausstellungen\, Stipendien und Ankäufen. Nicht z
+ uletzt erschien in der 35. Jahresschrift für Künstlerbücher und Handpr
+ essendrucke 2026 ein Beitrag zu seinen Arbeiten\, haptisch ergänzt mit e
+ inem unikaten Farbholzschnitt Harwardts in jedem Heft. Nach der erfolgrei
+ chen Sonderschau auf der 35.\n\nkeine Preisangabe\n\nhttps://rausgegangen
+ .de/events/stadtraum-beat-farbholzschnitte-von-sebastian-harwardt-35/
 URL:https://rausgegangen.de/events/stadtraum-beat-farbholzschnitte-von-se
  bastian-harwardt-35/
 BEGIN:VALARM

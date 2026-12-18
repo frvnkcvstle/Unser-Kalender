@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:94c03452136d@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T130000
 SUMMARY:Rundgang Geschichten und Geschichte
 LOCATION:Leipzig Erleben\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/rundgang-geschichten-und-geschichte-20261220-3
+DESCRIPTION:Die Route des beliebten Rundganges führt entlang der wichtig
+ sten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charm
+ anten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist
+  er nicht nur informativ\, sondern auch eine Reise in die Welt der Leipzi
+ ger Eigenheiten.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstalt
+ ungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261220-3
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/rundgang-geschichten-und-geschichte-20261220-3
 BEGIN:VALARM

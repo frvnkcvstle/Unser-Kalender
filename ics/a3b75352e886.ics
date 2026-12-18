@@ -21,18 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a3b75352e886@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T180000
 DTEND;TZID=Europe/Berlin:20261219T200000
 SUMMARY:Stand-Up Comedy: Early Show
 LOCATION:Phat Cat Comedy Club\, Leipzig
-DESCRIPTION:<b>Willkommen beim Phat Cat Comedy Club!</b><br>Du hast Lust 
- auf Standup Comedy im klassischen Comedy Club Ambiente? Hier kannst du je
- den Samstag eine Stunde durchlachen!Der Phat Cat Comedy Club ist einer de
- r beliebtesten Comedy Clubs Deutschlands – mitten im Leipziger Zentrum\
- , im einzigartigen historischen Kellergewölbe.\n\nhttps://www.leipzig.de
- /kultur-und-freizeit/veranstaltungen/eventsingle/event/stand-up-comedy-ea
- rly-show-36
+DESCRIPTION:Willkommen beim Phat Cat Comedy Club! Du hast Lust auf Standu
+ p Comedy im klassischen Comedy Club Ambiente? Hier kannst du jeden Samsta
+ g eine Stunde durchlachen!Der Phat Cat Comedy Club ist einer der beliebte
+ sten Comedy Clubs Deutschlands – mitten im Leipziger Zentrum\, im einzi
+ gartigen historischen Kellergewölbe.\n\nhttps://www.leipzig.de/kultur-un
+ d-freizeit/veranstaltungen/eventsingle/event/stand-up-comedy-early-show-3
+ 6
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/stand-up-comedy-early-show-36
 BEGIN:VALARM

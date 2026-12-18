@@ -21,15 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:af2b17dee93a@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T150000
 DTEND;TZID=Europe/Berlin:20261220T170000
 SUMMARY:Adventskonzert mit dem Chor der aktiven Senioren + Weihnachtsbaum
   schmücken
 LOCATION:Erlöserkirche Thonberg\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/adventskonzert-mit-dem-chor-der-aktiven-senioren-weihnach
- tsbaum-schmuecken
+DESCRIPTION:Konzert und anschließend gemütliches Beisammensein und Schm
+ ücken des Weihnachtsbaums.\n\nhttps://www.leipzig.de/kultur-und-freizeit
+ /veranstaltungen/eventsingle/event/adventskonzert-mit-dem-chor-der-aktive
+ n-senioren-weihnachtsbaum-schmuecken
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/adventskonzert-mit-dem-chor-der-aktiven-senioren-weihnachtsbaum-s
  chmuecken

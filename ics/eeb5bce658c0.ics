@@ -21,19 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eeb5bce658c0@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261219
 SUMMARY:Ausstellung zum Architekturpreis der Stadt Leipzig zur Förderung
   der Baukultur 2027
 LOCATION:Neues Rathaus\, Leipzig
-DESCRIPTION:<p>Vom 2. bis zum 18. Dezember 2026 sind in der Unteren Wande
- lhalle des Neuen Rathauses alle 42 eingereichten Projekte zum Architektur
- preis der Stadt Leipzig zur Förderung der Baukultur 2027 zu sehen. Entde
- cken Sie\, wie die Bauprojekte und Freiräume Leipzig prägen.\n\nhttps:/
- /www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/aus
- stellung-zum-architekturpreis-der-stadt-leipzig-zur-foerderung-der-baukul
- tur-2027
+DESCRIPTION:Vom 2. bis zum 18. Dezember 2026 sind in der Unteren Wandelha
+ lle des Neuen Rathauses alle 42 eingereichten Projekte zum Architekturpre
+ is der Stadt Leipzig zur Förderung der Baukultur 2027 zu sehen. Entdecke
+ n Sie\, wie die Bauprojekte und Freiräume Leipzig prägen.\n\nhttps://ww
+ w.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/ausste
+ llung-zum-architekturpreis-der-stadt-leipzig-zur-foerderung-der-baukultur
+ -2027
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/ausstellung-zum-architekturpreis-der-stadt-leipzig-zur-foerderung
  -der-baukultur-2027

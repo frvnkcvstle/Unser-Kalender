@@ -21,14 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:445e64c255f1@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Marie Rose Klee - Die Butter steht wirklich im Kühlschrank!
 LOCATION:Kabarett SanftWut in der Mädler-Passage\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/marie-rose-klee-die-butter-steht-wirklich-im-kuehlschrank
- -3
+DESCRIPTION:Was passiert\, wenn eine Psychologin und Paarberaterin beschl
+ ießt\, Beziehungen nicht mehr zu therapieren – sondern auf die Bühne 
+ zu bringen? Marie Rose Klee nimmt ihr Publikum mit in eine ebenso vertrau
+ te wie absurde Welt: Paartherapie\, Alltagsmissverständnisse\, emotional
+ e Kurzschlüsse – und die große Frage\, warum wir uns eigentlich stän
+ dig lieben und nerven.\n\nhttps://www.leipzig.de/kultur-und-freizeit/vera
+ nstaltungen/eventsingle/event/marie-rose-klee-die-butter-steht-wirklich-i
+ m-kuehlschrank-3
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/marie-rose-klee-die-butter-steht-wirklich-im-kuehlschrank-3
 BEGIN:VALARM

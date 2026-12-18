@@ -21,18 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:acefc0cf1c71@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270104
 SUMMARY:Leipziger Weihnachtscircus 2026 - Zirkus Aeros
 LOCATION:Festplatz am Cottaweg\, Leipzig
-DESCRIPTION:<p>Der Leipziger Weihnachtscircus gastiert in diesem Winter u
- nter dem Titel „Infinity – Grenzenlose Artistik“ auf dem Kleinmesse
- platz am Cottaweg in Leipzig und bietet eine Show voller Höhepunkte\, Em
- otionen und internationaler Spitzenartistik.</p><p>Für die neue Showprod
- uktion kommen exklusive Künstlerinnen und Künstler aus der ganzen Welt 
- nach Leipzig.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltung
- en/eventsingle/event/weihnachtszirkus-mit-dem-zirkus-aeros-2-1-1-1
+DESCRIPTION:Der Leipziger Weihnachtscircus gastiert in diesem Winter unte
+ r dem Titel „Infinity – Grenzenlose Artistik“ auf dem Kleinmessepla
+ tz am Cottaweg in Leipzig und bietet eine Show voller Höhepunkte\, Emoti
+ onen und internationaler Spitzenartistik. Für die neue Showproduktion ko
+ mmen exklusive Künstlerinnen und Künstler aus der ganzen Welt nach Leip
+ zig.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/events
+ ingle/event/weihnachtszirkus-mit-dem-zirkus-aeros-2-1-1-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/weihnachtszirkus-mit-dem-zirkus-aeros-2-1-1-1
 BEGIN:VALARM

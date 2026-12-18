@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:716f9151a511@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T143000
 DTEND;TZID=Europe/Berlin:20261220T163000
 SUMMARY:Bootsfahrt im Advent
 LOCATION:Bootsverleih Klingerweg\, Leipzig
-DESCRIPTION:19\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/vera
- nstaltungen/eventsingle/event/bootsfahrt-im-advent-20261220
+DESCRIPTION:Bei Glühwein und Weihnachtsgebäck zünden wir ein Lichtlein
+  an im festlich geschmückten Boot. Gönnen Sie sich in dieser Saison der
+  Vorfreude etwas Besonderes: Eine Fahrt durch Leipzigs Kanäle im Advent.
+  Erleben Sie die Romantik der prächtigen Industriebauten\, das Plätsche
+ rn der jetzt angenehm ruhigen Kanäle in dieser ganz besonderen Zeit des 
+ Jahres.\n\n19\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veran
+ staltungen/eventsingle/event/bootsfahrt-im-advent-20261220
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/bootsfahrt-im-advent-20261220
 BEGIN:VALARM

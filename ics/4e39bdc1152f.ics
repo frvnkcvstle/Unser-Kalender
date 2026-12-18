@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4e39bdc1152f@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Flohmarkt Kaufland Zeitz Ost 19.12
 LOCATION:Veranstaltungsagentur MB (Freigelände)\, Zeitz
-DESCRIPTION:https://www.marktcom.de/veranstaltung/flohmarkt-kaufland-zeit
- z-ost-19-12-in-06712-zeitz
+DESCRIPTION:Am Samstag 19.12 letzter Flohmarkt in 2026 Die Temperaturen g
+ eben es her (6-10grad) Jetzt muss es nur noch trocken bleiben... Der Mark
+ t für Zeitz und Umgebung . von 9-16Uhr (bei hohen Temperaturen abweichen
+ d) wieder Flohmarkt auf dem Gelände des Kaufland Ost in Zeitz Aufbau/Anr
+ eise 7-8.30Uhr. STANDVERGABE GARANTIERT!!! KEINER WIRD AUS PLATZGRÜNDEN 
+ WIEDER WEGEGESCHICKT. Auto am Stand \, Standtiefe ca. 2.50m . Der erste l
+ aufende Meter 11 Euro und jeder weitere 6 Euro.\n\nhttps://www.marktcom.d
+ e/veranstaltung/flohmarkt-kaufland-zeitz-ost-19-12-in-06712-zeitz
 URL:https://www.marktcom.de/veranstaltung/flohmarkt-kaufland-zeitz-ost-19
  -12-in-06712-zeitz
 BEGIN:VALARM

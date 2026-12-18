@@ -21,18 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3298bc651078@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T220000
 SUMMARY:Der Girschkarten
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:Auftragswerk des Schauspiel Leipzig<br>Der Girschkarten (UA)<
- br>von Lukas Rietzschel <br>Komödie nach Anton Tschechow <br>Regie: Enri
- co Lübbe <br><br>Umstellt von zwei Neubausiedlungen steht noch ein altes
-  Haus in seinem verwilderten Garten. Dort trifft die Familie zusammen\, u
- m zu entscheiden\, wie es weitergeht mit Haus und Grundstück.\n\nhttps:/
- /www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der
- -girschkarten-3
+DESCRIPTION:Auftragswerk des Schauspiel Leipzig Der Girschkarten (UA) von
+  Lukas Rietzschel Komödie nach Anton Tschechow Regie: Enrico Lübbe Umst
+ ellt von zwei Neubausiedlungen steht noch ein altes Haus in seinem verwil
+ derten Garten. Dort trifft die Familie zusammen\, um zu entscheiden\, wie
+  es weitergeht mit Haus und Grundstück.\n\nhttps://www.leipzig.de/kultur
+ -und-freizeit/veranstaltungen/eventsingle/event/der-girschkarten-3
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/der-girschkarten-3
 BEGIN:VALARM

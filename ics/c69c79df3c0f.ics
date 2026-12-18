@@ -21,18 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c69c79df3c0f@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T180000
 DTEND;TZID=Europe/Berlin:20261218T200000
 SUMMARY:A Symphony of Carols – Konzert des Jugendsinfonieorchesters Lei
  pzig
 LOCATION:Peterskirche\, Leipzig
-DESCRIPTION:In unserem Veranstaltungskalender finden Sie auch Termine\, d
- ie nicht von der Stadt Leipzig organisiert sind. Die Stadt Leipzig übern
- immt keine Verantwortung\, Haftung oder Gewähr für die Inhalte dieser V
- eranstaltungen.\n\n20\,00 €\n\nhttps://www.leipzig.de/kultur-und-freize
- it/veranstaltungen/eventsingle/event/a-symphony-of-carols-konzert-des-jug
- endsinfonieorchesters-leipzig
+DESCRIPTION:20\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/vera
+ nstaltungen/eventsingle/event/a-symphony-of-carols-konzert-des-jugendsinf
+ onieorchesters-leipzig
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/a-symphony-of-carols-konzert-des-jugendsinfonieorchesters-leipzig
 BEGIN:VALARM

@@ -21,17 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c8be174b9aa6@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T170000
 DTEND;TZID=Europe/Berlin:20261219T190000
 SUMMARY:Orgelvesper mit Adventsliedersingen im Kerzenschein
 LOCATION:Kirche Tellschütz\, Leipzig
-DESCRIPTION:In unserem Veranstaltungskalender finden Sie auch Termine\, d
- ie nicht von der Stadt Leipzig organisiert sind. Die Stadt Leipzig übern
- immt keine Verantwortung\, Haftung oder Gewähr für die Inhalte dieser V
- eranstaltungen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltu
- ngen/eventsingle/event/orgelvesper-mit-adventsliedersingen-im-kerzenschei
- n
+DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
+ entsingle/event/orgelvesper-mit-adventsliedersingen-im-kerzenschein
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/orgelvesper-mit-adventsliedersingen-im-kerzenschein
 BEGIN:VALARM

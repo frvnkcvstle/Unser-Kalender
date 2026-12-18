@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fb21f9f561d2@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T183000
 DTEND;TZID=Europe/Berlin:20261220T203000
 SUMMARY:Weihnachten ist reine Nervensache
 LOCATION:Central Kabarett Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/weihnachten-ist-reine-nervensache-7
+DESCRIPTION:Spätestens Ende August fällt der Startschuß für den Marat
+ hon der weihnachtlichen Besinnlichkeit. Sämtliche Geschäfte rüsten auf
+  mit allem\, was zu einer Süßigkeitenschwangerschaft führt. Wir Mensch
+ en ziehen in die Kaufschlacht\, Paketzusteller kriegen Blasen an Händen 
+ und Füßen\, Glühweingeruch überdeckt den CO2-Ausstoß. Und spätesten
+ s am 1. Advent sehnen wir das Ende herbei.\n\nhttps://www.leipzig.de/kult
+ ur-und-freizeit/veranstaltungen/eventsingle/event/weihnachten-ist-reine-n
+ ervensache-7
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/weihnachten-ist-reine-nervensache-7
 BEGIN:VALARM

@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e47095e3d385@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Flohmarkt im Osten (Kaufpark Aschersleben)
 LOCATION:American Imbiss (überdacht)\, Aschersleben
-DESCRIPTION:https://www.marktcom.de/veranstaltung/flohmarkt-im-osten-kauf
- park-aschersleben-in-06449-aschersleben
+DESCRIPTION:Jeden ersten Samstag im Monat (wenn möglich) Flohmarkt. Spie
+ lzeug\, Antiquitäten\, Geschenke\, DDR Produkte\,Kleidung und vieles meh
+ r!! Alles im einem überdachten Parkhaus. Froser str 46 bei Thomas Philli
+ ps. Freier Eintritt!! Kaufpark Aschersleben. Wenn Sie teilnehmen möchten
+ \,Hier ist die Preislist dafur: Standgebühr Innen Hallen Preis....15 €
+  für 3m Aussen 6m Plätze... 25€ für 6m Information / Anmeldung Tel. 
+ 0170 848 0916\n\nhttps://www.marktcom.de/veranstaltung/flohmarkt-im-osten
+ -kaufpark-aschersleben-in-06449-aschersleben
 URL:https://www.marktcom.de/veranstaltung/flohmarkt-im-osten-kaufpark-asc
  hersleben-in-06449-aschersleben
 BEGIN:VALARM

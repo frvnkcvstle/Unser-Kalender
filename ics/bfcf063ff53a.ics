@@ -21,20 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bfcf063ff53a@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T213000
 SUMMARY:Was ihr wollt - (A Tortured Lover’s Version)
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:Was ihr wollt (A Tortured Lover’s Version)<br> von William 
- Shakespeare<br> Deutsch von Jens Roselt<br> Fassung von Pia Richter und J
- ulia Buchberger<br> Regie: Pia Richter<br><br> In Illyrien geht es hoch h
- er: Orsino liebt Olivia\, doch die liebt Cesario und der hat wiederum ein
-  Auge auf Orsino geworfen. Das allein wäre kompliziert genug\, doch noch
-  dazu ist Cesario gar nicht Cesario\, sondern die verkleidete Viola. Und 
- so beginnt die große Verwechslung.\n\nAbgesagt\n\nhttps://www.leipzig.de
- /kultur-und-freizeit/veranstaltungen/eventsingle/event/was-ihr-wollt-a-to
- rtured-lovers-version-2
+DESCRIPTION:Was ihr wollt (A Tortured Lover’s Version) von William Shak
+ espeare Deutsch von Jens Roselt Fassung von Pia Richter und Julia Buchber
+ ger Regie: Pia Richter In Illyrien geht es hoch her: Orsino liebt Olivia\
+ , doch die liebt Cesario und der hat wiederum ein Auge auf Orsino geworfe
+ n. Das allein wäre kompliziert genug\, doch noch dazu ist Cesario gar ni
+ cht Cesario\, sondern die verkleidete Viola. Und so beginnt die große Ve
+ rwechslung.\n\nAbgesagt\n\nhttps://www.leipzig.de/kultur-und-freizeit/ver
+ anstaltungen/eventsingle/event/was-ihr-wollt-a-tortured-lovers-version-2
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/was-ihr-wollt-a-tortured-lovers-version-2
 BEGIN:VALARM

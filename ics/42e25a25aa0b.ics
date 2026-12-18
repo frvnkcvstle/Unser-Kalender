@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:42e25a25aa0b@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T163000
 DTEND;TZID=Europe/Berlin:20261220T183000
 SUMMARY:Turmführung Thomaskirche
 LOCATION:Leipzig Erleben\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/turmfuehrung-thomaskirche-20261220-3
+DESCRIPTION:Leipzig aus 50 Metern Höhe erleben! Erleben Sie Leipzig aus 
+ einer völlig neuen Perspektive! Steigen Sie die 232 Stufen des Turms der
+  Thomaskirche hinauf und genießen Sie in 50 Metern Höhe einen fantastis
+ chen Rundumblick über die Stadt. Doch nicht nur das atemberaubende Panor
+ ama macht die Turmführung einzigartig – schon der Aufstieg hält viele
+  spannende Entdeckungen bereit.\n\nhttps://www.leipzig.de/kultur-und-frei
+ zeit/veranstaltungen/eventsingle/event/turmfuehrung-thomaskirche-20261220
+ -3
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/turmfuehrung-thomaskirche-20261220-3
 BEGIN:VALARM

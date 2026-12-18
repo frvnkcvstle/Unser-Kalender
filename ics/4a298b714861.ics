@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4a298b714861@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T200000
 SUMMARY:Kitt (UA)
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:17\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/vera
- nstaltungen/eventsingle/event/kitt-ua-1
+DESCRIPTION:Kitt Dokumentartheaterprojekt von dura & kroesinger Regie: Ha
+ ns-Werner Kroesinger & ­Regine Dura Vielbeschworen\, hart umkämpft\, im
+ mer flüchtig und doch irgendwie da: das „Wir“\, der Kitt\, der uns a
+ ls menschliche Gesellschaft zusammenhält.\n\n17\,00 €\n\nhttps://www.l
+ eipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/kitt-ua-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/kitt-ua-1
 BEGIN:VALARM

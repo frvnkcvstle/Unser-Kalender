@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f979ab43999a@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T130000
 SUMMARY:Offene Werkstatt: Goldene Sterne im Advent
 LOCATION:Deutsches Buch- und Schriftmuseum\, Leipzig
-DESCRIPTION:frei\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstalt
- ungen/eventsingle/event/offene-werkstatt-goldene-sterne-im-advent
+DESCRIPTION:Information und Kontakt Kosten: Eintritt frei Alter: ab 6 Jah
+ ren Anmeldung: Keine Anmeldung erforderlich. Garderobeninfo: Zum Einschli
+ eßen von Taschen und Rucksäcken in die Schließfächer benötigen Sie E
+ in- oder Zwei-Euro-Münzen. Barrierefreiheit: Die Räumlichkeiten\, in de
+ nen die Veranstaltung stattfindet\, sind rollstuhlgerecht zugänglich Kon
+ takt: dbsm-info@dnb.de.\n\nfrei\n\nhttps://www.leipzig.de/kultur-und-frei
+ zeit/veranstaltungen/eventsingle/event/offene-werkstatt-goldene-sterne-im
+ -advent
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/offene-werkstatt-goldene-sterne-im-advent
 BEGIN:VALARM

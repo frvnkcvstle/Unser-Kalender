@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6021dc54d903@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Kunst vom Spätmittelalter bis zur beginnenden Moderne
 LOCATION:Museum der bildenden Künste Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/kunst-vom-spatmittelal
- ter-bis-zur-beginnenden-moderne-656/
+DESCRIPTION:Seit 2024 ist die Dauerausstellung des MdbK eintrittsfrei zug
+ änglich! Auf zwei Etagen zeigen wir europäische Kunst von der Renaissan
+ ce bis zur beginnenden Moderne aus der eigenen Sammlung. Dies beinhaltet 
+ auch die Präsentationen S oft Utopian City von Klara Meinhardt\, Leerste
+ llen sichtbarmachen von Shlomit Lehavi und Under the Canopy von Rosa Barb
+ a. Dabei laden die Softie Hills von Alexandra Börner (* 1987) zum Liegen
+  und Verweilen ein.\n\nfrei\n\nhttps://rausgegangen.de/events/kunst-vom-s
+ patmittelalter-bis-zur-beginnenden-moderne-656/
 URL:https://rausgegangen.de/events/kunst-vom-spatmittelalter-bis-zur-begi
  nnenden-moderne-656/
 BEGIN:VALARM

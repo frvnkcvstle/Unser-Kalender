@@ -21,21 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:85ad3c9fa4a8@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T220000
 SUMMARY:da capo - D. Richter\, B. Damrau\, P. Percy\, B. Korward\, H. Sch
  warze
 LOCATION:Leipziger Pfeffermühle\, Leipzig
-DESCRIPTION:da capo <br><br> …Wiedersehen macht Freude. Besonders dort\
- , wo sowieso Freude angesagt ist – im Kabarett. In der Pfeffermühle gi
- bt es ein Wiedersehen der besonderen Art: unvergessene Klassiker aus ält
- eren und gnadenlos gute Highlights aus aktuellen Programmen\, bunt gemixt
-  und mit Pfeffer serviert von Burkhard Damrau\, Dieter Richter\, Peter Pe
- rcy\, Bob Korward (dr.) & Hartmut Schwarze (p). Eine satirische Partie mi
- t da capo – Effekt.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veran
- staltungen/eventsingle/event/da-capo-d-richter-b-damrau-p-percy-b-korward
- -h-schwarze-8
+DESCRIPTION:da capo …Wiedersehen macht Freude. Besonders dort\, wo sowi
+ eso Freude angesagt ist – im Kabarett. In der Pfeffermühle gibt es ein
+  Wiedersehen der besonderen Art: unvergessene Klassiker aus älteren und 
+ gnadenlos gute Highlights aus aktuellen Programmen\, bunt gemixt und mit 
+ Pfeffer serviert von Burkhard Damrau\, Dieter Richter\, Peter Percy\, Bob
+  Korward (dr.) & Hartmut Schwarze (p). Eine satirische Partie mit da capo
+  – Effekt.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltunge
+ n/eventsingle/event/da-capo-d-richter-b-damrau-p-percy-b-korward-h-schwar
+ ze-8
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/da-capo-d-richter-b-damrau-p-percy-b-korward-h-schwarze-8
 BEGIN:VALARM

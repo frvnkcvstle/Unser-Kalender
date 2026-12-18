@@ -21,15 +21,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:595405519541@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T170000
 DTEND;TZID=Europe/Berlin:20261220T190000
 SUMMARY:„Jauchzet\, frohlocket“ – Bachs Weihnachtsoratorium am Urau
  fführungsort Nikolaikirche Leipzig - 18./19./20. Dezember 2026
 LOCATION:Nikolaikirche\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/jauchzet-frohlocket-bachs-weihnachtsoratorium-am-urauffue
- hrungsort-nikolaikirche-leipzig-181920-dezember-2026-1
+DESCRIPTION:Es gehört für viele zur Weihnachtszeit wie Kerzenschein und
+  Stollen: Johann Sebastian Bachs Weihnachtsoratorium. Mit seinem festlich
+ en Eingangschor „Jauchzet\, frohlocket“ und der unverwechselbaren Mis
+ chung aus jubelnder Musik\, innigen Arien und bewegenden Chören ist es f
+ ür viele Menschen ein fester Bestandteil der Adventszeit. An seinem hist
+ orischen Uraufführungsort\, der Leipziger Nikolaikirche\, bringt der Bac
+ hChor an der Nikolaikirche das Weihnachtsoratorium vom 18. bis 20.\n\nhtt
+ ps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event
+ /jauchzet-frohlocket-bachs-weihnachtsoratorium-am-urauffuehrungsort-nikol
+ aikirche-leipzig-181920-dezember-2026-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/jauchzet-frohlocket-bachs-weihnachtsoratorium-am-urauffuehrungsor
  t-nikolaikirche-leipzig-181920-dezember-2026-1

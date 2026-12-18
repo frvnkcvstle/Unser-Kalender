@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5588a80a2a73@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T150000
 DTEND;TZID=Europe/Berlin:20261220T170000
 SUMMARY:Krimis aus Hieronymus Lotters Leben
 LOCATION:Stadtgeschichtliches Museum / Altes Rathaus\, Leipzig
-DESCRIPTION:7\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veran
- staltungen/eventsingle/event/krimis-aus-hieronymus-lotters-leben-20261220
+DESCRIPTION:Unterhaltsamer Museumsrundgang durch die Renaissanceräume un
+ d ins Verlies Der Kaufmann\, Baumeister und Bürgermeister Hieronymus Lot
+ ter (1497–1580) erlebte Erfolge\, echte und falsche Freunde\, gute und 
+ schlechte Zeiten. Begleiten Sie ihn bei der Führung im Alten Rathaus\, d
+ em Festsaal und in den Renaissance-Räumen. Zum Besuch zählt auch der ge
+ meinsame Gang ins Verlies. Danach auf Wunsch Spaziergang auf Lotters Wege
+ n zum Thomaskirchhof.\n\n7\,00 €\n\nhttps://www.leipzig.de/kultur-und-f
+ reizeit/veranstaltungen/eventsingle/event/krimis-aus-hieronymus-lotters-l
+ eben-20261220
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/krimis-aus-hieronymus-lotters-leben-20261220
 BEGIN:VALARM

@@ -21,16 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1f131a12a7a7@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T150000
 DTEND;TZID=Europe/Berlin:20261218T170000
 SUMMARY:Bilderbuchkino mit Holz-Eisenbahn
 LOCATION:Bibliothek Schönefeld\, Leipzig
-DESCRIPTION:<p>Gemeinsam mit euch verwandeln wir die Bibliothek mit Hilfe
-  vieler Holzschienen in eine große Holz-Eisenbahn-Landschaft und lesen "
- Das endlos lange Weihnachtswarten" von Stephanie Schneider.</p><p>Alter: 
- ab 4 Jahren</p>\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltu
- ngen/eventsingle/event/bilderbuchkino
+DESCRIPTION:Gemeinsam mit euch verwandeln wir die Bibliothek mit Hilfe vi
+ eler Holzschienen in eine große Holz-Eisenbahn-Landschaft und lesen "Das
+  endlos lange Weihnachtswarten" von Stephanie Schneider. Alter: ab 4 Jahr
+ en\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsin
+ gle/event/bilderbuchkino
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/bilderbuchkino
 BEGIN:VALARM

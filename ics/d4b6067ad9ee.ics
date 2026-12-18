@@ -21,12 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d4b6067ad9ee@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261221T100000
 DTEND;TZID=Europe/Berlin:20261221T120000
 SUMMARY:Alice hinter den Spiegeln (UA)
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:https://rausgegangen.de/events/alice-hinter-den-spiegeln-17/
+DESCRIPTION:von Stephan Beer und Georg Burgernach Lewis CarrollRegie: Ste
+ phan BeerErholt von ihrer Reise ins Wunderland sucht Alice nun neue Abent
+ euer. Und die findet sie hinter den Spiegeln: Eine Zugfahrt mit spießige
+ n Tieren\, Philosophiestunden mit einem Ei und lauter sprechende Blumen s
+ ind nur der Anfang. Diese Welt ist wie ein großes Spiel\, dessen Regeln 
+ sich immer wieder ändern. Klar ist nur: Wer es bis zum Rand des Spielfe
+ lds schafft\, wird zur Königin.\n\nhttps://rausgegangen.de/events/alice
+ -hinter-den-spiegeln-17/
 URL:https://rausgegangen.de/events/alice-hinter-den-spiegeln-17/
 BEGIN:VALARM
 ACTION:DISPLAY

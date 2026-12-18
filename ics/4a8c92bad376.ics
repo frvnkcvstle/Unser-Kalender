@@ -21,18 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4a8c92bad376@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Urlaub vom Gehirn
 LOCATION:Leipziger Pfeffermühle\, Leipzig
 DESCRIPTION:Grundsätzlich müssen wir davon ausgehen\, dass man zum Denk
- en auch ein Gehirn benötigt.<br><br>Jedenfalls behauptet das die Wissens
- chaft.<br><br>Rein physisch gesehen ist Denken ein Prozess\, der abhängi
- g von der Anzahl der Synapsen sein sollte. Je mehr Windungen das Gehirn h
- at\, desto mehr Gehirnoberfläche passt in den Schädel und umso klüger 
- müsste der Mensch sein.\n\nhttps://www.leipzig.de/kultur-und-freizeit/ve
- ranstaltungen/eventsingle/event/urlaub-vom-gehirn-16
+ en auch ein Gehirn benötigt. Jedenfalls behauptet das die Wissenschaft. 
+ Rein physisch gesehen ist Denken ein Prozess\, der abhängig von der Anza
+ hl der Synapsen sein sollte. Je mehr Windungen das Gehirn hat\, desto meh
+ r Gehirnoberfläche passt in den Schädel und umso klüger müsste der Me
+ nsch sein.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/
+ eventsingle/event/urlaub-vom-gehirn-16
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/urlaub-vom-gehirn-16
 BEGIN:VALARM

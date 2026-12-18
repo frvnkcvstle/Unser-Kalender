@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2e1d130906ff@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T140000
 DTEND;TZID=Europe/Berlin:20261220T160000
 SUMMARY:Kunstsalon „Zum 4. Advent der Weihnachtssalon“
 LOCATION:20blue.arts - Raum für Kunst und Gesellschaft\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/kunstsalon-zum-4-advent-der-weihnachtssalon
+DESCRIPTION:Uhrzeit und Salontickets folgen in Kürze.\n\nhttps://www.lei
+ pzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/kunstsalon-
+ zum-4-advent-der-weihnachtssalon
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/kunstsalon-zum-4-advent-der-weihnachtssalon
 BEGIN:VALARM

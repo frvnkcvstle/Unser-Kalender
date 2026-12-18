@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:11cd45e39f6b@unsere-unternehmungen
+DTSTAMP:20261218T040557Z
+DTSTART;TZID=Europe/Berlin:20261226T140000
+DTEND;TZID=Europe/Berlin:20261226T160000
+SUMMARY:Das Denkmal zum Kennenlernen
+LOCATION:Völkerschlachtdenkmal\, Leipzig
+DESCRIPTION:Lassen Sie sich von der wechselvollen Geschichte des Denkmalr
+ iesen berichten. Was bedeuten die Figuren im Bauwerk und weshalb galt das
+  Völkerschlachtdenkmal als ehrgeizigstes Denkmalprojekt des Kaiserreichs
+ ? Diese und weitere Fragen werden bei unserer Einführung in eines der fa
+ szinierendsten Bauwerke Leipzigs beantwortet. Kosten: Eintritt zzgl. 3 
+ € Treffpunkt: Denkmalkasse.\n\nhttps://www.leipzig.de/kultur-und-freize
+ it/veranstaltungen/eventsingle/event/das-denkmal-zum-kennenlernen-2026122
+ 6-1
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/das-denkmal-zum-kennenlernen-20261226-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

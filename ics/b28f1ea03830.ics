@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b28f1ea03830@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Sylvie Fleury. First Spaceship on Venus
 LOCATION:Museum der bildenden Künste Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/sylvie-fleury-first-sp
- aceship-on-venus-93/
+DESCRIPTION:First Spaceship on Venus \, so lautet der Titel einer Serie v
+ on Raketen\, welche die Schweizer Objekt- und Installationskünstlerin Sy
+ lvie Fleury (*1961) seit den 1990er-Jahren schafft. Damals begann sie\, m
+ onumentale Raumschiffe in unterschiedlichen Materialien\, mal Eisblau ode
+ r in strahlendem Pink schimmernd\, mal mit weißem Fell ummantelt\, zu ba
+ uen. Eine Auswahl aus dieser Serie präsentiert das MdbK auf einer der gr
+ oßen Terrassen im 2. OG.\n\nfrei\n\nhttps://rausgegangen.de/events/sylvi
+ e-fleury-first-spaceship-on-venus-93/
 URL:https://rausgegangen.de/events/sylvie-fleury-first-spaceship-on-venus
  -93/
 BEGIN:VALARM

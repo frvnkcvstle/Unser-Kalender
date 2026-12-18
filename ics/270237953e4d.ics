@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:270237953e4d@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T090000
 DTEND;TZID=Europe/Berlin:20261218T110000
 SUMMARY:DAS HAUS MIT DER SPINNE - Teil 4: Archäologie
 LOCATION:Naturkundemuseum Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/das-haus-mit-der-spinn
- e-teil-4-archaologie-37/
+DESCRIPTION:Brandspuren – Ein archäologischer Krimi 06.11.2026 - 04.04
+ .2027 Werden Sie selbst zur Archäologin oder zum Archäologen und versuc
+ hen Sie das Geheimnis hinter den verbrannten Grabfunden zu lüften! Die A
+ bteilung Archäologie verabschiedet sich mit der Darstellung eines erst k
+ ürzlich abgeschlossenen Forschungsprojektes.\n\nfrei\n\nhttps://rausgega
+ ngen.de/events/das-haus-mit-der-spinne-teil-4-archaologie-37/
 URL:https://rausgegangen.de/events/das-haus-mit-der-spinne-teil-4-archaol
  ogie-37/
 BEGIN:VALARM

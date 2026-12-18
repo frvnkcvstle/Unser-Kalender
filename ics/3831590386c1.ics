@@ -21,14 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3831590386c1@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T130000
 SUMMARY:Führung durch das Bundesverwaltungsgericht Leipzig
 LOCATION:Leipzig Details\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/fuehrung-durch-das-bundesverwaltungsgericht-leipzig-20261
- 220-1
+DESCRIPTION:Gehen Sie auf eine architektonische und justizgeschichtliche 
+ Reise durch das Gebäude des ehemaligen Reichsgerichtes.1879 wurde das Re
+ ichsgericht als oberstes Gericht des Deutschen Reiches gegründet und daf
+ ür das repräsentative Gebäude gebaut. Außen und innen spiegelt es die
+  Justiztradition wieder. Karl Liebknecht verteidigte sich hier gegen den 
+ Vorwurf des Hochverrates und 1933 fand der Reichstagsbrandprozess statt.\
+ n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle
+ /event/fuehrung-durch-das-bundesverwaltungsgericht-leipzig-20261220-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/fuehrung-durch-das-bundesverwaltungsgericht-leipzig-20261220-1
 BEGIN:VALARM

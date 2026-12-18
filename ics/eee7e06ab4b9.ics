@@ -21,18 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eee7e06ab4b9@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T220000
 SUMMARY:Orgi’s Weihnachtsshow - 25 Jahre I Luv Money Jubiläum
 LOCATION:Felsenkeller\, Leipzig
 DESCRIPTION:Alle Jahre wieder zum Jahresende geht Orgi auf X-Mas und B-Da
  y Tour. Seit Jahren fest etabliert und fast immer ausverkauft ist diese K
- onzertreihe längst zur Tradition geworden. <br><br> Freut euch auf drei 
- exklusive und energiegeladene Shows\, besondere Momente und eine unverges
- sliche Jahresabschluss-Party.\n\nhttps://www.leipzig.de/kultur-und-freize
- it/veranstaltungen/eventsingle/event/orgis-weihnachtsshow-25-jahre-i-luv-
- money-jubilaeum
+ onzertreihe längst zur Tradition geworden. Freut euch auf drei exklusive
+  und energiegeladene Shows\, besondere Momente und eine unvergessliche Ja
+ hresabschluss-Party.\n\nhttps://www.leipzig.de/kultur-und-freizeit/verans
+ taltungen/eventsingle/event/orgis-weihnachtsshow-25-jahre-i-luv-money-jub
+ ilaeum
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/orgis-weihnachtsshow-25-jahre-i-luv-money-jubilaeum
 BEGIN:VALARM

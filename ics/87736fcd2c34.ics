@@ -20,16 +20,16 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6bf28dff7df4@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
-DTSTART;TZID=Europe/Berlin:20261227T110000
-DTEND;TZID=Europe/Berlin:20261227T130000
-SUMMARY:10/10: Highlights der Leipziger Stadtgeschichte
-LOCATION:Altes Rathaus Leipzig\, Leipzig
-DESCRIPTION:5\,00 €\n\nhttps://rausgegangen.de/events/1010-highlights-d
- er-leipziger-stadtgeschichte-19/
-URL:https://rausgegangen.de/events/1010-highlights-der-leipziger-stadtges
- chichte-19/
+UID:87736fcd2c34@unsere-unternehmungen
+DTSTAMP:20261218T040557Z
+DTSTART;TZID=Europe/Berlin:20261228T130000
+DTEND;TZID=Europe/Berlin:20261228T150000
+SUMMARY:Die Feuerzangenbowle
+LOCATION:Blauer Salon\, Leipzig
+DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
+ entsingle/event/die-feuerzangenbowle-14
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/die-feuerzangenbowle-14
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Erinnerung

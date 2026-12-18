@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4fd2b281a4cc@unsere-unternehmungen
-DTSTAMP:20261218T001657Z
+DTSTAMP:20261218T040557Z
 DTSTART;TZID=Europe/Berlin:20261220T170000
 DTEND;TZID=Europe/Berlin:20261220T190000
 SUMMARY:Adventsmusik im Kerzenschein
 LOCATION:St. Laurentius Leutzsch\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/adventsmusik-im-kerzenschein-1
+DESCRIPTION:zu Gehör kommen „Gloria“ von Vivaldi\, Kantate „Kündl
+ ich groß ist das gottselige Geheimnis“ von G. H. Stölzel\, Steirische
+  Hirten- und Krippenlied\, vorgetragen vom Kirchenchor Leutzsch\, Jugendc
+ hor\, Soliten und Instrumentalensemble\, Ltg. Detlev Schulten\n\nhttps://
+ www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/adve
+ ntsmusik-im-kerzenschein-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/adventsmusik-im-kerzenschein-1
 BEGIN:VALARM
