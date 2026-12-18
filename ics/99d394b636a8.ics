@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:99d394b636a8@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261227T100000
 DTEND;TZID=Europe/Berlin:20261227T120000
 SUMMARY:Comedy-Brunch - Ein Bett im Kornfeld
 LOCATION:Blauer Salon\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/comedy-brunch-ein-bett-im-kornfeld
+DESCRIPTION:Frühstück im Bett\, wer liebt das nicht? Noch besser ist es
+  aber\, wenn das Bett im Kornfeld steht und die kulinarischen Köstlichke
+ iten aus dem Picknick-Korb von den schönsten Schlagern aus den letzten J
+ ahrzehnten begleitet werden. Darum hat das Trio ExperTease eine Frühstü
+ ckshitparade der Extraklasse zusammengestellt und sogar Himmel und Hölle
+  in Bewegung gesetzt\, damit Sie ein Wiedersehen mit Ihren Lieblingsstars
+  erleben können.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstal
+ tungen/eventsingle/event/comedy-brunch-ein-bett-im-kornfeld
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/comedy-brunch-ein-bett-im-kornfeld
 BEGIN:VALARM

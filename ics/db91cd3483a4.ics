@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:db91cd3483a4@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T163000
 DTEND;TZID=Europe/Berlin:20261218T183000
 SUMMARY:P U L S E Leipzig cinematic
 LOCATION:Luther Kirche\, Leipzig
-DESCRIPTION:Ticketpreise\n\nhttps://rausgegangen.de/events/p-u-l-s-e-leip
- zig-cinematic-11/
+DESCRIPTION:Projektil presents PULSE: Mit neuer Lichtinszenierung zurüc
+ k in Leipzig Premiere am 28. November in der Lutherkirche Nach drei erfol
+ greichen Shows bringt Projektil auch im Winter 2026 erneut magische Licht
+  und Klangwelten nach Leipzig zurück: Ab dem 28. November 2026 wird ers
+ tmals die Lutherkirche im Zentrum der Stadt zum Spielort.\n\nTicketpreise
+ \n\nhttps://rausgegangen.de/events/p-u-l-s-e-leipzig-cinematic-11/
 URL:https://rausgegangen.de/events/p-u-l-s-e-leipzig-cinematic-11/
 BEGIN:VALARM
 ACTION:DISPLAY

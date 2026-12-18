@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:df63c4b242dc@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T140000
 DTEND;TZID=Europe/Berlin:20261218T160000
 SUMMARY:Die Schönsten Deutschen Bücher 2026
 LOCATION:Galerie für Zeitgenössische Kunst Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/die-schonsten-deutsche
- n-bucher-2026-67/
+DESCRIPTION:Die Stiftung Buchkunst kürt jährlich die bestgestalteten B
+ ücher des Jahres – schon seit 60 Jahren. Die 25 ausgewählten Publikat
+ ionen sind vorbildlich in Gestaltung\, Konzeption und Verarbeitung. Sie z
+ eigen eine große Bandbreite gestalterischer und herstellerischer Möglic
+ hkeiten sowie wichtige Trends und Strömungen der deutschen Buchproduktio
+ n.\n\nfrei\n\nhttps://rausgegangen.de/events/die-schonsten-deutschen-buch
+ er-2026-67/
 URL:https://rausgegangen.de/events/die-schonsten-deutschen-bucher-2026-67/
 BEGIN:VALARM
 ACTION:DISPLAY

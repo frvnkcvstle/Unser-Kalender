@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:300e6553f403@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261228T190000
 DTEND;TZID=Europe/Berlin:20261228T210000
 SUMMARY:Klassentreffen
 LOCATION:Central Kabarett Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/klassentreffen
+DESCRIPTION:Neues Soloprogramm mit Anke Geißler Was für ein Klassentref
+ fen! Endlich trifft man sie wieder: die schwatzhafte Banknachbarin\, den 
+ milchbärtigen Oberstreber\, den witzigen Sitzenbleiber\, die hübsche Sp
+ ort-Niete\, den pummeligen Brotbüchsendieb. Was ist aus ihnen geworden? 
+ Aus uns? Falten statt Pickel\, Glatze statt Locken\, Schwimmring statt Ta
+ ille.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/event
+ single/event/klassentreffen
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/klassentreffen
 BEGIN:VALARM

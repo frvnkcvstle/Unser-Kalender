@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2b6cab8f172f@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T130000
 SUMMARY:Weihnachtsmarkt Felsenkeller
 LOCATION:Felsenkeller\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/weihnachtsmarkt-felsen
- keller-23/
+DESCRIPTION:Der Weihnachtsmarkt Felsenkeller Leipzig 2026 findet vom 26. 
+ November bis 23. Dezember sowie vom 27. bis 30. Dezember im Biergarten de
+ s historischen Felsenkellers statt. Rund 15 Hütten\, Kunsthandwerk\, Sch
+ miedearbeiten\, wechselnde Händler\, Gastronomie und die Laterna Magica 
+ prägen den kleinen Weihnachtsmarkt im Leipziger Westen.\n\nfrei\n\nhttps
+ ://rausgegangen.de/events/weihnachtsmarkt-felsenkeller-23/
 URL:https://rausgegangen.de/events/weihnachtsmarkt-felsenkeller-23/
 BEGIN:VALARM
 ACTION:DISPLAY

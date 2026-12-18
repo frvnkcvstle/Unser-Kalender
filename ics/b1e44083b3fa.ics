@@ -21,14 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b1e44083b3fa@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T150000
 DTEND;TZID=Europe/Berlin:20261218T170000
 SUMMARY:BLAUVERSCHIEBUNG – Malerei und Installation von Marlet Heckhoff
   und Elizabeth Gerdeman
 LOCATION:Alte Handelsschule ARS AVANTI Space\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/blauverschiebung-maler
- ei-und-installation-von-marlet-heckhof-25/
+DESCRIPTION:In der Physik beschreibt Blauverschiebung die Verschiebung vo
+ n Licht zum blauen Ende des Spektrums\, wenn sich ein Objekt auf die beob
+ achtende Person zubewegt. Für Marlet Heckhoff und Elizabeth Gerdeman er
+ öffnet der Begriff einen Denkraum zwischen Bewegung und Wahrnehmung\, St
+ ruktur und Atmosphäre\, Stabilität und Veränderung. Im Feld der Erweit
+ erten Malerei untersuchen beide Künstlerinnen\, wie Räume und Oberfläc
+ hen durch wechselnde Kräfte geprägt werden.\n\nfrei\n\nhttps://rausgega
+ ngen.de/events/blauverschiebung-malerei-und-installation-von-marlet-heckh
+ of-25/
 URL:https://rausgegangen.de/events/blauverschiebung-malerei-und-installat
  ion-von-marlet-heckhof-25/
 BEGIN:VALARM

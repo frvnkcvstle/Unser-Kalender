@@ -21,13 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:86d384f0bc0b@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T150000
 DTEND;TZID=Europe/Berlin:20261218T170000
 SUMMARY:Trödeln für den Tierschutz
 LOCATION:Trödeln für den Tierschutz\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/trodeln-fur-den-tiersc
- hutz-2/
+DESCRIPTION:Wir lösen unsere Trödelhalle 500m2 Lützner Str. 27 Leipzig
+  Lindenau im Hof auf und alles muss bis 20.12. raus. Erlös geht in den T
+ ierschutz. Kommt gern vorbei und helft mit\n\nfrei\n\nhttps://rausgegange
+ n.de/events/trodeln-fur-den-tierschutz-2/
 URL:https://rausgegangen.de/events/trodeln-fur-den-tierschutz-2/
 BEGIN:VALARM
 ACTION:DISPLAY

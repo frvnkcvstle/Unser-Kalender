@@ -21,14 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:37e6fe34bce7@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261228T183000
 DTEND;TZID=Europe/Berlin:20261228T203000
 SUMMARY:Der 60. Geburtstag\, oder: Dinner für vier statt fünf
 LOCATION:Mühlstraße 14 e.V.\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/der-60-geburtstag-oder-dinner-fuer-vier-statt-fuenf-1-202
- 61228
+DESCRIPTION:Alle kennen ihren 90. Geburtstag\, an dem der alte Butler die
+  vier Gäste\, die aus verständlichen Gründen nicht persönlich erschei
+ nen können vertritt. Doch wie hat das eigentlich angefangen? Vor drei Ja
+ hren zeigten die Eumeniden\, damals auch schon leicht ägyptologisch ange
+ haucht\, in Eric Jattkes Dinner for one: Wie alles begann Miss Sophies 20
+ .\, 30. und 40. Geburtstag. Diesmal sehen Sie ein Dinner für vier statt 
+ fünf zu ihrem 60. Ehrentag.\n\nhttps://www.leipzig.de/kultur-und-freizei
+ t/veranstaltungen/eventsingle/event/der-60-geburtstag-oder-dinner-fuer-vi
+ er-statt-fuenf-1-20261228
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/der-60-geburtstag-oder-dinner-fuer-vier-statt-fuenf-1-20261228
 BEGIN:VALARM

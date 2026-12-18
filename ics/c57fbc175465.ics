@@ -21,12 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c57fbc175465@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261219T170000
 DTEND;TZID=Europe/Berlin:20261219T190000
 SUMMARY:Glühweinmarkt
 LOCATION:Substanz Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/gluhweinmarkt-73/
+DESCRIPTION:Unser jährlicher Glühweinmarkt hat wieder begonnen\, schaut
+  vorbei\, wir freuen uns auf Euch☃️\n\nfrei\n\nhttps://rausgegangen.d
+ e/events/gluhweinmarkt-73/
 URL:https://rausgegangen.de/events/gluhweinmarkt-73/
 BEGIN:VALARM
 ACTION:DISPLAY

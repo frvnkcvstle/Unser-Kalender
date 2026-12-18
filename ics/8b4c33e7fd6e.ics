@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8b4c33e7fd6e@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261228T193000
 DTEND;TZID=Europe/Berlin:20261228T213000
 SUMMARY:DGS - fünf minuten stille
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/dgs-fuenf-minuten-stille
+DESCRIPTION:fünf minuten stille — ?in Deutscher Gebärdensprache mit L
+ ive-Synchronisierung in die deutsche Lautsprache von Leo Meier Künstleri
+ sche Leitung: Emily Huber & Matthias Döpke Drei Personen möchten kurz m
+ it uns die Stille genießen und das Blut in den Adern spüren. Gut\, dass
+  hier alle nur 120 fahren und im gleichen Boot sitzen. Und trotzdem: Einf
+ ach mal fünf Minuten keine Meinung äußern? Das ist komplizierter als g
+ edacht.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eve
+ ntsingle/event/dgs-fuenf-minuten-stille
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/dgs-fuenf-minuten-stille
 BEGIN:VALARM

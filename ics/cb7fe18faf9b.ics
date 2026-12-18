@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cb7fe18faf9b@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T193000
 DTEND;TZID=Europe/Berlin:20261218T213000
 SUMMARY:LIVING PUPPTS
 LOCATION:Dachtheater Haus Steinstraße\, Leipzig
-DESCRIPTION:4\,00–5\,00 €\n\nhttps://rausgegangen.de/events/living-pu
- ppts-1/
+DESCRIPTION:LIVING PUPPETS – neun Jugendliche stellen in diesem Stück 
+ die Frage danach: wie sie leben – nein\, Moment! Sie fragen danach\, wi
+ e sie leben sollten! – nein\, stimmt so nicht! Sie hinterfragen\, wie s
+ ie leben wollen.\n\n4\,00–5\,00 €\n\nhttps://rausgegangen.de/events/l
+ iving-puppts-1/
 URL:https://rausgegangen.de/events/living-puppts-1/
 BEGIN:VALARM
 ACTION:DISPLAY

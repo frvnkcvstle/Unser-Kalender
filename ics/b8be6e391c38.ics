@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b8be6e391c38@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261228T190000
 DTEND;TZID=Europe/Berlin:20261228T210000
 SUMMARY:Northern Lite - Christmas Show
 LOCATION:Täubchenthal\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/northern-lite-christmas-show
+DESCRIPTION:Die Northern Lite Christmas Show bringt ehrlichen\, druckvoll
+ en Sound auf die Bühne – direkt\, intensiv und mit viel Gefühl. Zwisc
+ hen treibenden Beats und ruhigen Momenten entsteht eine ganz eigene Atmos
+ phäre. Ein Abend\, der hängen bleibt.\n\nhttps://www.leipzig.de/kultur-
+ und-freizeit/veranstaltungen/eventsingle/event/northern-lite-christmas-sh
+ ow
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/northern-lite-christmas-show
 BEGIN:VALARM

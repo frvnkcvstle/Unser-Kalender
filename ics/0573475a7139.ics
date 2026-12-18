@@ -21,14 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0573475a7139@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T120000
 DTEND;TZID=Europe/Berlin:20261218T140000
 SUMMARY:LAST SECONDHAND& VINTAGE  WAREHOUSE SALE\, EVERYTHING JUST  3 EUR
  O/ Pc
 LOCATION:Outlet Department ( Second Hand Lager / Cafe Gold)\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/last-secondhand-vintag
- e-warehouse-sale-everything-just-3-eur-0/
+DESCRIPTION:LIEBE LEIPZIGER/INNEN! DAS LETZE MAL IN DIESEM JAHR LADEN WIR
+  EUCH ZU UNSEREM SECONDHAND & VINTAGE LAGERVERKAUF EIN! ALLES MUSS RAUS U
+ ND WIR HAUEN DESHALB ALLE KLAMOTTEN/ TASCHEN UND SCHUHE FÜR NUR 3 EURO /
+ TEIL! AUCH BÜCHER SCHALPLATTEN STOFFE AB 3 EURO TRÖDEL BILDER USW.... F
+ REITAG 18.DEZEMBER SAMSTAG 19 DEZEMBER\n\nfrei\n\nhttps://rausgegangen.de
+ /events/last-secondhand-vintage-warehouse-sale-everything-just-3-eur-0/
 URL:https://rausgegangen.de/events/last-secondhand-vintage-warehouse-sale
  -everything-just-3-eur-0/
 BEGIN:VALARM

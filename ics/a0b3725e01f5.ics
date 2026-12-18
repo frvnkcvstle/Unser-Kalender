@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a0b3725e01f5@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T160000
 DTEND;TZID=Europe/Berlin:20261218T180000
 SUMMARY:Der kauzige Wintermarkt 2026/2027 im Herr Kauzig Leipzig
 LOCATION:Herr KAUZIG\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/der-kauzige-wintermark
- t-20262027-im-herr-kauzig-leipzig-42/
+DESCRIPTION:Kurzbeschreibung: Glühwein\, Feuerstellen und winterliche Le
+ ckereien mitten in Leipzig! Der kauzige Wintermarkt im Herr Kauzig lädt 
+ von Oktober bis Januar zum gemütlichen Beisammensein ein. Eintritt frei!
+  Leipzigs kauzigster Wintermarkt ist zurück! ❄️🦉 Vom 30. Oktober 
+ 2026 bis zum 31. Januar 2027 verwandelt sich der Biergarten des Herr Kauz
+ ig in eine gemütliche Winterwelt.\n\nfrei\n\nhttps://rausgegangen.de/eve
+ nts/der-kauzige-wintermarkt-20262027-im-herr-kauzig-leipzig-42/
 URL:https://rausgegangen.de/events/der-kauzige-wintermarkt-20262027-im-he
  rr-kauzig-leipzig-42/
 BEGIN:VALARM

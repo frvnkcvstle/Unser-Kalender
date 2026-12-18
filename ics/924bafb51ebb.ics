@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:924bafb51ebb@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261226T200000
 DTEND;TZID=Europe/Berlin:20261226T220000
 SUMMARY:Ost (UA)
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/ost-ua-1
+DESCRIPTION:Auftragswerk des Schauspiel Leipzig OST (UA) von Wolfram Höl
+ l Regie: Thirza Bruncken OST — erst mal eine relationale Angabe. Östli
+ ch wovon? Und was soll uns das sagen über die Menschen\, deren Leben dor
+ t stattfindet\, damals und heute? Über einen Bogen von fast hundert Jahr
+ en porträtiert dieses Stück beispielhafte Schicksale der Kategorie OST.
+  Verortet zwischen der Ukraine\, Russland\, Polen und den Gebieten der eh
+ emaligen DDR erweist sich dieses Label als äußert wandelbar ….\n\nhtt
+ ps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event
+ /ost-ua-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/ost-ua-1
 BEGIN:VALARM

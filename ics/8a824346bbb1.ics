@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8a824346bbb1@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:3 Tage SIMMELCENTER CHEMNITZ - Johanniskarree
 LOCATION:MARKTUNION (überdacht)\, Chemnitz
-DESCRIPTION:https://www.marktcom.de/veranstaltung/3-tage-simmelcenter-che
- mnitz-johanniskarree-in-09111-chemnitz-zentrum
+DESCRIPTION:Trödelmarkt für Jedermann NEU WIR FREUEN UNS AUF EINEN NEUE
+ N MARKT Macht einfach mit und probiert es aus \, wir freuen uns auf euch.
+  Bei Fragen: DIRK : 015205681423 SANDRA: 015206415978 www.troedel-marktun
+ ion.de\n\nhttps://www.marktcom.de/veranstaltung/3-tage-simmelcenter-chemn
+ itz-johanniskarree-in-09111-chemnitz-zentrum
 URL:https://www.marktcom.de/veranstaltung/3-tage-simmelcenter-chemnitz-jo
  hanniskarree-in-09111-chemnitz-zentrum
 BEGIN:VALARM

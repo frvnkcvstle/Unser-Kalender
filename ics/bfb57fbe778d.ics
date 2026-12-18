@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bfb57fbe778d@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261228T180000
 DTEND;TZID=Europe/Berlin:20261228T200000
 SUMMARY:Wladimir Kaminer: Kaminers Silvester - Lesung + Disko
 LOCATION:academixer\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/wladimir-kaminer-kaminers-silvester-lesung-disko
+DESCRIPTION:Geschichten\, die uns die Augen öffnen für die unbekannten 
+ Seiten unserer Heimat. Wenn Deutsche das Besondere und Exotische suchen\,
+  dann reisen sie in ferne Länder. Dabei müssten sie nur über den Zaun 
+ schauen\, nur um die Ecke biegen\, und schon würden sie die unglaublichs
+ ten Entdeckungen machen. Denn mitten in Deutschland findet man flüssiges
+  Gold\, kann sich in seltsame Tänze einreihen oder einer Krönung beiwoh
+ nen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/events
+ ingle/event/wladimir-kaminer-kaminers-silvester-lesung-disko
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/wladimir-kaminer-kaminers-silvester-lesung-disko
 BEGIN:VALARM

@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e567c00a3037@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261223T180000
 DTEND;TZID=Europe/Berlin:20261223T200000
 SUMMARY:Traditionelles Weihnachtsliedersingen
 LOCATION:Alte Börse\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/traditionelles-weihnachtsliedersingen
+DESCRIPTION:Der Mädchen- und Frauenchor der Schola Cantorum Leipzig geh
+ ört zu den renommierten Chören seiner Kategorie. Die beiden Chöre k
+ önnen auf zahlreiche Konzerte\, internationale und nationale Wettbewerb
+ e sowie CD- und Fernsehaufnahmen zurückblicken. Derzeit singen hier ca.
+  60 Mitglieder im Alter von zwölf Jahren bis ins Erwachsenenalter.\n\nh
+ ttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/eve
+ nt/traditionelles-weihnachtsliedersingen
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/traditionelles-weihnachtsliedersingen
 BEGIN:VALARM

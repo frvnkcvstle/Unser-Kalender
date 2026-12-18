@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:06cb254a6988@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Psychologie hinter Serienmorden
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/psycholog
- ie-hinter-serienmorden-0/
+DESCRIPTION:Eine Veranstaltung\, die tief in die düstere Thematik von S
+ erienmorden eintaucht und wissenschaftliche Erkenntnisse verständlich m
+ acht. Die Psychologie von Serienmorden wirft immer wieder grundlegende Fr
+ agen auf: Warum entscheiden sich manche Menschen dazu\, mehrfach Leben zu
+  nehmen\, um innere Bedürfnisse zu befriedigen? Wie unterscheiden sich 
+ Täter:innen von der breiten Bevölkerung? Lydia Benecke beleuchtet die
+ se komplexen Motivationen anhand zahlreicher Fallbeispiele …\n\nkeine P
+ reisangabe\n\nhttps://rausgegangen.de/events/psychologie-hinter-serienmor
+ den-0/
 URL:https://rausgegangen.de/events/psychologie-hinter-serienmorden-0/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,15 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eebea4847e4c@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261226T200000
 DTEND;TZID=Europe/Berlin:20261226T220000
 SUMMARY:Don Kosaken Chor Serge Jaroff® - künstlerische Leitung: Wanja H
  libka
 LOCATION:Gewandhaus zu Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/don-kosaken-chor-serge-jaroffr-kuenstlerische-leitung-wan
- ja-hlibka
+DESCRIPTION:Dieser grandiose Weltklasse-Chor\, bekannt aus unzähligen Fe
+ rnsehsendungen ist erstmals auf Schloss Burg im Rittersaal zu Gast und l
+ ädt ein zu einem festlichen Adventskonzert. Unter der Leitung von Wanja 
+ Hlibka\, selbst jüngster Solist im weltberühmten Chor von Serge Jaroff\
+ , zeigen die ukrainischen Sänger eindrucksvoll und stimmgewaltig\, dass 
+ Musik Menschen und Völker verbinden kann\, auch wenn die Sprache nicht v
+ on jedem verstanden wird.\n\nhttps://www.leipzig.de/kultur-und-freizeit/v
+ eranstaltungen/eventsingle/event/don-kosaken-chor-serge-jaroffr-kuenstler
+ ische-leitung-wanja-hlibka
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/don-kosaken-chor-serge-jaroffr-kuenstlerische-leitung-wanja-hlibk
  a

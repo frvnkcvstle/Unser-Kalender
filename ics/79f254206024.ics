@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:79f254206024@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T193000
 DTEND;TZID=Europe/Berlin:20261218T213000
 SUMMARY:Karli Comedy Show | Stand-Up Comedy Show
 LOCATION:Moritzbastei (Ratstonne)\, Leipzig
-DESCRIPTION:20\,00–27\,00 €\n\nhttps://rausgegangen.de/events/karli-c
- omedy-show-stand-up-comedy-show-33/
+DESCRIPTION:Erlebe beste Stand-Up Comedy im Herzen Leipzigs! Bei der Karl
+ i Comedy Show erwarten euch bei jeder Show 4 Comedians aus ganz Deutschla
+ nd und möchten nur eines euch zum Lachen bringen. Lass dich begeistern v
+ on moderner Stand-Up Comedy und sichere dir jetzt dein Ticket für einen 
+ unvergesslichen Abend mit Karli Comedy! Auf unseren Bühnen standen schon
+  Comedy-Größen wie Filiz Tasdan\, Jerry Vsan\, Björn von Morgenstern\,
+  Alex Stoldt\, André Herrmann\, Kawus Kalantar\, Masud …\n\n20\,00–2
+ 7\,00 €\n\nhttps://rausgegangen.de/events/karli-comedy-show-stand-up-co
+ medy-show-33/
 URL:https://rausgegangen.de/events/karli-comedy-show-stand-up-comedy-show
  -33/
 BEGIN:VALARM

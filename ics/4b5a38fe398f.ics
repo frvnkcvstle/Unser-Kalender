@@ -21,13 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4b5a38fe398f@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261227T160000
 DTEND;TZID=Europe/Berlin:20261227T180000
 SUMMARY:Familienfestagsspecial mit Laurel und Hardy
 LOCATION:Grassi-Museum für Musikinstrumente\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/familienfestagsspecial-mit-laurel-und-hardy
+DESCRIPTION:Stumm-Film-Zeit im GRASSI mit dem berühmten Duo der Filmgesc
+ hichte aus der Zeit von 1921-1926\n\nhttps://www.leipzig.de/kultur-und-fr
+ eizeit/veranstaltungen/eventsingle/event/familienfestagsspecial-mit-laure
+ l-und-hardy
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/familienfestagsspecial-mit-laurel-und-hardy
 BEGIN:VALARM

@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5a40ff49f3b2@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261219T120000
 DTEND;TZID=Europe/Berlin:20261219T140000
 SUMMARY:David Schnell – VERTIGO
 LOCATION:G2 Kunsthalle\, Leipzig
-DESCRIPTION:Preisinformation\n\nhttps://rausgegangen.de/events/david-schn
- ell-vertigo-37/
+DESCRIPTION:Mit VERTIGO zeigt die G2 Kunsthalle eine Einzelausstellung de
+ s Künstlers David Schnell (*1971). Neben neuen Malereien umfasst sie ein
+ e ortsspezifische Arbeit\, die an den Fensterscheiben des Glaskubus der G
+ 2 Kunsthalle angebracht wird und sowohl von der Kunsthalle als auch von d
+ er Stadt aus zu sehen sein wird. David Schnells Malerei ist geprägt von 
+ einer intensiven Auseinandersetzung mit Raum\, Form\, Farbe und Licht sow
+ ie deren Konstruktion und Zusammenhalt.\n\nPreisinformation\n\nhttps://ra
+ usgegangen.de/events/david-schnell-vertigo-37/
 URL:https://rausgegangen.de/events/david-schnell-vertigo-37/
 BEGIN:VALARM
 ACTION:DISPLAY

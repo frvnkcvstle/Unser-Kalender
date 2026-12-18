@@ -21,14 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b23cd6e6797e@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261228T200000
 DTEND;TZID=Europe/Berlin:20261228T220000
 SUMMARY:The Original USA Gospel Singers & Band - Weihnachten in Gospel-Art
 LOCATION:Peterskirche\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/the-original-usa-gospel-singers-band-weihnachten-in-gospe
- l-art
+DESCRIPTION:Schwungvoll und atemberaubend! The Original USA Gospel Singer
+ s & Band reißen das Publikum mit! Über 25 Jahre Tourneeerfahrung und me
+ hr als eine Million Besucher kann die Gospel-Gruppe bereits vorweisen! Un
+ d die Erfolgs-Story geht weiter. Nicht nur in der ehrwürdigen Scala in M
+ ailand erfreuten sie das Publikum\, sondern auch den Papst beim Weihnacht
+ skonzert im Vatikan.\n\nhttps://www.leipzig.de/kultur-und-freizeit/verans
+ taltungen/eventsingle/event/the-original-usa-gospel-singers-band-weihnach
+ ten-in-gospel-art
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/the-original-usa-gospel-singers-band-weihnachten-in-gospel-art
 BEGIN:VALARM

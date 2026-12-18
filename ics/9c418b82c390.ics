@@ -21,15 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9c418b82c390@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261227T153000
 DTEND;TZID=Europe/Berlin:20261227T173000
 SUMMARY:Vivaldi - Die Vier Jahreszeiten - Kammerorchester der Neuen Philh
  armonie Hamburg
 LOCATION:Gewandhaus zu Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/vivaldi-die-vier-jahreszeiten-kammerorchester-der-neuen-p
- hilharmonie-hamburg
+DESCRIPTION:Erleben Sie nicht nur eine\, sondern alle vier Jahreszeiten a
+ uf einmal! Bei einem unvergesslichen Vivaldi-Konzert können Sie den Klä
+ ngen der „Le quattro stagioni“ und weiteren bekannten Meisterwerken l
+ auschen. Die zweite Hälfte des Konzertes lebt von der Vielfalt der europ
+ äischen klassischen Musik.\n\nhttps://www.leipzig.de/kultur-und-freizeit
+ /veranstaltungen/eventsingle/event/vivaldi-die-vier-jahreszeiten-kammeror
+ chester-der-neuen-philharmonie-hamburg
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/vivaldi-die-vier-jahreszeiten-kammerorchester-der-neuen-philharmo
  nie-hamburg

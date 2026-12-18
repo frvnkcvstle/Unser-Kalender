@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7d4dfb662e53@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T160000
 DTEND;TZID=Europe/Berlin:20261218T180000
 SUMMARY:FKK mit Urne
 LOCATION:Kabarett academixer\, Leipzig
-DESCRIPTION:24\,00–30\,00 €\n\nhttps://rausgegangen.de/events/fkk-mit
- -urne-48/
+DESCRIPTION:FKK mit Urne Was würden Sie für ein Millionen-Erbe tun? Mit
+  der Urne Ihres Vaters quer durchs Land fahren? Seine Asche am FKK-Strand
+  verbuddeln? Nackt? Na dann: einsteigen! Frank aus dem Osten und Konstant
+ in aus dem Westen sind Halbbrüder – wissen aber kaum etwas voneinander
+ . Gemeinsam haben sie eigentlich nur drei Dinge: den Nachnamen Krüger\, 
+ einen toten Vater und die Aussicht auf ziemlich viel Geld. Dummerweise gi
+ bt’s das Erbe erst\, wenn Papas letzter Wille erfüllt ist.\n\n24\,00
+ –30\,00 €\n\nhttps://rausgegangen.de/events/fkk-mit-urne-48/
 URL:https://rausgegangen.de/events/fkk-mit-urne-48/
 BEGIN:VALARM
 ACTION:DISPLAY

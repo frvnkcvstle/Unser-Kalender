@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:87736fcd2c34@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261228T130000
 DTEND;TZID=Europe/Berlin:20261228T150000
 SUMMARY:Die Feuerzangenbowle
 LOCATION:Blauer Salon\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/die-feuerzangenbowle-14
+DESCRIPTION:3-stündige Erlebnisgastronomie und Schulspaß frei nach Hein
+ z Rühmann mit Jost Naumann\, Peter Schmidt und Alexander Martin und eine
+ m 4-Gänge-Menü. Diese Dinnershow ist ein Loblied auf die Schule\, aber 
+ es ist möglich\, daß die Schule es nicht merkt. „Das Gymnasium bleibt
+  heute geschlossen!“ Dies gilt aber nicht für Sie\, meine ehrenwerten 
+ Damen und Herren.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstal
+ tungen/eventsingle/event/die-feuerzangenbowle-14
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/die-feuerzangenbowle-14
 BEGIN:VALARM

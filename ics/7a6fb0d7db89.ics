@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7a6fb0d7db89@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270123
 SUMMARY:Ausstellung 35 Jahre Seniorinnen- und Seniorenbeirat
 LOCATION:Stadtbüro\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/ausstellung-35-jahre-seniorinnen-und-seniorenbeirat
+DESCRIPTION:Seit 35 Jahren setzt sich der Beirat in Leipzig für die Bela
+ nge älterer Menschen ein. Die Ausstellung widmet sich der Geschichte des
+  Beirats und der Motivation ihrer Mitglieder. Der Beirat entstand auf Ini
+ tiative engagierter Seniorinnen und Senioren. Die Mitglieder arbeiten ehr
+ enamtlich sowie parteipolitisch und weltanschaulich unabhängig.\n\nhttps
+ ://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/a
+ usstellung-35-jahre-seniorinnen-und-seniorenbeirat
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/ausstellung-35-jahre-seniorinnen-und-seniorenbeirat
 BEGIN:VALARM

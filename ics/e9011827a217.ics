@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e9011827a217@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261218T170000
 DTEND;TZID=Europe/Berlin:20261218T190000
 SUMMARY:Adventsmusik im Innenhof der Musikschule
 LOCATION:Musikschule Leipzig "Johann Sebastian Bach"\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/adventsmusik-im-innenh
- of-der-musikschule-14/
+DESCRIPTION:Auch in diesem Jahr laden wir sehr herzlich zur Adventsmusik 
+ in den Innenhof der Musikschule ein. Immer montags bis freitags musiziere
+ n Schülerinnen und Schüler der Musikschule in verschiedenen Ensembles b
+ ei vorweihnachtlicher Stimmung mit Glühwein & Plätzchen. Wir freuen uns
+  auf Euch! weitere Informationen findet Ihr unter: Adventsmusik im Innenh
+ of der Musikschule | Musikschule Leipzig\n\nfrei\n\nhttps://rausgegangen.
+ de/events/adventsmusik-im-innenhof-der-musikschule-14/
 URL:https://rausgegangen.de/events/adventsmusik-im-innenhof-der-musikschu
  le-14/
 BEGIN:VALARM

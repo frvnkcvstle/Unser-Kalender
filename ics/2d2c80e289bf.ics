@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2d2c80e289bf@unsere-unternehmungen
-DTSTAMP:20261218T134246Z
+DTSTAMP:20261218T142708Z
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
 SUMMARY:Wintermarkt in der Neuen Minol
 LOCATION:Neue Minol\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/wintermarkt-in-der-neu
- en-minol-6/
+DESCRIPTION:This is the program for the second week of our winter market.
+  For the days from the 17th to the 20th December. On Thursday we'll have 
+ a christmas quiz at 18:30\, followed by Power Point Karaoke by the Beamer
+  Babes from 20 till 22. Philia collective is gonna take over our dance fl
+ oor on Friday\, with DJ sets in shades of house all day long. Saturday we
+  will have some small concerts outside (infos will follow soon).\n\nfrei\
+ n\nhttps://rausgegangen.de/events/wintermarkt-in-der-neuen-minol-6/
 URL:https://rausgegangen.de/events/wintermarkt-in-der-neuen-minol-6/
 BEGIN:VALARM
 ACTION:DISPLAY
