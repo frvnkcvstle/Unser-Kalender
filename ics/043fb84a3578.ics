@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:043fb84a3578@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T163000
 DTEND;TZID=Europe/Berlin:20261219T183000
 SUMMARY:P U L S E Leipzig cinematic
 LOCATION:Luther Kirche\, Leipzig
-DESCRIPTION:Ticketpreise\nhttps://rausgegangen.de/events/p-u-l-s-e-leipzi
- g-cinematic-12/
+DESCRIPTION:Ticketpreise\n\nhttps://rausgegangen.de/events/p-u-l-s-e-leip
+ zig-cinematic-12/
 URL:https://rausgegangen.de/events/p-u-l-s-e-leipzig-cinematic-12/
 BEGIN:VALARM
 ACTION:DISPLAY

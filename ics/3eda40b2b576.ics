@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3eda40b2b576@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270220T110000
 DTEND;TZID=Europe/Berlin:20270220T130000
 SUMMARY:Kreativmarkt Chemnitz
 LOCATION:Messe Chemnitz\, Chemnitz
-DESCRIPTION:7\,00 €\nhttps://rausgegangen.de/events/kreativmarkt-chemni
- tz-1/
+DESCRIPTION:7\,00 €\n\nhttps://rausgegangen.de/events/kreativmarkt-chem
+ nitz-1/
 URL:https://rausgegangen.de/events/kreativmarkt-chemnitz-1/
 BEGIN:VALARM
 ACTION:DISPLAY

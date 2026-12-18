@@ -21,12 +21,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2d0459811b03@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270312T200000
 DTEND;TZID=Europe/Berlin:20270312T220000
 SUMMARY:Animal Farm
 LOCATION:Theatervorplatz Jena\, Jena
-DESCRIPTION:18\,00 €\nhttps://rausgegangen.de/events/animal-farm-45/
+DESCRIPTION:18\,00 €\n\nhttps://rausgegangen.de/events/animal-farm-45/
 URL:https://rausgegangen.de/events/animal-farm-45/
 BEGIN:VALARM
 ACTION:DISPLAY

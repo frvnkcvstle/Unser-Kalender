@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:71848c42cf87@unsere-unternehmungen
+DTSTAMP:20261218T001657Z
+DTSTART;TZID=Europe/Berlin:20261218T193000
+DTEND;TZID=Europe/Berlin:20261218T213000
+SUMMARY:Adventskonzert mit dem Jugendchor der Rudolf-Hildebrand-Schule
+LOCATION:Völkerschlachtdenkmal\, Leipzig
+DESCRIPTION:Markkleeberg: Candlelight Carols\, Weihnachtliche Chormusik\,
+ Leitung: Sven KühnastEintritt frei.\n\nhttps://www.leipzig.de/kultur-und
+ -freizeit/veranstaltungen/eventsingle/event/adventskonzert-mit-dem-jugend
+ chor-der-rudolf-hildebrand-schule
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/adventskonzert-mit-dem-jugendchor-der-rudolf-hildebrand-schule
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

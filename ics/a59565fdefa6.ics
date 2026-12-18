@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a59565fdefa6@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:The Only Material - – a different kind of live journalism about
   the war?
 LOCATION:Deutsches Buch- und Schriftmuseum\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/the-only-material-a-diff
- erent-kind-of-live-journalism-about--49/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/the-only-material-a-di
+ fferent-kind-of-live-journalism-about--49/
 URL:https://rausgegangen.de/events/the-only-material-a-different-kind-of-
  live-journalism-about--49/
 BEGIN:VALARM

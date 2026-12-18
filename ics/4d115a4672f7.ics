@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4d115a4672f7@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270126T190000
 DTEND;TZID=Europe/Berlin:20270126T210000
 SUMMARY:Leichenschmaus im Schützenhaus
 LOCATION:FRESSTheater\, Chemnitz
-DESCRIPTION:64\,50–99\,40 €\nhttps://rausgegangen.de/events/leichensc
- hmaus-im-schutzenhaus-20/
+DESCRIPTION:64\,50–99\,40 €\n\nhttps://rausgegangen.de/events/leichen
+ schmaus-im-schutzenhaus-20/
 URL:https://rausgegangen.de/events/leichenschmaus-im-schutzenhaus-20/
 BEGIN:VALARM
 ACTION:DISPLAY

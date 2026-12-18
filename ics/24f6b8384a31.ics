@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:24f6b8384a31@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270206T130000
 DTEND;TZID=Europe/Berlin:20270206T150000
 SUMMARY:KINDERFASCHING: Tanzen im Museum
 LOCATION:GRASSI Museum für Völkerkunde zu Leipzig\, Leipzig
-DESCRIPTION:4\,00 €\nhttps://rausgegangen.de/events/kinderfasching-tanz
- en-im-museum-1/
+DESCRIPTION:4\,00 €\n\nhttps://rausgegangen.de/events/kinderfasching-ta
+ nzen-im-museum-1/
 URL:https://rausgegangen.de/events/kinderfasching-tanzen-im-museum-1/
 BEGIN:VALARM
 ACTION:DISPLAY

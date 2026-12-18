@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e3de4d3f4790@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270415T200000
 DTEND;TZID=Europe/Berlin:20270415T220000
 SUMMARY:Das Märchen von der Autonomie
 LOCATION:Theatervorplatz Jena\, Jena
-DESCRIPTION:20\,00 €\nhttps://rausgegangen.de/events/das-marchen-von-de
- r-autonomie-0/
+DESCRIPTION:20\,00 €\n\nhttps://rausgegangen.de/events/das-marchen-von-
+ der-autonomie-0/
 URL:https://rausgegangen.de/events/das-marchen-von-der-autonomie-0/
 BEGIN:VALARM
 ACTION:DISPLAY

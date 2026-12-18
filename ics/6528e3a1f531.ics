@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6528e3a1f531@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270113T193000
 DTEND;TZID=Europe/Berlin:20270113T213000
 SUMMARY:European Outdoor Film Tour 2026 - EOFT
 LOCATION:LUXOR\, Chemnitz
-DESCRIPTION:19\,50–24\,00 €\nhttps://rausgegangen.de/events/european-
- outdoor-film-tour-2026-eoft-181/
+DESCRIPTION:19\,50–24\,00 €\n\nhttps://rausgegangen.de/events/europea
+ n-outdoor-film-tour-2026-eoft-181/
 URL:https://rausgegangen.de/events/european-outdoor-film-tour-2026-eoft-1
  81/
 BEGIN:VALARM

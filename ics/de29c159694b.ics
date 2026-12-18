@@ -21,12 +21,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:de29c159694b@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Lesung - Crime it up!
 LOCATION:Das Gegenteil von Leerstand\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/lesung-crime-it-up-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/lesung-crime-it-up-0/
 URL:https://rausgegangen.de/events/lesung-crime-it-up-0/
 BEGIN:VALARM
 ACTION:DISPLAY

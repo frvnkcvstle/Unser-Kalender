@@ -21,12 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d3bfb677ab93@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270110T190000
 DTEND;TZID=Europe/Berlin:20270110T210000
 SUMMARY:Schwanensee
 LOCATION:Stadthalle Chemnitz\, Chemnitz
-DESCRIPTION:ab 49\,95€\nhttps://rausgegangen.de/events/schwanensee-518/
+DESCRIPTION:ab 49\,95€\n\nhttps://rausgegangen.de/events/schwanensee-51
+ 8/
 URL:https://rausgegangen.de/events/schwanensee-518/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d74246936fd1@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270108T200000
 DTEND;TZID=Europe/Berlin:20270108T220000
 SUMMARY:Science Slam Leipzig!
 LOCATION:WERK2 – Halle D\, Leipzig
-DESCRIPTION:18\,00 €\nhttps://rausgegangen.de/events/science-slam-leipz
- ig-5/
+DESCRIPTION:18\,00 €\n\nhttps://rausgegangen.de/events/science-slam-lei
+ pzig-5/
 URL:https://rausgegangen.de/events/science-slam-leipzig-5/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:be7f6a2a2d44@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270312T200000
 DTEND;TZID=Europe/Berlin:20270312T220000
 SUMMARY:Maxi Gstettenbauer - KOMPLETT ABSURD
 LOCATION:Brauclub im Turmbrauhaus\, Chemnitz
-DESCRIPTION:31\,80 €\nhttps://rausgegangen.de/events/maxi-gstettenbauer
- -komplett-absurd-5/
+DESCRIPTION:31\,80 €\n\nhttps://rausgegangen.de/events/maxi-gstettenbau
+ er-komplett-absurd-5/
 URL:https://rausgegangen.de/events/maxi-gstettenbauer-komplett-absurd-5/
 BEGIN:VALARM
 ACTION:DISPLAY

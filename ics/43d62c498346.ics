@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:43d62c498346@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T130000
 SUMMARY:Freier Eintritt im Museum Zum Arabischen Coffe Baum
 LOCATION:Museum Zum Arabischen Coffe Baum - Stadtgeschichtliches Museum L
  eipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/freier-eintritt-im-museu
- m-zum-arabischen-coffe-baum-148/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/freier-eintritt-im-mus
+ eum-zum-arabischen-coffe-baum-148/
 URL:https://rausgegangen.de/events/freier-eintritt-im-museum-zum-arabisch
  en-coffe-baum-148/
 BEGIN:VALARM

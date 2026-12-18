@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:110734fe771d@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270124T190000
 DTEND;TZID=Europe/Berlin:20270124T210000
 SUMMARY:Klasse Klassik! RSP trifft Maul & Schrammek
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/klasse-klas
- sik-rsp-trifft-maul-schrammek-0/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/klasse-kl
+ assik-rsp-trifft-maul-schrammek-0/
 URL:https://rausgegangen.de/events/klasse-klassik-rsp-trifft-maul-schramm
  ek-0/
 BEGIN:VALARM

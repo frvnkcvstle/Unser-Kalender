@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ce3de53bbcaf@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T150000
 DTEND;TZID=Europe/Berlin:20261218T170000
 SUMMARY:Weihnachtsduft und Lichterglanz am Gohliser Schlösschen
 LOCATION:Gohliser Schlösschen - Musenhof am Rosental\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/weihnachtsduft-und-licht
- erglanz-am-gohliser-schlosschen-17/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/weihnachtsduft-und-lic
+ hterglanz-am-gohliser-schlosschen-17/
 URL:https://rausgegangen.de/events/weihnachtsduft-und-lichterglanz-am-goh
  liser-schlosschen-17/
 BEGIN:VALARM

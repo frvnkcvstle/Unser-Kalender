@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5a40ff49f3b2@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T120000
 DTEND;TZID=Europe/Berlin:20261219T140000
 SUMMARY:David Schnell – VERTIGO
 LOCATION:G2 Kunsthalle\, Leipzig
-DESCRIPTION:Preisinformation\nhttps://rausgegangen.de/events/david-schnel
- l-vertigo-37/
+DESCRIPTION:Preisinformation\n\nhttps://rausgegangen.de/events/david-schn
+ ell-vertigo-37/
 URL:https://rausgegangen.de/events/david-schnell-vertigo-37/
 BEGIN:VALARM
 ACTION:DISPLAY

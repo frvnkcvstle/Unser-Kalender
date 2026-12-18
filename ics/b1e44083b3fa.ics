@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b1e44083b3fa@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T150000
 DTEND;TZID=Europe/Berlin:20261218T170000
 SUMMARY:BLAUVERSCHIEBUNG – Malerei und Installation von Marlet Heckhoff
   und Elizabeth Gerdeman
 LOCATION:Alte Handelsschule ARS AVANTI Space\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/blauverschiebung-malerei
- -und-installation-von-marlet-heckhof-25/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/blauverschiebung-maler
+ ei-und-installation-von-marlet-heckhof-25/
 URL:https://rausgegangen.de/events/blauverschiebung-malerei-und-installat
  ion-von-marlet-heckhof-25/
 BEGIN:VALARM

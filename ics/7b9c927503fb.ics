@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7b9c927503fb@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T110000
 DTEND;TZID=Europe/Berlin:20261218T130000
 SUMMARY:Latte Art Throwdown ( + Party )
 LOCATION:Grato Caffee\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/latte-art-throwdown-part
- y-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/latte-art-throwdown-pa
+ rty-0/
 URL:https://rausgegangen.de/events/latte-art-throwdown-party-0/
 BEGIN:VALARM
 ACTION:DISPLAY

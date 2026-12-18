@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f9b5622b0b49@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270128T190000
 DTEND;TZID=Europe/Berlin:20270128T210000
 SUMMARY:Pascale Hugues: So voller Leben - Über meine Mutter
 LOCATION:TIETZ\, Chemnitz
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/pascale-hugues-so-voller
- -leben-uber-meine-mutter-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/pascale-hugues-so-voll
+ er-leben-uber-meine-mutter-0/
 URL:https://rausgegangen.de/events/pascale-hugues-so-voller-leben-uber-me
  ine-mutter-0/
 BEGIN:VALARM

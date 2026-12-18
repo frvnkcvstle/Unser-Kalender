@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:909a18a13f2c@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Lass dich porträtieren!
 LOCATION:Simsala Ost\, Leipzig
-DESCRIPTION:10 € pro Person\nhttps://rausgegangen.de/events/lass-dich-p
- ortratieren-0/
+DESCRIPTION:10 € pro Person\n\nhttps://rausgegangen.de/events/lass-dich
+ -portratieren-0/
 URL:https://rausgegangen.de/events/lass-dich-portratieren-0/
 BEGIN:VALARM
 ACTION:DISPLAY

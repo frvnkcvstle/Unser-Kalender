@@ -21,12 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ed0f1eeb6a7e@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270115T193000
 DTEND;TZID=Europe/Berlin:20270115T213000
 SUMMARY:PAARSHIT
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/paarshit-4/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/paarshit-
+ 4/
 URL:https://rausgegangen.de/events/paarshit-4/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7e2cf3c1ac61@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270306T190000
 DTEND;TZID=Europe/Berlin:20270306T210000
 SUMMARY:Dracula
 LOCATION:Hotel Schwarzer Bär\, Jena
-DESCRIPTION:105\,50–142\,90 €\nhttps://rausgegangen.de/events/dracula
- -214/
+DESCRIPTION:105\,50–142\,90 €\n\nhttps://rausgegangen.de/events/dracu
+ la-214/
 URL:https://rausgegangen.de/events/dracula-214/
 BEGIN:VALARM
 ACTION:DISPLAY

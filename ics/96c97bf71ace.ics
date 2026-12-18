@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:96c97bf71ace@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Freier Eintritt im Alten Rathaus
 LOCATION:Altes Rathaus Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/freier-eintritt-im-alten
- -rathaus-419/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/freier-eintritt-im-alt
+ en-rathaus-419/
 URL:https://rausgegangen.de/events/freier-eintritt-im-alten-rathaus-419/
 BEGIN:VALARM
 ACTION:DISPLAY

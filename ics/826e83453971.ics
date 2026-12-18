@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:826e83453971@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270107T180000
 DTEND;TZID=Europe/Berlin:20270107T200000
 SUMMARY:Gespräch: Der aufhaltsame Aufstieg des Autoritären. Die Leipzig
  er Autoritarismus-Studie 2026
 LOCATION:Galerie für Zeitgenössische Kunst Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/gesprach-der-aufhaltsame
- -aufstieg-des-autoritaren-die-leipzi-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/gesprach-der-aufhaltsa
+ me-aufstieg-des-autoritaren-die-leipzi-0/
 URL:https://rausgegangen.de/events/gesprach-der-aufhaltsame-aufstieg-des-
  autoritaren-die-leipzi-0/
 BEGIN:VALARM

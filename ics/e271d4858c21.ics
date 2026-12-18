@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e271d4858c21@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270107T180000
 DTEND;TZID=Europe/Berlin:20270107T200000
 SUMMARY:Film: ANIMA - DIE KLEIDER MEINES VATERS // UTC Queere Filmwoche
 LOCATION:UT Connewitz\, Leipzig
-DESCRIPTION:6\,00–7\,00 €\nhttps://rausgegangen.de/events/anima-die-k
- leider-meines-vaters-utc-queere-filmwoche-0/
+DESCRIPTION:6\,00–7\,00 €\n\nhttps://rausgegangen.de/events/anima-die
+ -kleider-meines-vaters-utc-queere-filmwoche-0/
 URL:https://rausgegangen.de/events/anima-die-kleider-meines-vaters-utc-qu
  eere-filmwoche-0/
 BEGIN:VALARM

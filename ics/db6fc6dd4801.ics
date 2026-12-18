@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:db6fc6dd4801@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Trinko Bingo!
 LOCATION:Das Tollkühn - Cocktailbar & Eventlocation\, Leipzig
-DESCRIPTION:5\,00–8\,02 €\nhttps://rausgegangen.de/events/trinko-bing
- o-22/
+DESCRIPTION:5\,00–8\,02 €\n\nhttps://rausgegangen.de/events/trinko-bi
+ ngo-22/
 URL:https://rausgegangen.de/events/trinko-bingo-22/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a79d01db9f24@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270119T180000
 DTEND;TZID=Europe/Berlin:20270119T200000
 SUMMARY:Die Schere geht auseinander – was hält uns noch zusammen? Waru
  m Ungleichheit krank macht\, ausgrenzt und was wir dagegen tun können
 LOCATION:DGB Südwestsachsen - Gewerkschaftshaus\, Chemnitz
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/die-schere-geht-auseinan
- der-was-halt-uns-noch-zusammen-warum-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/die-schere-geht-ausein
+ ander-was-halt-uns-noch-zusammen-warum-0/
 URL:https://rausgegangen.de/events/die-schere-geht-auseinander-was-halt-u
  ns-noch-zusammen-warum-0/
 BEGIN:VALARM

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1d9dca028afa@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270219T190000
 DTEND;TZID=Europe/Berlin:20270219T210000
 SUMMARY:Tell-All : Prologue - Dungeon and Drag
 LOCATION:Spacement\, Jena
-DESCRIPTION:13\,32–16\,50 €\nhttps://rausgegangen.de/events/tell-all-
- prologue-0/
+DESCRIPTION:13\,32–16\,50 €\n\nhttps://rausgegangen.de/events/tell-al
+ l-prologue-0/
 URL:https://rausgegangen.de/events/tell-all-prologue-0/
 BEGIN:VALARM
 ACTION:DISPLAY

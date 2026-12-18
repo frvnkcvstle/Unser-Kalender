@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f27961ed6fc@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270122T193000
 DTEND;TZID=Europe/Berlin:20270122T213000
 SUMMARY:Der betrunkene Sachse
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/der-betrunk
- ene-sachse-6/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/der-betru
+ nkene-sachse-6/
 URL:https://rausgegangen.de/events/der-betrunkene-sachse-6/
 BEGIN:VALARM
 ACTION:DISPLAY

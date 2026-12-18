@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:146cda5a5053@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270213T170000
 DTEND;TZID=Europe/Berlin:20270213T190000
 SUMMARY:Jugend Forscht Festival
 LOCATION:Felsenkeller Leipzig\, Leipzig
-DESCRIPTION:44\,00 €\nhttps://rausgegangen.de/events/jugend-forscht-fes
- tival-0/
+DESCRIPTION:44\,00 €\n\nhttps://rausgegangen.de/events/jugend-forscht-f
+ estival-0/
 URL:https://rausgegangen.de/events/jugend-forscht-festival-0/
 BEGIN:VALARM
 ACTION:DISPLAY

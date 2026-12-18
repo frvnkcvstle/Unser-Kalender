@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:833a5055e3c3@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Literaturkollektiv Zärtlichkeit & Widerstand: Lesung mit Texten 
  über Bruchstellen
 LOCATION:Helmut\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/literaturkollektiv-zartl
- ichkeit-widerstand-lesung-mit-texten-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/literaturkollektiv-zar
+ tlichkeit-widerstand-lesung-mit-texten-0/
 URL:https://rausgegangen.de/events/literaturkollektiv-zartlichkeit-widers
  tand-lesung-mit-texten-0/
 BEGIN:VALARM

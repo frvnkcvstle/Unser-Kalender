@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d2aa012c0a05@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T140000
 DTEND;TZID=Europe/Berlin:20261219T160000
 SUMMARY:WINTERTRAUM AM PARKSCHLOSS LEIPZIG
 LOCATION:Parkschloss Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/wintertraum-am-parkschlo
- ss-leipzig-6/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/wintertraum-am-parksch
+ loss-leipzig-6/
 URL:https://rausgegangen.de/events/wintertraum-am-parkschloss-leipzig-6/
 BEGIN:VALARM
 ACTION:DISPLAY

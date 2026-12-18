@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:625eeafe5dd8@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270115T200000
 DTEND;TZID=Europe/Berlin:20270115T220000
 SUMMARY:Olaf Schubert und seine Freunde – Jetzt oder now!
 LOCATION:Stadthalle Chemnitz\, Chemnitz
-DESCRIPTION:38\,90–57\,80 €\nhttps://rausgegangen.de/events/olaf-schu
- bert-und-seine-freunde-jetzt-oder-now-9/
+DESCRIPTION:38\,90–57\,80 €\n\nhttps://rausgegangen.de/events/olaf-sc
+ hubert-und-seine-freunde-jetzt-oder-now-9/
 URL:https://rausgegangen.de/events/olaf-schubert-und-seine-freunde-jetzt-
  oder-now-9/
 BEGIN:VALARM

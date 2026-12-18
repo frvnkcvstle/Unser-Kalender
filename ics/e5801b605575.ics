@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e5801b605575@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T180000
 DTEND;TZID=Europe/Berlin:20261218T200000
 SUMMARY:Wintermarkt im SiMMiNi
 LOCATION:SiMMiNi\, Leipzig
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/wintermarkt
- -im-simmini-1/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/wintermar
+ kt-im-simmini-1/
 URL:https://rausgegangen.de/events/wintermarkt-im-simmini-1/
 BEGIN:VALARM
 ACTION:DISPLAY

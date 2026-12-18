@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b24c60998c37@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261220T191500
 DTEND;TZID=Europe/Berlin:20261220T211500
 SUMMARY:CAROL (WEIHNACHTEN IM KINO UND GEFÜHLE IM UMBRUCH)
 LOCATION:CINÉMATHÈQUE\, Leipzig
-DESCRIPTION:4\,00–8\,00 €\nhttps://rausgegangen.de/events/carol-weihn
- achten-im-kino-und-gefuhle-im-umbruch-0/
+DESCRIPTION:4\,00–8\,00 €\n\nhttps://rausgegangen.de/events/carol-wei
+ hnachten-im-kino-und-gefuhle-im-umbruch-0/
 URL:https://rausgegangen.de/events/carol-weihnachten-im-kino-und-gefuhle-
  im-umbruch-0/
 BEGIN:VALARM

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:627218a42c5e@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T180000
 DTEND;TZID=Europe/Berlin:20261219T200000
 SUMMARY:Geburtstagskaraoke feat. 5 Engel für Tobi
 LOCATION:LOKOMOV\, Chemnitz
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/geburtstagskaraoke-feat-
- 5-engel-fur-tobi-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/geburtstagskaraoke-fea
+ t-5-engel-fur-tobi-0/
 URL:https://rausgegangen.de/events/geburtstagskaraoke-feat-5-engel-fur-to
  bi-0/
 BEGIN:VALARM

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dcde758b68f1@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T110000
 DTEND;TZID=Europe/Berlin:20261218T130000
 SUMMARY:Freier Eintritt Capa Haus
 LOCATION:CAPA-HAUS\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/freier-eintritt-capa-hau
- s-63/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/freier-eintritt-capa-h
+ aus-63/
 URL:https://rausgegangen.de/events/freier-eintritt-capa-haus-63/
 BEGIN:VALARM
 ACTION:DISPLAY

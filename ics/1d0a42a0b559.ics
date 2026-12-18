@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1d0a42a0b559@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270115T183000
 DTEND;TZID=Europe/Berlin:20270115T203000
 SUMMARY:Vortrag „Nagetusch – die legendären Wohnwagen aus Dresden“
 LOCATION:Museum für sächsische Fahrzeuge Chemnitz\, Chemnitz
-DESCRIPTION:Preis an AK\nhttps://rausgegangen.de/events/vortrag-nagetusch
- -die-legendaren-wohnwagen-aus-dresden-0/
+DESCRIPTION:Preis an AK\n\nhttps://rausgegangen.de/events/vortrag-nagetus
+ ch-die-legendaren-wohnwagen-aus-dresden-0/
 URL:https://rausgegangen.de/events/vortrag-nagetusch-die-legendaren-wohnw
  agen-aus-dresden-0/
 BEGIN:VALARM

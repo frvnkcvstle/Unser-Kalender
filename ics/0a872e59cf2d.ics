@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0a872e59cf2d@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270113T190000
 DTEND;TZID=Europe/Berlin:20270113T210000
 SUMMARY:Chance per Annonce
 LOCATION:FRESSTheater\, Chemnitz
-DESCRIPTION:64\,50–99\,40 €\nhttps://rausgegangen.de/events/chance-pe
- r-annonce-29/
+DESCRIPTION:64\,50–99\,40 €\n\nhttps://rausgegangen.de/events/chance-
+ per-annonce-29/
 URL:https://rausgegangen.de/events/chance-per-annonce-29/
 BEGIN:VALARM
 ACTION:DISPLAY

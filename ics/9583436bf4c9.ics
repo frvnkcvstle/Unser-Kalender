@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9583436bf4c9@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270416T190000
 DTEND;TZID=Europe/Berlin:20270416T210000
 SUMMARY:Konzert-Lesung mit Sascha Gutzeit und Weinverkostung
 LOCATION:wein-erlesen\, Jena
-DESCRIPTION:30\,00 €\nhttps://rausgegangen.de/events/konzert-lesung-mit
- -sascha-gutzeit-und-weinverkostung-0/
+DESCRIPTION:30\,00 €\n\nhttps://rausgegangen.de/events/konzert-lesung-m
+ it-sascha-gutzeit-und-weinverkostung-0/
 URL:https://rausgegangen.de/events/konzert-lesung-mit-sascha-gutzeit-und-
  weinverkostung-0/
 BEGIN:VALARM

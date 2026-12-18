@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:405dcf6968d5@unsere-unternehmungen
+DTSTAMP:20261218T001657Z
+DTSTART;TZID=Europe/Berlin:20261219T200000
+DTEND;TZID=Europe/Berlin:20261219T220000
+SUMMARY:Matthias Machwerk - Immer auf die Glocken!
+LOCATION:Kabarett SanftWut in der Mädler-Passage\, Leipzig
+DESCRIPTION:Ein BEST of Programm über Weihnacht\, Wein und Wei(h)nkrämp
+ fe.<br> Matthias Machwerk präsentiert ein weihnachtliches Gag-Feierwerk.
+  Er berichtet von Weihnachtsmännern ohne Sack\, Bäumen ohne Nadeln und 
+ Essen ohne Ende. Frustriert staut man sich über die Autobahn. Man besuch
+ t seine Liebsten oder die Familie. Die Frauen sehen „3 Haselnüsse für
+  Aschendödel“. Die Männer schauen ins Glas.\n\nhttps://www.leipzig.de
+ /kultur-und-freizeit/veranstaltungen/eventsingle/event/matthias-machwerk-
+ immer-auf-die-glocken-1
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/matthias-machwerk-immer-auf-die-glocken-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

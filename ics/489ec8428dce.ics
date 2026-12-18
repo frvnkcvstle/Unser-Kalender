@@ -21,12 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:489ec8428dce@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270129T200000
 DTEND;TZID=Europe/Berlin:20270129T220000
 SUMMARY:Ersatzverwandte
 LOCATION:Theaterhaus - Probebühne\, Jena
-DESCRIPTION:20\,00 €\nhttps://rausgegangen.de/events/ersatzverwandte-0/
+DESCRIPTION:20\,00 €\n\nhttps://rausgegangen.de/events/ersatzverwandte-
+ 0/
 URL:https://rausgegangen.de/events/ersatzverwandte-0/
 BEGIN:VALARM
 ACTION:DISPLAY

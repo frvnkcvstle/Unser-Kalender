@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:17841f6c9939@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T180000
 DTEND;TZID=Europe/Berlin:20261219T200000
 SUMMARY:GLOWMARKT by Zwielicht
 LOCATION:GegenüBar\, Leipzig
-DESCRIPTION:Auf Spendenbasis\nhttps://rausgegangen.de/events/glowmarkt-by
- -zwielicht-0/
+DESCRIPTION:Auf Spendenbasis\n\nhttps://rausgegangen.de/events/glowmarkt-
+ by-zwielicht-0/
 URL:https://rausgegangen.de/events/glowmarkt-by-zwielicht-0/
 BEGIN:VALARM
 ACTION:DISPLAY

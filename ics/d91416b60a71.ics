@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d91416b60a71@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Dauerausstellung: 5.000 Jahre Mediengeschichte kostenfrei erleben
 LOCATION:Deutsches Buch- und Schriftmuseum\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/zeichen-bucher-netze-500
- 0-jahre-mediengeschichte-493/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/zeichen-bucher-netze-5
+ 000-jahre-mediengeschichte-493/
 URL:https://rausgegangen.de/events/zeichen-bucher-netze-5000-jahre-medien
  geschichte-493/
 BEGIN:VALARM

@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:deab6371888d@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270204T180000
 DTEND;TZID=Europe/Berlin:20270204T200000
 SUMMARY:Ausstellung "Malen wie die französischen Impressionisten". Finis
  sage
 LOCATION:Neues Rathaus\, Chemnitz
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/ausstellung-malen-wie-di
- e-franzosischen-impressionisten-fini-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/ausstellung-malen-wie-
+ die-franzosischen-impressionisten-fini-0/
 URL:https://rausgegangen.de/events/ausstellung-malen-wie-die-franzosische
  n-impressionisten-fini-0/
 BEGIN:VALARM

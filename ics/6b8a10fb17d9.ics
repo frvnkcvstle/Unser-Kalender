@@ -21,12 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6b8a10fb17d9@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270218T200000
 DTEND;TZID=Europe/Berlin:20270218T220000
 SUMMARY:something rotten
 LOCATION:Theatervorplatz Jena\, Jena
-DESCRIPTION:20\,00 €\nhttps://rausgegangen.de/events/something-rotten-0/
+DESCRIPTION:20\,00 €\n\nhttps://rausgegangen.de/events/something-rotten
+ -0/
 URL:https://rausgegangen.de/events/something-rotten-0/
 BEGIN:VALARM
 ACTION:DISPLAY

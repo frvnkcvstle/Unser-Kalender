@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7d849d10ebe7@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270418T160000
 DTEND;TZID=Europe/Berlin:20270418T180000
 SUMMARY:Peter und der Wolf
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/peter-und-d
- er-wolf-68/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/peter-und
+ -der-wolf-68/
 URL:https://rausgegangen.de/events/peter-und-der-wolf-68/
 BEGIN:VALARM
 ACTION:DISPLAY

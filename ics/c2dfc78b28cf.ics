@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c2dfc78b28cf@unsere-unternehmungen
+DTSTAMP:20261218T001657Z
+DTSTART;TZID=Europe/Berlin:20261218T200000
+DTEND;TZID=Europe/Berlin:20261218T220000
+SUMMARY:die Comedy Show - New & Best Jokes
+LOCATION:Karli Comedy Club\, Leipzig
+DESCRIPTION:Der perfekte Comedy Abend mit einer Mischung aus frischer Com
+ edy und professionellem Stand-up. <br><br> Eine Show mit zwei Comedy-Welt
+ en an einem Abend. In der ersten Hälfte präsentieren Nachwuchscomedians
+  ihre frischen Ideen. Hier erlebt ihr Comedy dort\, wo sie entsteht: dire
+ kt\, überraschend und ungefiltert. In der zweiten Hälfte übernehmen Pr
+ ofi-Comedians aus ganz Deutschland die Bühne und spielen ausgewähltes\,
+  erprobtes und starkes Material.\n\nhttps://www.leipzig.de/kultur-und-fre
+ izeit/veranstaltungen/eventsingle/event/die-comedy-show-new-best-jokes-17
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/die-comedy-show-new-best-jokes-17
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

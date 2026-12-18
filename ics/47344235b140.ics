@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:47344235b140@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270109T140000
 DTEND;TZID=Europe/Berlin:20270109T160000
 SUMMARY:Lichtbildarena Entdecker: MAGISCHES SÜDENGLAND – Von Dover nac
  h Cornwall
 LOCATION:Friedrich-Schiller-Universität Jena\, Jena
-DESCRIPTION:10\,00–26\,00 €\nhttps://rausgegangen.de/events/lichtbild
- arena-entdecker-magisches-sudengland-von-dover-nach-0/
+DESCRIPTION:10\,00–26\,00 €\n\nhttps://rausgegangen.de/events/lichtbi
+ ldarena-entdecker-magisches-sudengland-von-dover-nach-0/
 URL:https://rausgegangen.de/events/lichtbildarena-entdecker-magisches-sud
  england-von-dover-nach-0/
 BEGIN:VALARM

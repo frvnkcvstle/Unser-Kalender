@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1929be1e164b@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270423T200000
 DTEND;TZID=Europe/Berlin:20270423T220000
 SUMMARY:Dreiviertelblut: Prost Ewigkeit
 LOCATION:F - Haus\, Jena
-DESCRIPTION:36\,20 €\nhttps://rausgegangen.de/events/dreiviertelblut-pr
- ost-ewigkeit-6/
+DESCRIPTION:36\,20 €\n\nhttps://rausgegangen.de/events/dreiviertelblut-
+ prost-ewigkeit-6/
 URL:https://rausgegangen.de/events/dreiviertelblut-prost-ewigkeit-6/
 BEGIN:VALARM
 ACTION:DISPLAY

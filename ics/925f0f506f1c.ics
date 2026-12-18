@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:925f0f506f1c@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Gabriela Jolowicz. Pool und Prime
 LOCATION:Museum für Druckkunst\, Leipzig
-DESCRIPTION:8\,00 €\nhttps://rausgegangen.de/events/gabriela-jolowicz-p
- ool-und-prime-69/
+DESCRIPTION:8\,00 €\n\nhttps://rausgegangen.de/events/gabriela-jolowicz
+ -pool-und-prime-69/
 URL:https://rausgegangen.de/events/gabriela-jolowicz-pool-und-prime-69/
 BEGIN:VALARM
 ACTION:DISPLAY

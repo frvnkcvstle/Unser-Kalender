@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e46aec7b19e8@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T130000
 SUMMARY:11. Community Ausstellung - Material in Motion
 LOCATION:SKM-Galerie\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/11-community-ausstellung
- -material-in-motion-10/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/11-community-ausstellu
+ ng-material-in-motion-10/
 URL:https://rausgegangen.de/events/11-community-ausstellung-material-in-m
  otion-10/
 BEGIN:VALARM

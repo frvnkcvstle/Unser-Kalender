@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5744d7a87d95@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270108T180000
 DTEND;TZID=Europe/Berlin:20270108T200000
 SUMMARY:Kurzfilmrolle: QUEER FEVER // UTC Queere Filmwoche
 LOCATION:UT Connewitz\, Leipzig
-DESCRIPTION:6\,00–7\,00 €\nhttps://rausgegangen.de/events/kurzfilmrol
- le-queer-fever-queere-filmwoche-0/
+DESCRIPTION:6\,00–7\,00 €\n\nhttps://rausgegangen.de/events/kurzfilmr
+ olle-queer-fever-queere-filmwoche-0/
 URL:https://rausgegangen.de/events/kurzfilmrolle-queer-fever-queere-filmw
  oche-0/
 BEGIN:VALARM

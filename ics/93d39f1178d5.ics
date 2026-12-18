@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:93d39f1178d5@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270111T190000
 DTEND;TZID=Europe/Berlin:20270111T210000
 SUMMARY:SOUNDCHECK - Das Musikquiz
 LOCATION:OFF Bar Jena\, Jena
-DESCRIPTION:Preis an AK\nhttps://rausgegangen.de/events/soundcheck-das-mu
- sikquiz-164/
+DESCRIPTION:Preis an AK\n\nhttps://rausgegangen.de/events/soundcheck-das-
+ musikquiz-164/
 URL:https://rausgegangen.de/events/soundcheck-das-musikquiz-164/
 BEGIN:VALARM
 ACTION:DISPLAY

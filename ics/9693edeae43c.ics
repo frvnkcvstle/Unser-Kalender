@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9693edeae43c@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T183000
 DTEND;TZID=Europe/Berlin:20261218T203000
 SUMMARY:DRAG BINGO MIT BELLA - LEIPZIG
 LOCATION:koko café-bar\, Leipzig
-DESCRIPTION:Auf Spendenbasis\nhttps://rausgegangen.de/events/drag-bingo-m
- it-bella-2/
+DESCRIPTION:Auf Spendenbasis\n\nhttps://rausgegangen.de/events/drag-bingo
+ -mit-bella-2/
 URL:https://rausgegangen.de/events/drag-bingo-mit-bella-2/
 BEGIN:VALARM
 ACTION:DISPLAY

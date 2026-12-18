@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7673dc5befb5@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Räuber Hotzenplotz und die Mondrakete
 LOCATION:Theaterhaus Jena\, Jena
-DESCRIPTION:18\,00 €\nhttps://rausgegangen.de/events/rauber-hotzenplotz
- -und-die-mondrakete-10/
+DESCRIPTION:18\,00 €\n\nhttps://rausgegangen.de/events/rauber-hotzenplo
+ tz-und-die-mondrakete-10/
 URL:https://rausgegangen.de/events/rauber-hotzenplotz-und-die-mondrakete-
  10/
 BEGIN:VALARM

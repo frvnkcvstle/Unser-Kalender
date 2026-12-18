@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8cd6df6b37c7@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270424T190000
 DTEND;TZID=Europe/Berlin:20270424T210000
 SUMMARY:Die Mumie
 LOCATION:Hotel Schwarzer Bär\, Jena
-DESCRIPTION:105\,50–127\,50 €\nhttps://rausgegangen.de/events/die-mum
- ie-50/
+DESCRIPTION:105\,50–127\,50 €\n\nhttps://rausgegangen.de/events/die-m
+ umie-50/
 URL:https://rausgegangen.de/events/die-mumie-50/
 BEGIN:VALARM
 ACTION:DISPLAY

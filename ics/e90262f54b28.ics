@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e90262f54b28@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270401T200000
 DTEND;TZID=Europe/Berlin:20270401T220000
 SUMMARY:ÖZCAN COSAR - VIP
 LOCATION:Sparkassen-Arena\, Jena
-DESCRIPTION:48\,30–57\,50 €\nhttps://rausgegangen.de/events/ozcan-cos
- ar-vip-87/
+DESCRIPTION:48\,30–57\,50 €\n\nhttps://rausgegangen.de/events/ozcan-c
+ osar-vip-87/
 URL:https://rausgegangen.de/events/ozcan-cosar-vip-87/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:821901294540@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T090000
 DTEND;TZID=Europe/Berlin:20261219T110000
 SUMMARY:DAS HAUS MIT DER SPINNE - Teil 4: Archäologie
 LOCATION:Naturkundemuseum Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/das-haus-mit-der-spinne-
- teil-4-archaologie-38/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/das-haus-mit-der-spinn
+ e-teil-4-archaologie-38/
 URL:https://rausgegangen.de/events/das-haus-mit-der-spinne-teil-4-archaol
  ogie-38/
 BEGIN:VALARM

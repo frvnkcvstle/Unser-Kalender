@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:84f8b566687c@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T093000
 DTEND;TZID=Europe/Berlin:20261218T113000
 SUMMARY:ANOUK - für Schulen und Kindergärten
 LOCATION:Historischer Spiegelpalast Leipzig\, Leipzig
-DESCRIPTION:12\,90 €\nhttps://rausgegangen.de/events/anouk-fur-schulen-
- und-kindergarten-11/
+DESCRIPTION:12\,90 €\n\nhttps://rausgegangen.de/events/anouk-fur-schule
+ n-und-kindergarten-11/
 URL:https://rausgegangen.de/events/anouk-fur-schulen-und-kindergarten-11/
 BEGIN:VALARM
 ACTION:DISPLAY

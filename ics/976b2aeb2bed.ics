@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:976b2aeb2bed@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261229T160000
 DTEND;TZID=Europe/Berlin:20261229T180000
 SUMMARY:Die Paldauer Weihnachtskonzerte
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/die-paldaue
- r-weihnachtskonzerte-0/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/die-palda
+ uer-weihnachtskonzerte-0/
 URL:https://rausgegangen.de/events/die-paldauer-weihnachtskonzerte-0/
 BEGIN:VALARM
 ACTION:DISPLAY

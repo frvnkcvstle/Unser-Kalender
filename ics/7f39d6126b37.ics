@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f39d6126b37@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T180000
 DTEND;TZID=Europe/Berlin:20261219T200000
 SUMMARY:Spieglein\, Spieglein\, halt's Maul\, wir müssen nachdenken
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:5\,00 €\nhttps://rausgegangen.de/events/spieglein-spieglein
- -halts-maul-wir-mussen-nachdenken-50/
+DESCRIPTION:5\,00 €\n\nhttps://rausgegangen.de/events/spieglein-spiegle
+ in-halts-maul-wir-mussen-nachdenken-50/
 URL:https://rausgegangen.de/events/spieglein-spieglein-halts-maul-wir-mus
  sen-nachdenken-50/
 BEGIN:VALARM

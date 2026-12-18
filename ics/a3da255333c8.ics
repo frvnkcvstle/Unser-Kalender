@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a3da255333c8@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261220T173000
 DTEND;TZID=Europe/Berlin:20261220T193000
 SUMMARY:Female Gaze - Feministische Kurzfilme
 LOCATION:LOKOMOV\, Chemnitz
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/female-gaze-feministisch
- e-kurzfilme-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/female-gaze-feministis
+ che-kurzfilme-0/
 URL:https://rausgegangen.de/events/female-gaze-feministische-kurzfilme-0/
 BEGIN:VALARM
 ACTION:DISPLAY

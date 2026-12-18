@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f62371bb30e5@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:„Ich bin in der Werkstatt“. Seit 25 Jahren gestalten wir Zuku
  nft. Buchkinder e.V. Leipzig
 LOCATION:Haus Böttchergäßchen - Stadtgeschichtliches Museum\, Leipzig
-DESCRIPTION:0\,00–3\,00 €\nhttps://rausgegangen.de/events/ich-bin-in-
- der-werkstatt-seit-25-jahren-gestalten-wir-zukunf-23/
+DESCRIPTION:0\,00–3\,00 €\n\nhttps://rausgegangen.de/events/ich-bin-i
+ n-der-werkstatt-seit-25-jahren-gestalten-wir-zukunf-23/
 URL:https://rausgegangen.de/events/ich-bin-in-der-werkstatt-seit-25-jahre
  n-gestalten-wir-zukunf-23/
 BEGIN:VALARM

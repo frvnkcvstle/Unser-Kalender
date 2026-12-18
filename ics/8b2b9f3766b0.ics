@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8b2b9f3766b0@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:Traditionelles Weihnachtsliedersingen
 LOCATION:Peterskirche Leipzig\, Leipzig
-DESCRIPTION:18\,00 €\nhttps://rausgegangen.de/events/traditionelles-wei
- hnachtsliedersingen-1/
+DESCRIPTION:18\,00 €\n\nhttps://rausgegangen.de/events/traditionelles-w
+ eihnachtsliedersingen-1/
 URL:https://rausgegangen.de/events/traditionelles-weihnachtsliedersingen-
  1/
 BEGIN:VALARM

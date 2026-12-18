@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:98c602755a6a@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270110T180000
 DTEND;TZID=Europe/Berlin:20270110T200000
 SUMMARY:Film: LIEBLINGSMENSCHEN - DIE AUSSERGEWÖHNLICHE FREUNDSCHAFT VON
   ANGES & ARMIR // UTC Queere Filmwoche
 LOCATION:UT Connewitz\, Leipzig
-DESCRIPTION:6\,00–7\,00 €\nhttps://rausgegangen.de/events/film-liebli
- ngsmenschen-die-aussergewohnliche-freundschaft-vo-1/
+DESCRIPTION:6\,00–7\,00 €\n\nhttps://rausgegangen.de/events/film-lieb
+ lingsmenschen-die-aussergewohnliche-freundschaft-vo-1/
 URL:https://rausgegangen.de/events/film-lieblingsmenschen-die-aussergewoh
  nliche-freundschaft-vo-1/
 BEGIN:VALARM

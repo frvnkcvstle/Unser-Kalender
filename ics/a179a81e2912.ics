@@ -21,12 +21,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a179a81e2912@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261220T201500
 DTEND;TZID=Europe/Berlin:20261220T221500
 SUMMARY:Tatort
 LOCATION:LOKOMOV\, Chemnitz
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/tatort-1736/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/tatort-1736/
 URL:https://rausgegangen.de/events/tatort-1736/
 BEGIN:VALARM
 ACTION:DISPLAY

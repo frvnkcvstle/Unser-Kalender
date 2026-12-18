@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:99f1869487be@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270228T160000
 DTEND;TZID=Europe/Berlin:20270228T180000
 SUMMARY:Der Herr der Ringe & Der Hobbit
 LOCATION:Sparkassen-Arena Jena\, Jena
-DESCRIPTION:19\,90–89\,90 €\nhttps://rausgegangen.de/events/der-herr-
- der-ringe-der-hobbit-76/
+DESCRIPTION:19\,90–89\,90 €\n\nhttps://rausgegangen.de/events/der-her
+ r-der-ringe-der-hobbit-76/
 URL:https://rausgegangen.de/events/der-herr-der-ringe-der-hobbit-76/
 BEGIN:VALARM
 ACTION:DISPLAY

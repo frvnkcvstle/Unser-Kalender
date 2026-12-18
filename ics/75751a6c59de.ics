@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:75751a6c59de@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270410T193000
 DTEND;TZID=Europe/Berlin:20270410T213000
 SUMMARY:The Firebirds Burlesque Show
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/the-firebir
- ds-burlesque-show-21/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/the-fireb
+ irds-burlesque-show-21/
 URL:https://rausgegangen.de/events/the-firebirds-burlesque-show-21/
 BEGIN:VALARM
 ACTION:DISPLAY

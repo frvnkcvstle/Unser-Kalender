@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:938635171c81@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261223T170000
 DTEND;TZID=Europe/Berlin:20261223T190000
 SUMMARY:Der kleine Prinz mit Grießbrei-Schmaus
 LOCATION:Beyerhaus Leipzig\, Leipzig
-DESCRIPTION:25\,00–32\,00 €\nhttps://rausgegangen.de/events/der-klein
- e-prinz-mit-griebrei-schmaus-1/
+DESCRIPTION:25\,00–32\,00 €\n\nhttps://rausgegangen.de/events/der-kle
+ ine-prinz-mit-griebrei-schmaus-1/
 URL:https://rausgegangen.de/events/der-kleine-prinz-mit-griebrei-schmaus-
  1/
 BEGIN:VALARM

@@ -21,12 +21,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f8434cacdada@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270106T130000
 DTEND;TZID=Europe/Berlin:20270106T150000
 SUMMARY:Druckpause
 LOCATION:Museum für Druckkunst\, Leipzig
-DESCRIPTION:2-3€\nhttps://rausgegangen.de/events/druckpause-3/
+DESCRIPTION:2-3€\n\nhttps://rausgegangen.de/events/druckpause-3/
 URL:https://rausgegangen.de/events/druckpause-3/
 BEGIN:VALARM
 ACTION:DISPLAY

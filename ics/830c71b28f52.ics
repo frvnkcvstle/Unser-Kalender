@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:830c71b28f52@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Freier Eintritt Kindermuseum
 LOCATION:Kindermuseum - Stadtgeschichtliches Museum Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/freier-eintritt-kindermu
- seum-126/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/freier-eintritt-kinder
+ museum-126/
 URL:https://rausgegangen.de/events/freier-eintritt-kindermuseum-126/
 BEGIN:VALARM
 ACTION:DISPLAY

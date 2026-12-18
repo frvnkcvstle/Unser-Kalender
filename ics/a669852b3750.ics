@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a669852b3750@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270102T190000
 DTEND;TZID=Europe/Berlin:20270102T210000
 SUMMARY:Das Firmafest
 LOCATION:FRESSTheater\, Chemnitz
-DESCRIPTION:64\,50–99\,40 €\nhttps://rausgegangen.de/events/das-firma
- fest-34/
+DESCRIPTION:64\,50–99\,40 €\n\nhttps://rausgegangen.de/events/das-fir
+ mafest-34/
 URL:https://rausgegangen.de/events/das-firmafest-34/
 BEGIN:VALARM
 ACTION:DISPLAY

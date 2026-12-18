@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d34b4a21069f@unsere-unternehmungen
+DTSTAMP:20261218T001657Z
+DTSTART;TZID=Europe/Berlin:20270113T190000
+DTEND;TZID=Europe/Berlin:20270113T210000
+SUMMARY:»Militante Demokratie und Grundrechte« - Tobias Roth in Lesung 
+ und Gespräch mit Nicolas van Veen
+LOCATION:Haus des Buches\, Leipzig
+DESCRIPTION:8\,09–11\,28 €\n\nhttps://rausgegangen.de/events/militant
+ e-demokratie-und-grundrechte-tobias-roth-in-lesung-u-0/
+URL:https://rausgegangen.de/events/militante-demokratie-und-grundrechte-t
+ obias-roth-in-lesung-u-0/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

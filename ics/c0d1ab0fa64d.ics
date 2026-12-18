@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c0d1ab0fa64d@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261220T170000
 DTEND;TZID=Europe/Berlin:20261220T190000
 SUMMARY:FEMALE GAZE (ZUM KURZFILMTAG)
 LOCATION:CINÉMATHÈQUE\, Leipzig
-DESCRIPTION:4\,00–8\,00 €\nhttps://rausgegangen.de/events/female-gaze
- -zum-kurzfilmtag-1/
+DESCRIPTION:4\,00–8\,00 €\n\nhttps://rausgegangen.de/events/female-ga
+ ze-zum-kurzfilmtag-1/
 URL:https://rausgegangen.de/events/female-gaze-zum-kurzfilmtag-1/
 BEGIN:VALARM
 ACTION:DISPLAY

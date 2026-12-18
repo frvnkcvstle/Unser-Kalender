@@ -21,12 +21,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bf5b8ec8f548@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270115T200000
 DTEND;TZID=Europe/Berlin:20270115T220000
 SUMMARY:Heimatlied
 LOCATION:Theaterhaus Jena\, Jena
-DESCRIPTION:12\,00 €\nhttps://rausgegangen.de/events/heimatlied-2/
+DESCRIPTION:12\,00 €\n\nhttps://rausgegangen.de/events/heimatlied-2/
 URL:https://rausgegangen.de/events/heimatlied-2/
 BEGIN:VALARM
 ACTION:DISPLAY

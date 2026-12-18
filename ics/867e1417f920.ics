@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:867e1417f920@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270409T200000
 DTEND;TZID=Europe/Berlin:20270409T220000
 SUMMARY:Grüße aus Allegro Süd
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/grue-aus-al
- legro-sud-0/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/grue-aus-
+ allegro-sud-0/
 URL:https://rausgegangen.de/events/grue-aus-allegro-sud-0/
 BEGIN:VALARM
 ACTION:DISPLAY

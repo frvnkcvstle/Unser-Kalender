@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20b97c815c48@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:Eisen\, Dampf und roter Plüsch - die extravagante Dinnershow GAN
  S GANZ ANDERS
 LOCATION:Historischer Spiegelpalast Leipzig\, Leipzig
-DESCRIPTION:94\,00–189\,00 €\nhttps://rausgegangen.de/events/eisen-da
- mpf-und-roter-plusch-die-extravagante-dinnershow-gan-33/
+DESCRIPTION:94\,00–189\,00 €\n\nhttps://rausgegangen.de/events/eisen-
+ dampf-und-roter-plusch-die-extravagante-dinnershow-gan-33/
 URL:https://rausgegangen.de/events/eisen-dampf-und-roter-plusch-die-extra
  vagante-dinnershow-gan-33/
 BEGIN:VALARM

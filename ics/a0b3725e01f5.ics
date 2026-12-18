@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a0b3725e01f5@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T160000
 DTEND;TZID=Europe/Berlin:20261218T180000
 SUMMARY:Der kauzige Wintermarkt 2026/2027 im Herr Kauzig Leipzig
 LOCATION:Herr KAUZIG\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/der-kauzige-wintermarkt-
- 20262027-im-herr-kauzig-leipzig-42/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/der-kauzige-wintermark
+ t-20262027-im-herr-kauzig-leipzig-42/
 URL:https://rausgegangen.de/events/der-kauzige-wintermarkt-20262027-im-he
  rr-kauzig-leipzig-42/
 BEGIN:VALARM

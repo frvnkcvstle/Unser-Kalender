@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f91f41109225@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270113T193000
 DTEND;TZID=Europe/Berlin:20270113T213000
 SUMMARY:METROPOLIS.27
 LOCATION:Schaubühne Lindenfels\, Leipzig
-DESCRIPTION:15€ / 12€ (erm.)\nhttps://rausgegangen.de/events/metropol
- is27-0/
+DESCRIPTION:15€ / 12€ (erm.)\n\nhttps://rausgegangen.de/events/metrop
+ olis27-0/
 URL:https://rausgegangen.de/events/metropolis27-0/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:281282e16e3d@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270117T180000
 DTEND;TZID=Europe/Berlin:20270117T200000
 SUMMARY:VERY LONG FILMS: DIRECT ACTION (2024)
 LOCATION:Schaubühne Lindenfels\, Leipzig
-DESCRIPTION:10\,00–12\,00 €\nhttps://rausgegangen.de/events/very-long
- -films-direct-action-0/
+DESCRIPTION:10\,00–12\,00 €\n\nhttps://rausgegangen.de/events/very-lo
+ ng-films-direct-action-0/
 URL:https://rausgegangen.de/events/very-long-films-direct-action-0/
 BEGIN:VALARM
 ACTION:DISPLAY

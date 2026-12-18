@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d375ab2ce7f9@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270107T170000
 DTEND;TZID=Europe/Berlin:20270107T190000
 SUMMARY:Im Bulli durchs Baltikum
 LOCATION:Globetrotter Leipzig\, Leipzig
-DESCRIPTION:10\,00–15\,00 €\nhttps://rausgegangen.de/events/im-bulli-
- durchs-baltikum-0/
+DESCRIPTION:10\,00–15\,00 €\n\nhttps://rausgegangen.de/events/im-bull
+ i-durchs-baltikum-0/
 URL:https://rausgegangen.de/events/im-bulli-durchs-baltikum-0/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:da9da5f84d37@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261230T190000
 DTEND;TZID=Europe/Berlin:20261230T210000
 SUMMARY:Ungewöhnlich Sächsi
 LOCATION:FRESSTheater\, Chemnitz
-DESCRIPTION:64\,50–99\,40 €\nhttps://rausgegangen.de/events/ungewohnl
- ich-sachsi-9/
+DESCRIPTION:64\,50–99\,40 €\n\nhttps://rausgegangen.de/events/ungewoh
+ nlich-sachsi-9/
 URL:https://rausgegangen.de/events/ungewohnlich-sachsi-9/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3052591dd67d@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261228T110000
 DTEND;TZID=Europe/Berlin:20261228T130000
 SUMMARY:Raunächte im raum hoch drei – Offene Winterauszeit für Groß 
  und Klein
 LOCATION:raum hoch drei\, Leipzig
-DESCRIPTION:Auf Spendenbasis\nhttps://rausgegangen.de/events/raunachte-im
- -raum-hoch-drei-offene-winterauszeit-fur-gro-und-0/
+DESCRIPTION:Auf Spendenbasis\n\nhttps://rausgegangen.de/events/raunachte-
+ im-raum-hoch-drei-offene-winterauszeit-fur-gro-und-0/
 URL:https://rausgegangen.de/events/raunachte-im-raum-hoch-drei-offene-win
  terauszeit-fur-gro-und-0/
 BEGIN:VALARM

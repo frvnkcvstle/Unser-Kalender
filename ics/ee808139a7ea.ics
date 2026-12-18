@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ee808139a7ea@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270116T180000
 DTEND;TZID=Europe/Berlin:20270116T200000
 SUMMARY:Nachtflohmarkt #32
 LOCATION:Pittlerwerke Leipzig\, Leipzig
-DESCRIPTION:5\,90–48\,30 €\nhttps://rausgegangen.de/events/nachtflohm
- arkt-32-0/
+DESCRIPTION:5\,90–48\,30 €\n\nhttps://rausgegangen.de/events/nachtflo
+ hmarkt-32-0/
 URL:https://rausgegangen.de/events/nachtflohmarkt-32-0/
 BEGIN:VALARM
 ACTION:DISPLAY

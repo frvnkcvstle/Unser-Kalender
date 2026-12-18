@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8acda54f8fd1@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270228T180000
 DTEND;TZID=Europe/Berlin:20270228T200000
 SUMMARY:Stefan Verra
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/stefan-verr
- a-10/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/stefan-ve
+ rra-10/
 URL:https://rausgegangen.de/events/stefan-verra-10/
 BEGIN:VALARM
 ACTION:DISPLAY

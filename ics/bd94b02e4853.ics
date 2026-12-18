@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bd94b02e4853@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261220T120000
 DTEND;TZID=Europe/Berlin:20261220T140000
 SUMMARY:Wintermarkt Garage Ost
 LOCATION:Garage Ost Leipzig\, Leipzig
-DESCRIPTION:21\,80–90\,70 €\nhttps://rausgegangen.de/events/wintermar
- kt-garage-ost-7/
+DESCRIPTION:21\,80–90\,70 €\n\nhttps://rausgegangen.de/events/winterm
+ arkt-garage-ost-7/
 URL:https://rausgegangen.de/events/wintermarkt-garage-ost-7/
 BEGIN:VALARM
 ACTION:DISPLAY

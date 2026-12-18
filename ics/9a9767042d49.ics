@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9a9767042d49@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270312T200000
 DTEND;TZID=Europe/Berlin:20270312T220000
 SUMMARY:Tina Goldschmidt – Schnappatmig: Wie man als Wendekind die Welt
   überlebt
 LOCATION:Weltecho\, Chemnitz
-DESCRIPTION:22\,86 €\nhttps://rausgegangen.de/events/tina-goldschmidt-s
- chnappatmig-wie-man-als-wendekind-die-welt-0/
+DESCRIPTION:22\,86 €\n\nhttps://rausgegangen.de/events/tina-goldschmidt
+ -schnappatmig-wie-man-als-wendekind-die-welt-0/
 URL:https://rausgegangen.de/events/tina-goldschmidt-schnappatmig-wie-man-
  als-wendekind-die-welt-0/
 BEGIN:VALARM

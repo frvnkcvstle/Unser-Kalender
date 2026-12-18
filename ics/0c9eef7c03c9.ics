@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0c9eef7c03c9@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:SingAlong - Das große Mitsing-Event (Weihnachtslieder)
 LOCATION:Eisengiesserei Leipzig\, Leipzig
-DESCRIPTION:19\,00–21\,90 €\nhttps://rausgegangen.de/events/singalong
- -das-groe-mitsing-event-weihnachtslieder-37/
+DESCRIPTION:19\,00–21\,90 €\n\nhttps://rausgegangen.de/events/singalo
+ ng-das-groe-mitsing-event-weihnachtslieder-37/
 URL:https://rausgegangen.de/events/singalong-das-groe-mitsing-event-weihn
  achtslieder-37/
 BEGIN:VALARM

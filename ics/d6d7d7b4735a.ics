@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d6d7d7b4735a@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261221T170000
 DTEND;TZID=Europe/Berlin:20261221T190000
 SUMMARY:Johannes Scheurich LIVE | Chemnitzer Weihnachtsmarkt
 LOCATION:Weihnachtsmarkt Chemnitz\, Chemnitz
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/johannes-scheurich-live-
- chemnitzer-weihnachtsmarkt-1/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/johannes-scheurich-liv
+ e-chemnitzer-weihnachtsmarkt-1/
 URL:https://rausgegangen.de/events/johannes-scheurich-live-chemnitzer-wei
  hnachtsmarkt-1/
 BEGIN:VALARM

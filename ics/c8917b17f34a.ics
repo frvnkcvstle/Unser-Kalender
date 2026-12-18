@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c8917b17f34a@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270417T120000
 DTEND;TZID=Europe/Berlin:20270417T140000
 SUMMARY:TITANIC – Die letzten 12 Stunden | Chemnitz
 LOCATION:LUXOR\, Chemnitz
-DESCRIPTION:29\,00 €\nhttps://rausgegangen.de/events/titanic-die-letzte
- n-12-stunden-chemnitz-0/
+DESCRIPTION:29\,00 €\n\nhttps://rausgegangen.de/events/titanic-die-letz
+ ten-12-stunden-chemnitz-0/
 URL:https://rausgegangen.de/events/titanic-die-letzten-12-stunden-chemnit
  z-0/
 BEGIN:VALARM

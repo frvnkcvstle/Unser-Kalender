@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1c00d93c3f55@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Die Butter steht wirklich im Kühlschrank! Männer sind anders. F
  rauen auch.
 LOCATION:Kabarett-Theater Sanftwut\, Leipzig
-DESCRIPTION:28\,00–37\,00 €\nhttps://rausgegangen.de/events/die-butte
- r-steht-wirklich-im-kuhlschrank-manner-sind-anders--10/
+DESCRIPTION:28\,00–37\,00 €\n\nhttps://rausgegangen.de/events/die-but
+ ter-steht-wirklich-im-kuhlschrank-manner-sind-anders--10/
 URL:https://rausgegangen.de/events/die-butter-steht-wirklich-im-kuhlschra
  nk-manner-sind-anders--10/
 BEGIN:VALARM

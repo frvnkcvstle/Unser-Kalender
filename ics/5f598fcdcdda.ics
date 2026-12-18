@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5f598fcdcdda@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261226T200000
 DTEND;TZID=Europe/Berlin:20261226T220000
 SUMMARY:MANCHE MÖGEN'S HEISS
 LOCATION:CINÉMATHÈQUE\, Leipzig
-DESCRIPTION:4\,00–8\,00 €\nhttps://rausgegangen.de/events/manche-moge
- ns-heiss-0/
+DESCRIPTION:4\,00–8\,00 €\n\nhttps://rausgegangen.de/events/manche-mo
+ gens-heiss-0/
 URL:https://rausgegangen.de/events/manche-mogens-heiss-0/
 BEGIN:VALARM
 ACTION:DISPLAY

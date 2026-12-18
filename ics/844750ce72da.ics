@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:844750ce72da@unsere-unternehmungen
+DTSTAMP:20261218T001657Z
+DTSTART;TZID=Europe/Berlin:20261218T190000
+DTEND;TZID=Europe/Berlin:20261218T210000
+SUMMARY:Die Musical Dinnershow im Riverboat inkl. 3-Gänge-Menü
+LOCATION:Kulturhafen Riverboat\, Leipzig
+DESCRIPTION:<p class="MsoNormal“> Die Musical Dinnershow im Riverboat *
+ ** inkl. 3-Gänge-Menü</p><p class="MsoNormal“> </p><p class="MsoNorma
+ l“> FRÜHBUCHER-RABATT bis 60 Tage vor der Veranstaltung! Im Preis enth
+ alten sind der Eintritt zur Show und ein 3-Gänge-Menü.</p><p class="Mso
+ Normal“> </p><p class="MsoNormal“> Und wieder heißt es: Vorhang auf 
+ für die schönsten Lieder und Szenen aus der internationalen Musical-Sze
+ ne\, gepaart mit kulinarischen Leckereien in einem 3-Gänge-Menü.\n\nhtt
+ ps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event
+ /die-musical-dinnershow-im-riverboat-inkl-3-gaenge-menue-6
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/die-musical-dinnershow-im-riverboat-inkl-3-gaenge-menue-6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

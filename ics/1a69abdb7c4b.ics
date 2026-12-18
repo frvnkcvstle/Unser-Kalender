@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1a69abdb7c4b@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270110T120000
 DTEND;TZID=Europe/Berlin:20270110T140000
 SUMMARY:Führung durch die 39. Leipziger Grafikbörse
 LOCATION:Museum für Druckkunst\, Leipzig
-DESCRIPTION:Museumseintritt\nhttps://rausgegangen.de/events/fuhrung-durch
- -die-39-leipziger-grafikborse-1/
+DESCRIPTION:Museumseintritt\n\nhttps://rausgegangen.de/events/fuhrung-dur
+ ch-die-39-leipziger-grafikborse-1/
 URL:https://rausgegangen.de/events/fuhrung-durch-die-39-leipziger-grafikb
  orse-1/
 BEGIN:VALARM

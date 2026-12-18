@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6f57a373e46e@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270112T193000
 DTEND;TZID=Europe/Berlin:20270112T213000
 SUMMARY:European Outdoor Film Tour 2026 - EOFT
 LOCATION:WERK 2 - Kulturfabrik Leipzig\, Leipzig
-DESCRIPTION:19\,50–24\,00 €\nhttps://rausgegangen.de/events/european-
- outdoor-film-tour-2026-eoft-243/
+DESCRIPTION:19\,50–24\,00 €\n\nhttps://rausgegangen.de/events/europea
+ n-outdoor-film-tour-2026-eoft-243/
 URL:https://rausgegangen.de/events/european-outdoor-film-tour-2026-eoft-2
  43/
 BEGIN:VALARM

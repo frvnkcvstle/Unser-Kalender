@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:06cb254a6988@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Psychologie hinter Serienmorden
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/psychologie
- -hinter-serienmorden-0/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/psycholog
+ ie-hinter-serienmorden-0/
 URL:https://rausgegangen.de/events/psychologie-hinter-serienmorden-0/
 BEGIN:VALARM
 ACTION:DISPLAY

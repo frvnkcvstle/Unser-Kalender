@@ -21,12 +21,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d94b005660ea@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T220000
 SUMMARY:Karaoke
 LOCATION:StuK │Leipziger Studentenkeller e.V.\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/karaoke-3051/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/karaoke-3051/
 URL:https://rausgegangen.de/events/karaoke-3051/
 BEGIN:VALARM
 ACTION:DISPLAY

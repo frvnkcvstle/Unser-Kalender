@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:15e90d000a20@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T150000
 DTEND;TZID=Europe/Berlin:20261218T170000
 SUMMARY:Weihnachtsmarkt Felsenkeller
 LOCATION:Felsenkeller\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/weihnachtsmarkt-felsenke
- ller-22/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/weihnachtsmarkt-felsen
+ keller-22/
 URL:https://rausgegangen.de/events/weihnachtsmarkt-felsenkeller-22/
 BEGIN:VALARM
 ACTION:DISPLAY

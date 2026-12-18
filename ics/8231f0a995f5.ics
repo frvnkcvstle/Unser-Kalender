@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8231f0a995f5@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270103T180000
 DTEND;TZID=Europe/Berlin:20270103T200000
 SUMMARY:Lesung Andreas Knapp und Frank Liebscher am Saxophon
 LOCATION:Philippuskirche\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/lesung-andreas-knapp-und
- -frank-liebscher-am-saxophon-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/lesung-andreas-knapp-u
+ nd-frank-liebscher-am-saxophon-0/
 URL:https://rausgegangen.de/events/lesung-andreas-knapp-und-frank-liebsch
  er-am-saxophon-0/
 BEGIN:VALARM

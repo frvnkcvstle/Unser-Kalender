@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7c1694ab5cd2@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
 SUMMARY:FKK mit Urne
 LOCATION:Kabarett academixer\, Leipzig
-DESCRIPTION:24\,00–30\,00 €\nhttps://rausgegangen.de/events/fkk-mit-u
- rne-51/
+DESCRIPTION:24\,00–30\,00 €\n\nhttps://rausgegangen.de/events/fkk-mit
+ -urne-51/
 URL:https://rausgegangen.de/events/fkk-mit-urne-51/
 BEGIN:VALARM
 ACTION:DISPLAY

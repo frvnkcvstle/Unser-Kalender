@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:af5e7f09a9ba@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T080000
 DTEND;TZID=Europe/Berlin:20261218T100000
 SUMMARY:„Jetzt erst recht“ – Die Wiedergründung der Jüdischen Gem
  einde Chemnitz –
 LOCATION:Neues Rathaus\, Chemnitz
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/jetzt-erst-recht-die-wie
- dergrundung-der-judischen-gemeinde-c-17/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/jetzt-erst-recht-die-w
+ iedergrundung-der-judischen-gemeinde-c-17/
 URL:https://rausgegangen.de/events/jetzt-erst-recht-die-wiedergrundung-de
  r-judischen-gemeinde-c-17/
 BEGIN:VALARM

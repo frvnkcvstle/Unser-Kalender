@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c79a89419bf7@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261221T184500
 DTEND;TZID=Europe/Berlin:20261221T204500
 SUMMARY:APERO KINO: LOST IN TRANSLATON
 LOCATION:Schaubühne Lindenfels\, Leipzig
-DESCRIPTION:9 / 7 erm.\nhttps://rausgegangen.de/events/apero-kino-lost-in
- -translaton-0/
+DESCRIPTION:9 / 7 erm.\n\nhttps://rausgegangen.de/events/apero-kino-lost-
+ in-translaton-0/
 URL:https://rausgegangen.de/events/apero-kino-lost-in-translaton-0/
 BEGIN:VALARM
 ACTION:DISPLAY

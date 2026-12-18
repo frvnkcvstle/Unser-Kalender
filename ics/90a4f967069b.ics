@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:90a4f967069b@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Kunst vom Spätmittelalter bis zur beginnenden Moderne
 LOCATION:Museum der bildenden Künste Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/kunst-vom-spatmittelalte
- r-bis-zur-beginnenden-moderne-655/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/kunst-vom-spatmittelal
+ ter-bis-zur-beginnenden-moderne-655/
 URL:https://rausgegangen.de/events/kunst-vom-spatmittelalter-bis-zur-begi
  nnenden-moderne-655/
 BEGIN:VALARM

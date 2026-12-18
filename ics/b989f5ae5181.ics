@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b989f5ae5181@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Säggs'sch on the Beach
 LOCATION:Kabarett academixer\, Leipzig
-DESCRIPTION:24\,00–29\,00 €\nhttps://rausgegangen.de/events/saggssch-
- on-the-beach-23/
+DESCRIPTION:24\,00–29\,00 €\n\nhttps://rausgegangen.de/events/saggssc
+ h-on-the-beach-23/
 URL:https://rausgegangen.de/events/saggssch-on-the-beach-23/
 BEGIN:VALARM
 ACTION:DISPLAY

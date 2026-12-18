@@ -21,12 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6079e5eee865@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270116T140000
 DTEND;TZID=Europe/Berlin:20270116T160000
 SUMMARY:vibe:ost Flohmarkt & RAVE
 LOCATION:KRAFTVERKEHR Chemnitz\, Chemnitz
-DESCRIPTION:5\,90–26\,04 €\nhttps://rausgegangen.de/events/vibeost-0/
+DESCRIPTION:5\,90–26\,04 €\n\nhttps://rausgegangen.de/events/vibeost-
+ 0/
 URL:https://rausgegangen.de/events/vibeost-0/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:92a8e1305fba@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270403T193000
 DTEND;TZID=Europe/Berlin:20270403T213000
 SUMMARY:Irre Zeiten – Puppen\, die Geschichte schreiben
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/irre-zeiten
- -puppen-die-geschichte-schreiben-0/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/irre-zeit
+ en-puppen-die-geschichte-schreiben-0/
 URL:https://rausgegangen.de/events/irre-zeiten-puppen-die-geschichte-schr
  eiben-0/
 BEGIN:VALARM

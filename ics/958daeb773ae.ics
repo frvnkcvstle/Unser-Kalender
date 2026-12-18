@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:958daeb773ae@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T200000
 SUMMARY:Weihnachtskonzert der Gewandhauschöre
 LOCATION:Gewandhaus zu Leipzig\, Leipzig
-DESCRIPTION:in Beschreibung\nhttps://rausgegangen.de/events/weihnachtskon
- zert-der-gewandhauschore-0/
+DESCRIPTION:in Beschreibung\n\nhttps://rausgegangen.de/events/weihnachtsk
+ onzert-der-gewandhauschore-0/
 URL:https://rausgegangen.de/events/weihnachtskonzert-der-gewandhauschore-
  0/
 BEGIN:VALARM

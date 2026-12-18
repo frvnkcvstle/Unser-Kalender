@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:70f3887a0289@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270120T200000
 DTEND;TZID=Europe/Berlin:20270120T220000
 SUMMARY:Wie ist deine Verfassung?
 LOCATION:Theaterhaus Jena\, Jena
-DESCRIPTION:12\,00 €\nhttps://rausgegangen.de/events/wie-ist-deine-verf
- assung-0/
+DESCRIPTION:12\,00 €\n\nhttps://rausgegangen.de/events/wie-ist-deine-ve
+ rfassung-0/
 URL:https://rausgegangen.de/events/wie-ist-deine-verfassung-0/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0699c49e0f8b@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T130000
 DTEND;TZID=Europe/Berlin:20261219T150000
 SUMMARY:"Tickle the twine" - Friederike von Hellermann
 LOCATION:Raw Lemon Gallery\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/tickle-the-twine-frieder
- ike-von-hellermann-9/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/tickle-the-twine-fried
+ erike-von-hellermann-9/
 URL:https://rausgegangen.de/events/tickle-the-twine-friederike-von-heller
  mann-9/
 BEGIN:VALARM

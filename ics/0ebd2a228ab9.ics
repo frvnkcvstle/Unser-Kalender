@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0ebd2a228ab9@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270203T190000
 DTEND;TZID=Europe/Berlin:20270203T210000
 SUMMARY:Sebastian Becker "Und es wird trotzdem wieder Sommer werden"
 LOCATION:Atomino\, Chemnitz
-DESCRIPTION:24\,00 €\nhttps://rausgegangen.de/events/sebastian-becker-u
- nd-es-wird-trotzdem-wieder-sommer-werden-19/
+DESCRIPTION:24\,00 €\n\nhttps://rausgegangen.de/events/sebastian-becker
+ -und-es-wird-trotzdem-wieder-sommer-werden-19/
 URL:https://rausgegangen.de/events/sebastian-becker-und-es-wird-trotzdem-
  wieder-sommer-werden-19/
 BEGIN:VALARM

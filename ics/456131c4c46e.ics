@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:456131c4c46e@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270212T183000
 DTEND;TZID=Europe/Berlin:20270212T203000
 SUMMARY:Vortrag „70 Jahre Wankelmotor\, eine Vision wird war“
 LOCATION:Museum für sächsische Fahrzeuge Chemnitz\, Chemnitz
-DESCRIPTION:Preis an AK\nhttps://rausgegangen.de/events/vortrag-70-jahre-
- wankelmotor-eine-vision-wird-war-0/
+DESCRIPTION:Preis an AK\n\nhttps://rausgegangen.de/events/vortrag-70-jahr
+ e-wankelmotor-eine-vision-wird-war-0/
 URL:https://rausgegangen.de/events/vortrag-70-jahre-wankelmotor-eine-visi
  on-wird-war-0/
 BEGIN:VALARM

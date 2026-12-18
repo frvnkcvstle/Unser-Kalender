@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:391c5cdb5608@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270424T100000
 DTEND;TZID=Europe/Berlin:20270424T120000
 SUMMARY:Stötteritzer Hinterhof Flohmarkt
 LOCATION:Stötteritzer Hinterhof Flohmarkt\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/stotteritzer-hinterhof-f
- lohmarkt-1/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/stotteritzer-hinterhof
+ -flohmarkt-1/
 URL:https://rausgegangen.de/events/stotteritzer-hinterhof-flohmarkt-1/
 BEGIN:VALARM
 ACTION:DISPLAY

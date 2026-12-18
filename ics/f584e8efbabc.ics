@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f584e8efbabc@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270130T200000
 DTEND;TZID=Europe/Berlin:20270130T220000
 SUMMARY:Dr. Pop - Hitverdächtig
 LOCATION:Brauclub im Turmbrauhaus\, Chemnitz
-DESCRIPTION:21\,90–35\,10 €\nhttps://rausgegangen.de/events/dr-pop-hi
- tverdachtig-70/
+DESCRIPTION:21\,90–35\,10 €\n\nhttps://rausgegangen.de/events/dr-pop-
+ hitverdachtig-70/
 URL:https://rausgegangen.de/events/dr-pop-hitverdachtig-70/
 BEGIN:VALARM
 ACTION:DISPLAY

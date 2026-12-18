@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f5e630e68ccd@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261231T170000
 DTEND;TZID=Europe/Berlin:20261231T190000
 SUMMARY:Silvesterkonzert der Berliner Philharmoniker live im Kino
 LOCATION:Cinestar Leipzig\, Leipzig
-DESCRIPTION:15\,00–29\,00 €\nhttps://rausgegangen.de/events/silvester
- konzert-der-berliner-philharmoniker-live-im-kino-96/
+DESCRIPTION:15\,00–29\,00 €\n\nhttps://rausgegangen.de/events/silvest
+ erkonzert-der-berliner-philharmoniker-live-im-kino-96/
 URL:https://rausgegangen.de/events/silvesterkonzert-der-berliner-philharm
  oniker-live-im-kino-96/
 BEGIN:VALARM

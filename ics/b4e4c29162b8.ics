@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b4e4c29162b8@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270105T190000
 DTEND;TZID=Europe/Berlin:20270105T210000
 SUMMARY:Tarotkarten-Legung
 LOCATION:Simsala Ost\, Leipzig
-DESCRIPTION:Spende 4-7 €\nhttps://rausgegangen.de/events/tarotkarten-le
- gung-11/
+DESCRIPTION:Spende 4-7 €\n\nhttps://rausgegangen.de/events/tarotkarten-
+ legung-11/
 URL:https://rausgegangen.de/events/tarotkarten-legung-11/
 BEGIN:VALARM
 ACTION:DISPLAY

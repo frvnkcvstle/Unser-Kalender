@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5ca6455e3bd6@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T180000
 DTEND;TZID=Europe/Berlin:20261219T200000
 SUMMARY:Comedy Happy Hour | Eine Stunde Comedy
 LOCATION:Moritzbastei\, Leipzig
-DESCRIPTION:10\,00–12\,00 €\nhttps://rausgegangen.de/events/comedy-ha
- ppy-hour-eine-stunde-comedy-74/
+DESCRIPTION:10\,00–12\,00 €\n\nhttps://rausgegangen.de/events/comedy-
+ happy-hour-eine-stunde-comedy-74/
 URL:https://rausgegangen.de/events/comedy-happy-hour-eine-stunde-comedy-7
  4/
 BEGIN:VALARM

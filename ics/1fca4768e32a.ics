@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1fca4768e32a@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270110T170000
 DTEND;TZID=Europe/Berlin:20270110T190000
 SUMMARY:Klaffenbacher Hochzeit 2.0
 LOCATION:FRESSTheater\, Chemnitz
-DESCRIPTION:64\,50–99\,40 €\nhttps://rausgegangen.de/events/klaffenba
- cher-hochzeit-20-21/
+DESCRIPTION:64\,50–99\,40 €\n\nhttps://rausgegangen.de/events/klaffen
+ bacher-hochzeit-20-21/
 URL:https://rausgegangen.de/events/klaffenbacher-hochzeit-20-21/
 BEGIN:VALARM
 ACTION:DISPLAY

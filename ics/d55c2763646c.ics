@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d55c2763646c@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:Das Entomonische Varieté
 LOCATION:LOFFT - DAS THEATER\, Leipzig
-DESCRIPTION:7\,50–25\,00 €\nhttps://rausgegangen.de/events/das-entomo
- nische-variete-0/
+DESCRIPTION:7\,50–25\,00 €\n\nhttps://rausgegangen.de/events/das-ento
+ monische-variete-0/
 URL:https://rausgegangen.de/events/das-entomonische-variete-0/
 BEGIN:VALARM
 ACTION:DISPLAY

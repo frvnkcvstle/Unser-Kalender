@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cda07d37cd60@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270306T200000
 DTEND;TZID=Europe/Berlin:20270306T220000
 SUMMARY:Paul Panzer  SCHÖNE NEUE WELT – welcome to hell
 LOCATION:Sparkassen-Arena-Jena\, Jena
-DESCRIPTION:40\,50–65\,50 €\nhttps://rausgegangen.de/events/paul-panz
- er-schone-neue-welt-welcome-to-hell-10/
+DESCRIPTION:40\,50–65\,50 €\n\nhttps://rausgegangen.de/events/paul-pa
+ nzer-schone-neue-welt-welcome-to-hell-10/
 URL:https://rausgegangen.de/events/paul-panzer-schone-neue-welt-welcome-t
  o-hell-10/
 BEGIN:VALARM

@@ -21,12 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ccb28e654146@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270116T093000
 DTEND;TZID=Europe/Berlin:20270116T113000
 SUMMARY:Tag der offenen Tür
 LOCATION:Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/tag-der-offenen-tur-369/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/tag-der-offenen-tur-36
+ 9/
 URL:https://rausgegangen.de/events/tag-der-offenen-tur-369/
 BEGIN:VALARM
 ACTION:DISPLAY

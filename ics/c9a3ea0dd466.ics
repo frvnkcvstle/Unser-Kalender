@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c9a3ea0dd466@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:Leise rieselt der Putz - Ein Theaterkurs bricht aus
 LOCATION:Beyerhaus Leipzig\, Leipzig
-DESCRIPTION:12\,00–15\,00 €\nhttps://rausgegangen.de/events/leise-rie
- selt-der-putz-ein-theaterkurs-bricht-aus-0/
+DESCRIPTION:12\,00–15\,00 €\n\nhttps://rausgegangen.de/events/leise-r
+ ieselt-der-putz-ein-theaterkurs-bricht-aus-0/
 URL:https://rausgegangen.de/events/leise-rieselt-der-putz-ein-theaterkurs
  -bricht-aus-0/
 BEGIN:VALARM

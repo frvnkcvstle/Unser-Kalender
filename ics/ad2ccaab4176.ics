@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ad2ccaab4176@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261220T143000
 DTEND;TZID=Europe/Berlin:20261220T163000
 SUMMARY:"Animal Love Stories - Tierisches Liebesleben in der Antarktis": 
  Sonderführung mit Sektempfang
 LOCATION:Panometer Leipzig - 360°-Panoramaausstellungen\, Leipzig
-DESCRIPTION:24\,00 €\nhttps://rausgegangen.de/events/animal-love-storie
- s-tierisches-liebesleben-in-der-antarktis--2/
+DESCRIPTION:24\,00 €\n\nhttps://rausgegangen.de/events/animal-love-stor
+ ies-tierisches-liebesleben-in-der-antarktis--2/
 URL:https://rausgegangen.de/events/animal-love-stories-tierisches-liebesl
  eben-in-der-antarktis--2/
 BEGIN:VALARM

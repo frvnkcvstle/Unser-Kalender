@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:971b8a7ede56@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270307T110000
 DTEND;TZID=Europe/Berlin:20270307T130000
 SUMMARY:Mädchenklamotte @ Leipzig Paunsdorf Center
 LOCATION:Leipzig Paunsdorf Center\, Leipzig
-DESCRIPTION:5\,00 €\nhttps://rausgegangen.de/events/madchenklamotte-lei
- pzig-paunsdorf-center-5/
+DESCRIPTION:5\,00 €\n\nhttps://rausgegangen.de/events/madchenklamotte-l
+ eipzig-paunsdorf-center-5/
 URL:https://rausgegangen.de/events/madchenklamotte-leipzig-paunsdorf-cent
  er-5/
 BEGIN:VALARM

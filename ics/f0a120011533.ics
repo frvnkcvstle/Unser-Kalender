@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f0a120011533@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270113T180000
 DTEND;TZID=Europe/Berlin:20270113T200000
 SUMMARY:Film:  LA BOLA NEGRA // UTC Queere Filmwoche
 LOCATION:UT Connewitz\, Leipzig
-DESCRIPTION:6\,00–7\,00 €\nhttps://rausgegangen.de/events/film-la-bol
- a-negra-utc-queere-filmwoche-1/
+DESCRIPTION:6\,00–7\,00 €\n\nhttps://rausgegangen.de/events/film-la-b
+ ola-negra-utc-queere-filmwoche-1/
 URL:https://rausgegangen.de/events/film-la-bola-negra-utc-queere-filmwoch
  e-1/
 BEGIN:VALARM

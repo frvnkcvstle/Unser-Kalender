@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:924bf5607b95@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261231T190000
 DTEND;TZID=Europe/Berlin:20261231T210000
 SUMMARY:BALLROOM BOHEME – Silvester im Felsenkeller Leipzig
 LOCATION:Felsenkeller\, Leipzig
-DESCRIPTION:40\,00 €\nhttps://rausgegangen.de/events/ballroom-boheme-si
- lvester-im-felsenkeller-leipzig-0/
+DESCRIPTION:40\,00 €\n\nhttps://rausgegangen.de/events/ballroom-boheme-
+ silvester-im-felsenkeller-leipzig-0/
 URL:https://rausgegangen.de/events/ballroom-boheme-silvester-im-felsenkel
  ler-leipzig-0/
 BEGIN:VALARM

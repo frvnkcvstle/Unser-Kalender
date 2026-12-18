@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ca0b9db2c74b@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270113T190000
 DTEND;TZID=Europe/Berlin:20270113T210000
 SUMMARY:QUIZLABOR - Dein Kneipenquiz!
 LOCATION:Brauclub im Turmbrauhaus\, Chemnitz
-DESCRIPTION:8\,00 €\nhttps://rausgegangen.de/events/quizlabor-dein-knei
- penquiz-32/
+DESCRIPTION:8\,00 €\n\nhttps://rausgegangen.de/events/quizlabor-dein-kn
+ eipenquiz-32/
 URL:https://rausgegangen.de/events/quizlabor-dein-kneipenquiz-32/
 BEGIN:VALARM
 ACTION:DISPLAY

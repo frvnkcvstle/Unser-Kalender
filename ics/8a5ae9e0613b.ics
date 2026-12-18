@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8a5ae9e0613b@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:KRIPPENWELTEN - Zusatzausstellung
 LOCATION:Kunstkraftwerk Leipzig\, Leipzig
-DESCRIPTION:2\,00 €\nhttps://rausgegangen.de/events/krippenwelten-zusat
- zausstellung-9/
+DESCRIPTION:2\,00 €\n\nhttps://rausgegangen.de/events/krippenwelten-zus
+ atzausstellung-9/
 URL:https://rausgegangen.de/events/krippenwelten-zusatzausstellung-9/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ac5eeb98da9a@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270117T170000
 DTEND;TZID=Europe/Berlin:20270117T190000
 SUMMARY:Das Varieté Dinner
 LOCATION:Chemnitzer Hof\, Chemnitz
-DESCRIPTION:89\,90–119\,90 €\nhttps://rausgegangen.de/events/das-vari
- ete-dinner-47/
+DESCRIPTION:89\,90–119\,90 €\n\nhttps://rausgegangen.de/events/das-va
+ riete-dinner-47/
 URL:https://rausgegangen.de/events/das-variete-dinner-47/
 BEGIN:VALARM
 ACTION:DISPLAY

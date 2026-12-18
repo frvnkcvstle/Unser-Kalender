@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a68f53155b28@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270109T180000
 DTEND;TZID=Europe/Berlin:20270109T200000
 SUMMARY:ESCAPE TO THE DINNER - Knack den Geschmack
 LOCATION:Restaurant Landgrafen\, Jena
-DESCRIPTION:99\,00 €\nhttps://rausgegangen.de/events/escape-to-the-dinn
- er-knack-den-geschmack-45/
+DESCRIPTION:99\,00 €\n\nhttps://rausgegangen.de/events/escape-to-the-di
+ nner-knack-den-geschmack-45/
 URL:https://rausgegangen.de/events/escape-to-the-dinner-knack-den-geschma
  ck-45/
 BEGIN:VALARM

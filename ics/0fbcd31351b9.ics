@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0fbcd31351b9@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270212T193000
 DTEND;TZID=Europe/Berlin:20270212T213000
 SUMMARY:ATEMLOS – Deutsche Hits in Sand erzählt
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/atemlos-deu
- tsche-hits-in-sand-erzahlt-0/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/atemlos-d
+ eutsche-hits-in-sand-erzahlt-0/
 URL:https://rausgegangen.de/events/atemlos-deutsche-hits-in-sand-erzahlt-
  0/
 BEGIN:VALARM

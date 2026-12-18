@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9fc6b3080d5e@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T120000
 DTEND;TZID=Europe/Berlin:20261219T140000
 SUMMARY:Die Schönsten Deutschen Bücher 2026
 LOCATION:Galerie für Zeitgenössische Kunst Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/die-schonsten-deutschen-
- bucher-2026-68/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/die-schonsten-deutsche
+ n-bucher-2026-68/
 URL:https://rausgegangen.de/events/die-schonsten-deutschen-bucher-2026-68/
 BEGIN:VALARM
 ACTION:DISPLAY

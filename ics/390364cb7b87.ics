@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:390364cb7b87@unsere-unternehmungen
+DTSTAMP:20261218T001657Z
+DTSTART;TZID=Europe/Berlin:20261219T170000
+DTEND;TZID=Europe/Berlin:20261219T190000
+SUMMARY:Die Schneekönigin
+LOCATION:Theater der Jungen Welt\, Leipzig
+DESCRIPTION:In unserem Veranstaltungskalender finden Sie auch Termine\, d
+ ie nicht von der Stadt Leipzig organisiert sind. Die Stadt Leipzig übern
+ immt keine Verantwortung\, Haftung oder Gewähr für die Inhalte dieser V
+ eranstaltungen.\n\n10\,00 €\n\nhttps://www.leipzig.de/kultur-und-freize
+ it/veranstaltungen/eventsingle/event/die-schneekoenigin-7
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/die-schneekoenigin-7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

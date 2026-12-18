@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f802715aae0@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270325T170000
 DTEND;TZID=Europe/Berlin:20270325T190000
 SUMMARY:Linus Faber - Der geheimnisvolle Jahrmarkt
 LOCATION:F - Haus\, Jena
-DESCRIPTION:30\,70–32\,70 €\nhttps://rausgegangen.de/events/linus-fab
- er-der-geheimnisvolle-jahrmarkt-1/
+DESCRIPTION:30\,70–32\,70 €\n\nhttps://rausgegangen.de/events/linus-f
+ aber-der-geheimnisvolle-jahrmarkt-1/
 URL:https://rausgegangen.de/events/linus-faber-der-geheimnisvolle-jahrmar
  kt-1/
 BEGIN:VALARM

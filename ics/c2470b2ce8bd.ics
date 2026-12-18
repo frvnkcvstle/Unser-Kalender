@@ -21,12 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c2470b2ce8bd@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270108T150000
 DTEND;TZID=Europe/Berlin:20270108T170000
 SUMMARY:Plagwitzer Naschmarkt
 LOCATION:Felsenkeller Biergarten\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/plagwitzer-naschmarkt-16/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/plagwitzer-naschmarkt-
+ 16/
 URL:https://rausgegangen.de/events/plagwitzer-naschmarkt-16/
 BEGIN:VALARM
 ACTION:DISPLAY

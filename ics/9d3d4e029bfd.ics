@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9d3d4e029bfd@unsere-unternehmungen
+DTSTAMP:20261218T001657Z
+DTSTART;TZID=Europe/Berlin:20261219T160000
+DTEND;TZID=Europe/Berlin:20261219T180000
+SUMMARY:Frau Holle
+LOCATION:Puppentheater Sterntaler\, Leipzig
+DESCRIPTION:Gesungen und gespielt nach dem Märchen der Brüder Grimm fü
+ r Zuschauer ab 4 Jahre. Aus den Betten der Frau Holle schüttelt die flei
+ ßige Marie den Schnee auf die Erde. Mit viel Gold\, als Lohn für ihre D
+ ienste\, kehrt sie heim und ihre Stiefschwester platzt fast vor Neid. Sie
+  will doch auch Gold nach Hause bringen\, mindestens dreimal so viel wie 
+ die Marie! Ohne Zögern macht sich die faule Paula auf den Weg zu Frau Ho
+ lle.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/events
+ ingle/event/frau-holle-20261219-2
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/frau-holle-20261219-2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

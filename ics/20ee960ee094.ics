@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20ee960ee094@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T130000
 DTEND;TZID=Europe/Berlin:20261219T150000
 SUMMARY:Reise ins Herz der deutschen Justiz: Führung durch das Bundesver
  waltungsgericht
 LOCATION:Bundesverwaltungsgericht\, Leipzig
-DESCRIPTION:13\,00 €\nhttps://rausgegangen.de/events/reise-ins-herz-der
- -deutschen-justiz-fuhrung-durch-das-bundes-80/
+DESCRIPTION:13\,00 €\n\nhttps://rausgegangen.de/events/reise-ins-herz-d
+ er-deutschen-justiz-fuhrung-durch-das-bundes-80/
 URL:https://rausgegangen.de/events/reise-ins-herz-der-deutschen-justiz-fu
  hrung-durch-das-bundes-80/
 BEGIN:VALARM

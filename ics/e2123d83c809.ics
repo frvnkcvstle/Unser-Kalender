@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e2123d83c809@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270120T193000
 DTEND;TZID=Europe/Berlin:20270120T213000
 SUMMARY:European Outdoor Film Tour 2026 - EOFT
 LOCATION:Volkshaus Jena\, Jena
-DESCRIPTION:19\,50–24\,00 €\nhttps://rausgegangen.de/events/european-
- outdoor-film-tour-2026-eoft-206/
+DESCRIPTION:19\,50–24\,00 €\n\nhttps://rausgegangen.de/events/europea
+ n-outdoor-film-tour-2026-eoft-206/
 URL:https://rausgegangen.de/events/european-outdoor-film-tour-2026-eoft-2
  06/
 BEGIN:VALARM

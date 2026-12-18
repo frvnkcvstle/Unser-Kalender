@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dc988d239bcd@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
 DTEND;TZID=Europe/Berlin:20261218T210000
 SUMMARY:KARAOKE mit Luis La Metta
 LOCATION:Garage Ost Leipzig\, Leipzig
-DESCRIPTION:Preis an AK\nhttps://rausgegangen.de/events/luis-la-metta-die
- -karaokeshow-5/
+DESCRIPTION:Preis an AK\n\nhttps://rausgegangen.de/events/luis-la-metta-d
+ ie-karaokeshow-5/
 URL:https://rausgegangen.de/events/luis-la-metta-die-karaokeshow-5/
 BEGIN:VALARM
 ACTION:DISPLAY

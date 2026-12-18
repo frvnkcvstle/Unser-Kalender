@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:377e7b847dd3@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T213000
 SUMMARY:Action&Drama Improtheater: PLANLOS! - Der Improabend
 LOCATION:Kammertheater Leipzig\, Leipzig
-DESCRIPTION:15\,00 €\nhttps://rausgegangen.de/events/actiondrama-improt
- heater-planlos-der-improabend-0/
+DESCRIPTION:15\,00 €\n\nhttps://rausgegangen.de/events/actiondrama-impr
+ otheater-planlos-der-improabend-0/
 URL:https://rausgegangen.de/events/actiondrama-improtheater-planlos-der-i
  mproabend-0/
 BEGIN:VALARM

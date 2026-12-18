@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0c67b2f1b850@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Bilderkosmos #3. Leipzig im Dialog
 LOCATION:Museum der bildenden Künste Leipzig\, Leipzig
-DESCRIPTION:5\,00–10\,00 €\nhttps://rausgegangen.de/events/bilderkosm
- os-3-leipzig-im-dialog-205/
+DESCRIPTION:5\,00–10\,00 €\n\nhttps://rausgegangen.de/events/bilderko
+ smos-3-leipzig-im-dialog-205/
 URL:https://rausgegangen.de/events/bilderkosmos-3-leipzig-im-dialog-205/
 BEGIN:VALARM
 ACTION:DISPLAY

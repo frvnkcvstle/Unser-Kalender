@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a8f7d448092f@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270226T180000
 DTEND;TZID=Europe/Berlin:20270226T200000
 SUMMARY:Drei Haselnüsse für Aschenbrödel Das Musical
 LOCATION:Stadthalle Chemnitz\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/drei-haseln
- usse-fur-aschenbrodel-das-musical-26/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/drei-hase
+ lnusse-fur-aschenbrodel-das-musical-26/
 URL:https://rausgegangen.de/events/drei-haselnusse-fur-aschenbrodel-das-m
  usical-26/
 BEGIN:VALARM

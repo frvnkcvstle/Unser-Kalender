@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b3b739980eb7@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T120000
 SUMMARY:Ausstellung: GOLD. MACHT. PAPIER. Blick in die Sammlung
 LOCATION:Deutsches Buch- und Schriftmuseum\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/ausstellung-gold-macht-p
- apier-blick-in-die-sammlung-16/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/ausstellung-gold-macht
+ -papier-blick-in-die-sammlung-16/
 URL:https://rausgegangen.de/events/ausstellung-gold-macht-papier-blick-in
  -die-sammlung-16/
 BEGIN:VALARM

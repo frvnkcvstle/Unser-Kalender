@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8d0c270d9ccb@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261220T153000
 DTEND;TZID=Europe/Berlin:20261220T173000
 SUMMARY:ACHTUNG\, FERTIG\, ABFLUG! (ZINÄMATEK)
 LOCATION:CINÉMATHÈQUE\, Leipzig
-DESCRIPTION:4\,00–5\,00 €\nhttps://rausgegangen.de/events/achtung-fer
- tig-abflug-zinamatek-0/
+DESCRIPTION:4\,00–5\,00 €\n\nhttps://rausgegangen.de/events/achtung-f
+ ertig-abflug-zinamatek-0/
 URL:https://rausgegangen.de/events/achtung-fertig-abflug-zinamatek-0/
 BEGIN:VALARM
 ACTION:DISPLAY

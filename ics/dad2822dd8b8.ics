@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dad2822dd8b8@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270426T193000
 DTEND;TZID=Europe/Berlin:20270426T213000
 SUMMARY:Int. Ocean Film Tour Vol. 13
 LOCATION:LUXOR\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/int-ocean-f
- ilm-tour-vol-13-89/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/int-ocean
+ -film-tour-vol-13-89/
 URL:https://rausgegangen.de/events/int-ocean-film-tour-vol-13-89/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3761436c01f0@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270409T130000
 DTEND;TZID=Europe/Berlin:20270409T150000
 SUMMARY:Vintage & Preloved Sale Chemnitz – Vintage Kilo Sale
 LOCATION:LUXOR\, Chemnitz
-DESCRIPTION:Gratis / 3 € AK\nhttps://rausgegangen.de/events/vintage-pre
- loved-sale-chemnitz-vintage-kilo-sale-0/
+DESCRIPTION:Gratis / 3 € AK\n\nhttps://rausgegangen.de/events/vintage-p
+ reloved-sale-chemnitz-vintage-kilo-sale-0/
 URL:https://rausgegangen.de/events/vintage-preloved-sale-chemnitz-vintage
  -kilo-sale-0/
 BEGIN:VALARM

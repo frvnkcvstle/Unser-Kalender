@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:59c714d3417e@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270217T200000
 DTEND;TZID=Europe/Berlin:20270217T220000
 SUMMARY:Die Nacht der Musicals - Die erfolgreichste Musicalgala aller Zei
  ten
 LOCATION:Stadthalle Chemnitz\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/die-nacht-d
- er-musicals-die-erfolgreichste-musicalgala-aller--6/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/die-nacht
+ -der-musicals-die-erfolgreichste-musicalgala-aller--6/
 URL:https://rausgegangen.de/events/die-nacht-der-musicals-die-erfolgreich
  ste-musicalgala-aller--6/
 BEGIN:VALARM

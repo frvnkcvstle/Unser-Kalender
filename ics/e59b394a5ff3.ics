@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e59b394a5ff3@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270321T180000
 DTEND;TZID=Europe/Berlin:20270321T200000
 SUMMARY:Tom Pauls - Osterspaziergang
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/tom-pauls-o
- sterspaziergang-0/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/tom-pauls
+ -osterspaziergang-0/
 URL:https://rausgegangen.de/events/tom-pauls-osterspaziergang-0/
 BEGIN:VALARM
 ACTION:DISPLAY

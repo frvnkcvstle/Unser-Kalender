@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b924b8c07c43@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270118T193000
 DTEND;TZID=Europe/Berlin:20270118T213000
 SUMMARY:Zwinger-Trio Dresden
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/zwinger-tri
- o-dresden-0/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/zwinger-t
+ rio-dresden-0/
 URL:https://rausgegangen.de/events/zwinger-trio-dresden-0/
 BEGIN:VALARM
 ACTION:DISPLAY

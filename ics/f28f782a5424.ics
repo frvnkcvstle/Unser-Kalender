@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f28f782a5424@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270112T000100
 DTEND;TZID=Europe/Berlin:20270112T020100
 SUMMARY:Mitternachtsverkauf zu Sarah J. Maas ACOTAR 7
 LOCATION:Thalia Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/mitternachtsverkauf-zu-s
- arah-j-maas-acotar-7-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/mitternachtsverkauf-zu
+ -sarah-j-maas-acotar-7-0/
 URL:https://rausgegangen.de/events/mitternachtsverkauf-zu-sarah-j-maas-ac
  otar-7-0/
 BEGIN:VALARM

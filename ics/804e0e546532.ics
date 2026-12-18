@@ -21,12 +21,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:804e0e546532@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270123T200000
 DTEND;TZID=Europe/Berlin:20270123T220000
 SUMMARY:Karaoke
 LOCATION:LOKOMOV\, Chemnitz
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/karaoke-3981/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/karaoke-3981/
 URL:https://rausgegangen.de/events/karaoke-3981/
 BEGIN:VALARM
 ACTION:DISPLAY

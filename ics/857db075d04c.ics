@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:857db075d04c@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270313T200000
 DTEND;TZID=Europe/Berlin:20270313T220000
 SUMMARY:Rolf Miller - Ich sag nix!
 LOCATION:Aula der Friedrich-Schiller-Universität UHG\, Foyer EG (326)\, 
  Jena
-DESCRIPTION:33\,96 €\nhttps://rausgegangen.de/events/rolf-miller-ich-sa
- g-nix-15/
+DESCRIPTION:33\,96 €\n\nhttps://rausgegangen.de/events/rolf-miller-ich-
+ sag-nix-15/
 URL:https://rausgegangen.de/events/rolf-miller-ich-sag-nix-15/
 BEGIN:VALARM
 ACTION:DISPLAY

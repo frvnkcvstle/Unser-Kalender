@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:04d103222156@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261230T150000
 DTEND;TZID=Europe/Berlin:20261230T170000
 SUMMARY:Impulsvortrag: Selbstreflexion zum Jahreswechsel
 LOCATION:Thalia Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/impulsvortrag-selbstrefl
- exion-zum-jahreswechsel-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/impulsvortrag-selbstre
+ flexion-zum-jahreswechsel-0/
 URL:https://rausgegangen.de/events/impulsvortrag-selbstreflexion-zum-jahr
  eswechsel-0/
 BEGIN:VALARM

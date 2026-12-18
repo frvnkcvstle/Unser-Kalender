@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:455e07eb9eaa@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270319T190000
 DTEND;TZID=Europe/Berlin:20270319T210000
 SUMMARY:Şeyda Kurt – Zeit der Monster
 LOCATION:Weltecho\, Chemnitz
-DESCRIPTION:18\,09–23\,39 €\nhttps://rausgegangen.de/events/seyda-kur
- t-zeit-der-monster-5/
+DESCRIPTION:18\,09–23\,39 €\n\nhttps://rausgegangen.de/events/seyda-k
+ urt-zeit-der-monster-5/
 URL:https://rausgegangen.de/events/seyda-kurt-zeit-der-monster-5/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7cb0118ad3ae@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T130000
 SUMMARY:39. Leipziger Grafikbörse "formverloren"
 LOCATION:Museum für Druckkunst\, Leipzig
-DESCRIPTION:8\,00 €\nhttps://rausgegangen.de/events/39-leipziger-grafik
- borse-formverloren-26/
+DESCRIPTION:8\,00 €\n\nhttps://rausgegangen.de/events/39-leipziger-graf
+ ikborse-formverloren-26/
 URL:https://rausgegangen.de/events/39-leipziger-grafikborse-formverloren-
  26/
 BEGIN:VALARM

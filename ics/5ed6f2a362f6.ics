@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5ed6f2a362f6@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T120000
 DTEND;TZID=Europe/Berlin:20261219T140000
 SUMMARY:Christmas Market - fashion and fancy stuff
 LOCATION:Lookbook Store\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/christmas-market-fashion
- -and-fancy-stuff-1/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/christmas-market-fashi
+ on-and-fancy-stuff-1/
 URL:https://rausgegangen.de/events/christmas-market-fashion-and-fancy-stu
  ff-1/
 BEGIN:VALARM

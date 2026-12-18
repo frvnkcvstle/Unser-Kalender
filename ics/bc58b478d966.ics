@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bc58b478d966@unsere-unternehmungen
+DTSTAMP:20261218T001657Z
+DTSTART;TZID=Europe/Berlin:20261218T193000
+DTEND;TZID=Europe/Berlin:20261218T213000
+SUMMARY:Spieglein\, Spieglein
+LOCATION:Schauspiel Leipzig\, Leipzig
+DESCRIPTION:Spieglein\, Spieglein\, halt’s Maul\, wir müssen nachdenke
+ n <br> mit Texten von Ada Berger und Liv Strömquist<br> Übersetzung: El
+ len Neuser und Leonard Merkes<br> Künstlerische Leitung: Ellen Neuser<br
+ ><br> Frau muss keine böse Stiefmutter sein\, um einen Horror vor dem zu
+  bekommen\, was der Spiegel ihr täglich mitteilt.\n\nhttps://www.leipzig
+ .de/kultur-und-freizeit/veranstaltungen/eventsingle/event/spieglein-spieg
+ lein-2
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/spieglein-spieglein-2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

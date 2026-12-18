@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:43a3326b2e13@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270109T200000
 DTEND;TZID=Europe/Berlin:20270109T220000
 SUMMARY:Comedy Show - Chemnitz Lacht!
 LOCATION:LUXOR\, Chemnitz
-DESCRIPTION:20\,00 €\nhttps://rausgegangen.de/events/comedy-show-chemni
- tz-lacht-23/
+DESCRIPTION:20\,00 €\n\nhttps://rausgegangen.de/events/comedy-show-chem
+ nitz-lacht-23/
 URL:https://rausgegangen.de/events/comedy-show-chemnitz-lacht-23/
 BEGIN:VALARM
 ACTION:DISPLAY

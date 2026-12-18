@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:aa19ecf52468@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270107T190000
 DTEND;TZID=Europe/Berlin:20270107T210000
 SUMMARY:#redebedarf - ein feministisches Show-& Talkformat mit Gabi Reinh
  ardt Superstar
 LOCATION:Weltecho\, Chemnitz
-DESCRIPTION:8\,02–16\,50 €\nhttps://rausgegangen.de/events/redebedarf
- -ein-feministisches-show-talkformat-mit-gabi-reinh-3/
+DESCRIPTION:8\,02–16\,50 €\n\nhttps://rausgegangen.de/events/redebeda
+ rf-ein-feministisches-show-talkformat-mit-gabi-reinh-3/
 URL:https://rausgegangen.de/events/redebedarf-ein-feministisches-show-tal
  kformat-mit-gabi-reinh-3/
 BEGIN:VALARM

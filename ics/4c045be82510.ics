@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4c045be82510@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270416T173000
 DTEND;TZID=Europe/Berlin:20270416T193000
 SUMMARY:CrimeNight Chemnitz – Wahre Verbrechen. Direkt aus deiner Stadt.
 LOCATION:LUXOR\, Chemnitz
-DESCRIPTION:29\,00 €\nhttps://rausgegangen.de/events/crimenight-chemnit
- z-wahre-verbrechen-direkt-aus-deiner-stadt-4/
+DESCRIPTION:29\,00 €\n\nhttps://rausgegangen.de/events/crimenight-chemn
+ itz-wahre-verbrechen-direkt-aus-deiner-stadt-4/
 URL:https://rausgegangen.de/events/crimenight-chemnitz-wahre-verbrechen-d
  irekt-aus-deiner-stadt-4/
 BEGIN:VALARM

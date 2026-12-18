@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:85463db4bf9e@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270128T190000
 DTEND;TZID=Europe/Berlin:20270128T210000
 SUMMARY:Holterdiepolterabend
 LOCATION:FRESSTheater\, Chemnitz
-DESCRIPTION:64\,50–99\,40 €\nhttps://rausgegangen.de/events/holterdie
- polterabend-8/
+DESCRIPTION:64\,50–99\,40 €\n\nhttps://rausgegangen.de/events/holterd
+ iepolterabend-8/
 URL:https://rausgegangen.de/events/holterdiepolterabend-8/
 BEGIN:VALARM
 ACTION:DISPLAY

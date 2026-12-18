@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:145cb29d8f2c@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261229T080000
 DTEND;TZID=Europe/Berlin:20261229T100000
 SUMMARY:AGRA Flohmarkt Leipzig
 LOCATION:agra Messepark Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/agra-flohmarkt-leipzig-2
- 2/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/agra-flohmarkt-leipzig
+ -22/
 URL:https://rausgegangen.de/events/agra-flohmarkt-leipzig-22/
 BEGIN:VALARM
 ACTION:DISPLAY

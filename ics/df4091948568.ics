@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:df4091948568@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270214T170000
 DTEND;TZID=Europe/Berlin:20270214T190000
 SUMMARY:Lichtbildarena Entdecker: BRETAGNE – Land im Meer
 LOCATION:Friedrich-Schiller-Universität Jena\, Jena
-DESCRIPTION:10\,00–26\,00 €\nhttps://rausgegangen.de/events/lichtbild
- arena-entdecker-bretagne-land-im-meer-0/
+DESCRIPTION:10\,00–26\,00 €\n\nhttps://rausgegangen.de/events/lichtbi
+ ldarena-entdecker-bretagne-land-im-meer-0/
 URL:https://rausgegangen.de/events/lichtbildarena-entdecker-bretagne-land
  -im-meer-0/
 BEGIN:VALARM

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:451308b11fc4@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270115T200000
 DTEND;TZID=Europe/Berlin:20270115T220000
 SUMMARY:Stefan Schwarz - Bis ins Mark
 LOCATION:Brauclub im Turmbrauhaus\, Chemnitz
-DESCRIPTION:28\,50 €\nhttps://rausgegangen.de/events/stefan-schwarz-bis
- -ins-mark-4/
+DESCRIPTION:28\,50 €\n\nhttps://rausgegangen.de/events/stefan-schwarz-b
+ is-ins-mark-4/
 URL:https://rausgegangen.de/events/stefan-schwarz-bis-ins-mark-4/
 BEGIN:VALARM
 ACTION:DISPLAY

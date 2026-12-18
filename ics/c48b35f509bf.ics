@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c48b35f509bf@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270325T200000
 DTEND;TZID=Europe/Berlin:20270325T220000
 SUMMARY:Lieber Aids als gar nichts aus dem Westen
 LOCATION:Theaterhaus Jena\, Jena
-DESCRIPTION:12\,00 €\nhttps://rausgegangen.de/events/lieber-aids-als-ga
- r-nichts-aus-dem-westen-0/
+DESCRIPTION:12\,00 €\n\nhttps://rausgegangen.de/events/lieber-aids-als-
+ gar-nichts-aus-dem-westen-0/
 URL:https://rausgegangen.de/events/lieber-aids-als-gar-nichts-aus-dem-wes
  ten-0/
 BEGIN:VALARM

@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e86744e97305@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270310T190000
 DTEND;TZID=Europe/Berlin:20270310T210000
 SUMMARY:Die Unfassbaren
 LOCATION:Carlowitz Congresscenter\, Chemnitz
-DESCRIPTION:keine Preisangabe\nhttps://rausgegangen.de/events/die-unfassb
- aren-48/
+DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/die-unfas
+ sbaren-48/
 URL:https://rausgegangen.de/events/die-unfassbaren-48/
 BEGIN:VALARM
 ACTION:DISPLAY

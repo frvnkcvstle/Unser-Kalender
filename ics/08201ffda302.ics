@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:08201ffda302@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270106T193000
 DTEND;TZID=Europe/Berlin:20270106T213000
 SUMMARY:Gunter Böhnke "Mir Sagg'n gehn nich under"
 LOCATION:Kabarett academixer\, Leipzig
-DESCRIPTION:23\,50–31\,50 €\nhttps://rausgegangen.de/events/gunter-bo
- hnke-mir-saggn-gehn-nich-under-0/
+DESCRIPTION:23\,50–31\,50 €\n\nhttps://rausgegangen.de/events/gunter-
+ bohnke-mir-saggn-gehn-nich-under-0/
 URL:https://rausgegangen.de/events/gunter-bohnke-mir-saggn-gehn-nich-unde
  r-0/
 BEGIN:VALARM

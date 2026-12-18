@@ -21,12 +21,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:966b252e118c@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270306T100000
 DTEND;TZID=Europe/Berlin:20270306T120000
 SUMMARY:27. Jobmesse Chemnitz
 LOCATION:Stadion an der Gellertstraße\, Chemnitz
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/27-jobmesse-chemnitz-0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/27-jobmesse-chemnitz-0/
 URL:https://rausgegangen.de/events/27-jobmesse-chemnitz-0/
 BEGIN:VALARM
 ACTION:DISPLAY

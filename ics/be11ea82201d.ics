@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:be11ea82201d@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270131T100000
 DTEND;TZID=Europe/Berlin:20270131T120000
 SUMMARY:TAG DER OFFENEN TÜR IM GRASSI: Kreuz und quer durch die drei Mus
  een im GRASSI
 LOCATION:GRASSI Museum für Völkerkunde zu Leipzig\, Leipzig
-DESCRIPTION:frei\nhttps://rausgegangen.de/events/tag-der-offenen-tur-im-g
- rassi-kreuz-und-quer-durch-die-drei--0/
+DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/tag-der-offenen-tur-im
+ -grassi-kreuz-und-quer-durch-die-drei--0/
 URL:https://rausgegangen.de/events/tag-der-offenen-tur-im-grassi-kreuz-un
  d-quer-durch-die-drei--0/
 BEGIN:VALARM

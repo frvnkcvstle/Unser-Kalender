@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a4e627613cda@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20270103T130000
 DTEND;TZID=Europe/Berlin:20270103T150000
 SUMMARY:3. Klemmbaustein-Trödelmarkt
 LOCATION:Museum für sächsische Fahrzeuge Chemnitz\, Chemnitz
-DESCRIPTION:Preis an AK\nhttps://rausgegangen.de/events/3-klemmbaustein-t
- rodelmarkt-0/
+DESCRIPTION:Preis an AK\n\nhttps://rausgegangen.de/events/3-klemmbaustein
+ -trodelmarkt-0/
 URL:https://rausgegangen.de/events/3-klemmbaustein-trodelmarkt-0/
 BEGIN:VALARM
 ACTION:DISPLAY

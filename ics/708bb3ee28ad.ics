@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:708bb3ee28ad@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261218T093000
 DTEND;TZID=Europe/Berlin:20261218T113000
 SUMMARY:Die Schneekönigin
 LOCATION:Theater der Jungen Welt\, Leipzig
-DESCRIPTION:10\,00 €\nhttps://rausgegangen.de/events/die-schneekonigin-
- 296/
+DESCRIPTION:10\,00 €\n\nhttps://rausgegangen.de/events/die-schneekonigi
+ n-296/
 URL:https://rausgegangen.de/events/die-schneekonigin-296/
 BEGIN:VALARM
 ACTION:DISPLAY

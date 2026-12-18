@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ef3740f7e7be@unsere-unternehmungen
-DTSTAMP:20261217T235226Z
+DTSTAMP:20261218T001657Z
 DTSTART;TZID=Europe/Berlin:20261219T140000
 DTEND;TZID=Europe/Berlin:20261219T160000
 SUMMARY:VOM ZAUBER DER WEIHNACHTSZEIT
 LOCATION:Halle 5 e.V.\, Leipzig
-DESCRIPTION:Auf Spendenbasis\nhttps://rausgegangen.de/events/vom-zauber-d
- er-weihnachtszeit-4/
+DESCRIPTION:Auf Spendenbasis\n\nhttps://rausgegangen.de/events/vom-zauber
+ -der-weihnachtszeit-4/
 URL:https://rausgegangen.de/events/vom-zauber-der-weihnachtszeit-4/
 BEGIN:VALARM
 ACTION:DISPLAY
