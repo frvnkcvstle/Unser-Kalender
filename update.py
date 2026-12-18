@@ -378,8 +378,21 @@ def norm_title(t):
     return re.sub(r"[^a-z0-9äöüß]", "", t)[:40]
 
 
+BOILER = re.compile(r"In unserem Veranstaltungskalender finden Sie auch Termine[^.]*\.\s*(Die Stadt Leipzig übernimmt[^.]*\.)?\s*"
+                     r"|(This content has been machine translated|Dieser Inhalt wurde maschinell übersetzt)\.?", re.I)
+ABOUT = re.compile(r"über (die|das|diese) (veranstaltung|event)|about the event|beschreibung|zur veranstaltung|details", re.I)
+
+
 def clean_desc(s):
-    s = re.sub(r"\s+", " ", s or "").strip()
+    import html as _h
+    from bs4 import BeautifulSoup
+    s = _h.unescape(s or "")
+    for _ in range(2):
+        if "<" in s and ">" in s:
+            s = BeautifulSoup(s, "html.parser").get_text(" ")
+            s = _h.unescape(s)
+    s = BOILER.sub(" ", s)
+    s = re.sub(r"\s+", " ", s).strip()
     if len(s) < 40 or GENERIC.search(s):
         return ""
     if len(s) > 480:
@@ -391,6 +404,22 @@ def clean_desc(s):
 def extract_desc(html):
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, "html.parser")
+    # 1) Abschnitt "Über die Veranstaltung" / "About the event"
+    for h in soup.find_all(["h2", "h3", "h4"]):
+        if ABOUT.search(h.get_text(" ", strip=True)):
+            parts = []
+            for sib in h.find_all_next(["p", "h1", "h2", "h3", "h4", "h5", "h6"], limit=12):
+                if sib.name != "p":
+                    break
+                t = sib.get_text(" ", strip=True)
+                if t:
+                    parts.append(t)
+                if sum(len(x) for x in parts) > 500:
+                    break
+            d = clean_desc(" ".join(parts))
+            if d:
+                return d
+    # 2) strukturierte Daten
     for sc in soup.find_all("script", type="application/ld+json"):
         try:
             data = json.loads(sc.string or "")
@@ -398,13 +427,15 @@ def extract_desc(html):
             continue
         for item in (data if isinstance(data, list) else data.get("@graph", [data])):
             if isinstance(item, dict) and "Event" in str(item.get("@type", "")) and item.get("description"):
-                d = clean_desc(BeautifulSoup(item["description"], "html.parser").get_text(" "))
+                d = clean_desc(item["description"])
                 if d:
                     return d
+    # 3) Meta-Angaben
     for sel in ('meta[property="og:description"]', 'meta[name="description"]'):
         m = soup.select_one(sel)
         if m and clean_desc(m.get("content")):
             return clean_desc(m.get("content"))
+    # 4) erster längerer Absatz
     main = soup.find("main") or soup
     for p in main.find_all("p"):
         d = clean_desc(p.get_text(" "))
@@ -417,6 +448,8 @@ def add_descriptions(session, events, old):
     cache = {}
     for e in old:
         if e.get("desc"):
+            e["desc"] = clean_desc(e["desc"])
+        if e.get("desc"):
             cache[norm_title(e["title"]) + "|" + (e.get("venue") or "")[:20]] = e["desc"]
             cache.setdefault(norm_title(e["title"]), e["desc"])
     todo = []
@@ -427,7 +460,7 @@ def add_descriptions(session, events, old):
         elif e.get("url") and e["d"] <= (TODAY + dt.timedelta(days=DESC_DAYS)).isoformat():
             todo.append((e["d"], k, e))
     todo.sort(key=lambda x: x[0])
-    fetched = 0
+    fetched, stats = 0, {}
     for _, k, e in todo:
         if fetched >= DESC_MAX_NEW:
             break
@@ -438,12 +471,16 @@ def add_descriptions(session, events, old):
             r = session.get(e["url"], headers=HEADERS, timeout=20)
             fetched += 1
             time.sleep(0.5)
-            if r.ok:
-                cache[k] = extract_desc(r.text)
-        except Exception:
+            cache[k] = extract_desc(r.text) if r.ok else ""
+            key = f'{e["src"]} {r.status_code} {"mit" if cache[k] else "ohne"} Text'
+            stats[key] = stats.get(key, 0) + 1
+        except Exception as ex:
             cache[k] = ""
+            stats[f'{e["src"]} Fehler {type(ex).__name__}'] = stats.get(f'{e["src"]} Fehler {type(ex).__name__}', 0) + 1
         if cache.get(k):
             e["desc"] = cache[k]
+    for k2, v in sorted(stats.items()):
+        log(f"  {k2}: {v}")
     log(f"Beschreibungen: {fetched} Seiten neu abgerufen, {sum(1 for e in events if e.get('desc'))} Termine mit Text")
 
 
@@ -576,7 +613,7 @@ def main():
         keep = {(o.get("url"), o["d"]): o.get("desc") for o in old}
         for e in events:
             if keep.get((e.get("url"), e["d"])):
-                e["desc"] = keep[(e.get("url"), e["d"])]
+                e["desc"] = clean_desc(keep[(e.get("url"), e["d"])])
     DATA.parent.mkdir(parents=True, exist_ok=True)
     DATA.write_text(json.dumps({"updated": NOW.isoformat(timespec="minutes"), "note": "; ".join(notes),
                                 "events": events}, ensure_ascii=False, indent=1), "utf-8")
