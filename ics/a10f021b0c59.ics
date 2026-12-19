@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a10f021b0c59@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T150000
 DTEND;TZID=Europe/Berlin:20261219T170000
 SUMMARY:EIN HERZ AUS SCHOKOLADE
 LOCATION:COMÖDIE\, Dresden
-DESCRIPTION:23\,00–42\,00 €\n\nhttps://rausgegangen.de/events/ein-her
- z-aus-schokolade-70/
+DESCRIPTION:Henri ist mit Leib und Seele Chocolatier\, doch niemand in se
+ iner Familie will den traditionsreichen Betrieb übernehmen. Dann verläs
+ st ihn auch noch seine Frau. Das ist bitter – und plötzlich schmecken 
+ auch seine Pralinen so\, denn Henri hat seinen Geschmackssinn verloren. E
+ ine neue Liebe muss sein gebrochenes Schokoladenherz heilen\, befindet se
+ in Arzt und schaltet heimlich eine Kontaktanzeige. Henri wiederum gibt ei
+ ne Stellenausschreibung auf.\n\n23\,00–42\,00 €\n\nhttps://rausgegang
+ en.de/events/ein-herz-aus-schokolade-70/
 URL:https://rausgegangen.de/events/ein-herz-aus-schokolade-70/
 BEGIN:VALARM
 ACTION:DISPLAY

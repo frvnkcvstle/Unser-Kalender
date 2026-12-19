@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:26044c43d58b@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T140000
 DTEND;TZID=Europe/Berlin:20261219T160000
 SUMMARY:"Stars & Glamour" - Weihnachtsrevue
 LOCATION:Carte Blanche Theater\, Dresden
-DESCRIPTION:55\,00 €\n\nhttps://rausgegangen.de/events/stars-glamour-we
- ihnachtsrevue-60/
+DESCRIPTION:"Stars & Glamour" - die Weihnachtsrevue: vom 12.November bis 
+ 31.Dezember Der rote Teppich wird ausgerollt - unzählige Kristalle\, sch
+ windelerregende Eleganz und pure Extravaganz: „Stars & Glamour” entf
+ ührt Sie in die glanzvolle Welt der großen Filmikonen und unvergesslich
+ en Stars. Mit einer einzigartigen Mischung aus Travestie\, Musik und fess
+ elndem Entertainment wird die Bühne zur Leinwand für Ihre Träume. Ein 
+ Abend im Stil der großen Hollywood-Legenden.\n\n55\,00 €\n\nhttps://ra
+ usgegangen.de/events/stars-glamour-weihnachtsrevue-60/
 URL:https://rausgegangen.de/events/stars-glamour-weihnachtsrevue-60/
 BEGIN:VALARM
 ACTION:DISPLAY

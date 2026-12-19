@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:08de9a3ca20b@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261226T193000
 DTEND;TZID=Europe/Berlin:20261226T213000
 SUMMARY:Bach: Weihnachtsoratorium\, BWV 248
 LOCATION:Peterskirche Leipzig\, Leipzig
-DESCRIPTION:20\,00–300\,00 €\n\nhttps://rausgegangen.de/events/bach-w
- eihnachtsoratorium-bwv-248-0/
+DESCRIPTION:Leipzig „blüht" in der Adventszeit mit großartigen Auffu
+ ̈hrungen des Bach'schen Weihnachtsoratoriums. Wenige davon finden allerd
+ ings wirklich in der Weihnachtszeit und an den eigentlichen Festtagen sta
+ tt – eine Tradition\, der sich das Leipziger Ensemble „amici musicae\
+ , Chor & Orchester\, Leipzig" seit vielen Jahren verschrieben hat. In die
+ sem Jahr erklingen die Kantaten I–III am 2.\n\n20\,00–300\,00 €\n\n
+ https://rausgegangen.de/events/bach-weihnachtsoratorium-bwv-248-0/
 URL:https://rausgegangen.de/events/bach-weihnachtsoratorium-bwv-248-0/
 BEGIN:VALARM
 ACTION:DISPLAY

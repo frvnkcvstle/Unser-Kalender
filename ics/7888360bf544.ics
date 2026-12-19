@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7888360bf544@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261225T140000
 DTEND;TZID=Europe/Berlin:20261225T160000
 SUMMARY:It's not about nothing
 LOCATION:Galerie für Zeitgenössische Kunst Leipzig\, Leipzig
-DESCRIPTION:5\,00–10\,00 €\n\nhttps://rausgegangen.de/events/its-not-
- about-nothing-187/
+DESCRIPTION:Wie machen Bilder soziale und politische Realitäten erfahrba
+ r? Welches Wissen vermitteln sie? Und wie sind sie selbst in die Produkti
+ on von Wirklichkeit verstrickt? Die Ausstellung It’s not about nothing 
+ präsentiert filmische und fotografische Arbeiten\, die mit dokumentarisc
+ hen Mitteln das Sichtbare befragen.\n\n5\,00–10\,00 €\n\nhttps://raus
+ gegangen.de/events/its-not-about-nothing-187/
 URL:https://rausgegangen.de/events/its-not-about-nothing-187/
 BEGIN:VALARM
 ACTION:DISPLAY

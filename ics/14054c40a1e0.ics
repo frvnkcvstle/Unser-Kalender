@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:14054c40a1e0@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T213000
 SUMMARY:Weihnachts Impro Show
 LOCATION:Kulturhafen Dresden\, Dresden
-DESCRIPTION:3\,50–26\,00 €\n\nhttps://rausgegangen.de/events/weihnach
- ts-impro-show-0/
+DESCRIPTION:Improtheater zu Weihnachten. Szenen aus einer wilden Zeit. Di
+ e Zeit kommt wieder schneller als gedacht\, zu der man die Lichtlein anz
+ ündet und Geschenke bastelt. Im Fernsehen haben alle Filme\, Serien und 
+ Talk-Shows irgendwie mit Weihnachten zu tun. Gefühlt sieht man jedes Jah
+ r die gleichen Geschichten.\n\n3\,50–26\,00 €\n\nhttps://rausgegangen
+ .de/events/weihnachts-impro-show-0/
 URL:https://rausgegangen.de/events/weihnachts-impro-show-0/
 BEGIN:VALARM
 ACTION:DISPLAY

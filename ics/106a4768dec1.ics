@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:106a4768dec1@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261224T160000
 DTEND;TZID=Europe/Berlin:20261224T180000
 SUMMARY:Weihnachten im Kaffeesatz
 LOCATION:KaffeeSatz\, Chemnitz
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/weihnachten-im-kaffees
- atz-0/
+DESCRIPTION:Weihnachten allein Zuhaus? Das muss nicht sein! Komm zu uns i
+ ns Kaffeesatz. Hier erwarten dich nette Menschen\, warme Getränke und ei
+ n leckeres\, veganes Weihnachtsmenü auf Spendenbasis. Geöffnet ist ab 1
+ 6 Uhr. Wir freuen uns auf dich. Eintritt frei\n\nfrei\n\nhttps://rausgega
+ ngen.de/events/weihnachten-im-kaffeesatz-0/
 URL:https://rausgegangen.de/events/weihnachten-im-kaffeesatz-0/
 BEGIN:VALARM
 ACTION:DISPLAY

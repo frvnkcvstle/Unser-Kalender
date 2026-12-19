@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:03b1a52a757d@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T170000
 DTEND;TZID=Europe/Berlin:20261219T190000
 SUMMARY:DAS LETZTE SCHAF
 LOCATION:Societaetstheater\, Dresden
-DESCRIPTION:12\,10 €\n\nhttps://rausgegangen.de/events/das-letzte-schaf
- -0/
+DESCRIPTION:In einer dunklen Nacht landet eine riesige\, leuchtende Ersch
+ einung mitten auf dem Feld. Als am nächsten Morgen zwei Schafe erwachen
+ \, steht ein neuer Stern am Himmel und die Hirten sind verschwunden. Die 
+ Schafe sind mutterseelenallein! Es stellt sich heraus\, dass in der Nacht
+  ein ganz besonderes Kind geboren wurde\, ein Kind\, das später angebli
+ ch mal die Welt retten soll. Die Schafe wollen sich auf den Weg zu dem Ba
+ by machen.\n\n12\,10 €\n\nhttps://rausgegangen.de/events/das-letzte-sch
+ af-0/
 URL:https://rausgegangen.de/events/das-letzte-schaf-0/
 BEGIN:VALARM
 ACTION:DISPLAY

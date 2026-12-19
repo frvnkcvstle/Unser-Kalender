@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6db6f6b1ac76@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261226T120000
 DTEND;TZID=Europe/Berlin:20261226T140000
 SUMMARY:Tattoo Walk-In Day · Weihnachtsedition 🎄
 LOCATION:OFF STUDIO Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/tattoo-walk-in-day-wei
- hnachtsedition-0/
+DESCRIPTION:✨ WALK-IN DAY — Christmas Tattoo Edition ✨ Diesen Samst
+ ag \, den 26. Dezembe r\, von 12:00 bis 17:00 mache ich Walk-In-Tattoos i
+ m: 📍 OFF STUDIO Gießerstraße 14\, 04329 Leipzig 🎄 C hristmas Spec
+ ial Prices • Kleine Tattoos ab 90 € • Spezialpreis \, wenn ihr mit 
+ Freunden kommt — Gruppen ab 2 Personen bekommen einen noch besseren Pre
+ is Ihr könnt ein Design aus meiner Christmas-Flash-Auswahl wählen oder 
+ mit einer eigenen Idee kommen — alle Stilrichtungen sind willkommen.\n\
+ nfrei\n\nhttps://rausgegangen.de/events/tattoo-walk-in-day-weihnachtsedit
+ ion-0/
 URL:https://rausgegangen.de/events/tattoo-walk-in-day-weihnachtsedition-0/
 BEGIN:VALARM
 ACTION:DISPLAY

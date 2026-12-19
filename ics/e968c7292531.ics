@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e968c7292531@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Dresdner Augustusmarkt
 LOCATION:Neustädter Markt Dresden\, Dresden
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/dresdner-augustusmarkt
- -25/
+DESCRIPTION:Der Augustusmarkt ist der internationale Weihnachtsmarkt in d
+ er Inneren Neustadt von Dresden und erstreckt sich auf rund 500 Metern en
+ tlang der Hauptstraße\, vom Neustädter Markt mit dem Goldenen Reiter bi
+ s zum Albertplatz. Sein Markenzeichen sind die weiß-golden illuminierten
+  Pagodenzelte\, die der Flaniermeile in der Adventszeit und bis in die er
+ sten Tage des neuen Jahres ein festliches Bild geben.\n\nfrei\n\nhttps://
+ rausgegangen.de/events/dresdner-augustusmarkt-25/
 URL:https://rausgegangen.de/events/dresdner-augustusmarkt-25/
 BEGIN:VALARM
 ACTION:DISPLAY

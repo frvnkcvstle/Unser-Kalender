@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:700f42697da0@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261225T153000
 DTEND;TZID=Europe/Berlin:20261225T173000
 SUMMARY:LUMAGICA Magdeburg
 LOCATION:Seebühne Elbauenpark\, Magdeburg
-DESCRIPTION:14\,00–23\,00 €\n\nhttps://rausgegangen.de/events/lumagic
- a-magdeburg-84/
+DESCRIPTION:Weltpremiere in Magdeburg: Lumagica entführt mit „Magdebur
+ ger Märchenwelt“ in eine magische Lichtwelt Wenn der Herbst die letzte
+ n Blätter über die Wege trägt\, die Luft klarer wird und die Dunkelhei
+ t früher über die Stadt hereinbricht\, beginnt im Elbauenpark Magdeburg
+  eine ganz besondere Zeit. Dann verwandelt sich der Park erneut in eine s
+ trahlende Fantasiewelt voller Farben\, Klänge und Emotionen.\n\n14\,00
+ –23\,00 €\n\nhttps://rausgegangen.de/events/lumagica-magdeburg-84/
 URL:https://rausgegangen.de/events/lumagica-magdeburg-84/
 BEGIN:VALARM
 ACTION:DISPLAY

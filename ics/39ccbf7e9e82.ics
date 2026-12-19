@@ -21,12 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:39ccbf7e9e82@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Dauerausstellungen Verkehrsmuseum Dresden
 LOCATION:Verkehrsmuseum Dresden\, Dresden
-DESCRIPTION:6\,00–12\,00 €\n\nhttps://rausgegangen.de/events/daueraus
+DESCRIPTION:Im Verkehrsmuseum Dresden erwartet euch eine spannende Reise 
+ durch die Welt der Mobilität – mitten im Herzen der Dresdner Altstadt.
+  Die vier ständigen Ausstellungen zeigen\, wie sich Verkehr und Technik 
+ über Jahrhunderte entwickelt haben – zu Wasser\, in der Luft\, auf der
+  Straße und auf der Schiene. Der Straßenverkehr erzählt von 200 Jahren
+  Mobilitätsgeschichte und verbindet historische Perspektiven mit Zukunft
+ sfragen.\n\n6\,00–12\,00 €\n\nhttps://rausgegangen.de/events/daueraus
  stellungen-975/
 URL:https://rausgegangen.de/events/dauerausstellungen-975/
 BEGIN:VALARM

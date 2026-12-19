@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d98d78303bb9@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Dresdner Striezelmarkt
 LOCATION:Altmarkt Dresden\, Dresden
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/dresdner-striezelmarkt
- -80/
+DESCRIPTION:Der Pflaumentoffel grinst unterm Zylinder\, und plötzlich is
+ t klar\, warum dieser Weihnachtsmarkt so viele Leute seit Jahren wieder a
+ nzieht. Dazu kommt handgemachtes aus dem Erzgebirge statt bloßer Deko vo
+ n der Stange 🤶🏻\n\nfrei\n\nhttps://rausgegangen.de/events/dresdner-
+ striezelmarkt-80/
 URL:https://rausgegangen.de/events/dresdner-striezelmarkt-80/
 BEGIN:VALARM
 ACTION:DISPLAY

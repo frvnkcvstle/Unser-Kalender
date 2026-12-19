@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0c54c6c51fde@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T170000
 DTEND;TZID=Europe/Berlin:20261219T190000
 SUMMARY:Tunnel in Sicht
 LOCATION:Herkuleskeule\, Dresden
-DESCRIPTION:26\,00–33\,00 €\n\nhttps://rausgegangen.de/events/tunnel-
- in-sicht-20/
+DESCRIPTION:TUNNEL IN SICHTLachen wenns zum Heulen istEin Kabarettstück
+  von Wolfgang SchallerAuf einem Bahnsteig warten die arbeitslose Schweins
+ ohrverkäuferin Dörte\, die Superstar werden will (Birgit Schaller)\, 
+ der Doktor in spe Walentin Karl\, der immer Bescheid weiß (Alexander Plu
+ quett)\, und der Sachse Fridolin Kasper\, dessen Firma Särge & Co es im
+ mer gut geht\, wenn es anderen schlecht geht (Frank Weiland). Inmitten al
+ ler Krisen heißt ihr Motto: Lachen\, wenns zum Heulen ist.\n\n26\,00–3
+ 3\,00 €\n\nhttps://rausgegangen.de/events/tunnel-in-sicht-20/
 URL:https://rausgegangen.de/events/tunnel-in-sicht-20/
 BEGIN:VALARM
 ACTION:DISPLAY

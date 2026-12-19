@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6a431cce0aae@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20270108T200000
 DTEND;TZID=Europe/Berlin:20270108T220000
 SUMMARY:Neujahr Mosh Fest
 LOCATION:Chemiefabrik\, Dresden
-DESCRIPTION:35\,00 €\n\nhttps://rausgegangen.de/events/neujahr-mosh-fes
- t-1/
+DESCRIPTION:Zum Start ins neue Jahr gibt es im Rahmen eines mehrtägigen 
+ Festivals ordentlich Rock auf die Ohren – das Neujahr Mosh Fest bringt 
+ am ersten Tag harte Klänge und energiegeladene Live-Acts in die Chemo. 
+ Über den Abend verteilen sich vier Bands unterschiedlicher Couleur\, die
+  mit lautstarken Sets für mitreißende Stimmung sorgen. Von intensiven A
+ uftritten von HEATWAVE über MINUS YOUTH bis hin zu Split und DEFIANCE wi
+ rd abwechslungsreiche Musik geboten.\n\n35\,00 €\n\nhttps://rausgegange
+ n.de/events/neujahr-mosh-fest-1/
 URL:https://rausgegangen.de/events/neujahr-mosh-fest-1/
 BEGIN:VALARM
 ACTION:DISPLAY

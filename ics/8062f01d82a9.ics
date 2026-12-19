@@ -21,12 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8062f01d82a9@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Krypto\, was?
 LOCATION:Münzkabinett\, Dresden
-DESCRIPTION:18\,00 €\n\nhttps://rausgegangen.de/events/krypto-was-55/
+DESCRIPTION:Was hat ein Chiffriergerät aus dem 16. Jahrhundert mit Krypt
+ owerten zu tun? Und warum können historische Banknoten helfen\, heutige 
+ Stablecoins besser zu verstehen? Die Sonderausstellung „Krypto\, was?
+ “ verfolgt historische Meilensteine der Kryptografie\, der Rechentechni
+ k und der globalen Vernetzung und gewährt Einblicke in den heutigen hete
+ rogenen Kryptomarkt\, der auf diesen technologischen Grundlagen basiert.\
+ n\n18\,00 €\n\nhttps://rausgegangen.de/events/krypto-was-55/
 URL:https://rausgegangen.de/events/krypto-was-55/
 BEGIN:VALARM
 ACTION:DISPLAY

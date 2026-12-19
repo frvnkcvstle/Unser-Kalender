@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:13aa335b9b2a@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Christian Müller Quartett
 LOCATION:Blue Note Dresden\, Dresden
-DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/christian
- -muller-quartett-0/
+DESCRIPTION:Das Christian Müller Quartett ist ein Berliner Ensemble rund
+  um den Bassisten und Komponisten Christian Müller. Die Band bewegt sich
+  musikalisch zwischen zeitgenössischem Jazz\, klassischer Klangsprache u
+ nd der rohen Energie von Alternative Rock – eine Mischung aus durchdach
+ ter Komposition und freier Improvisation. Die Kompositionen sind geprägt
+  von komplexen Rhythmen\, dunklen Harmonien und einer melancholischen Not
+ e\, die aber stets hoffnungsvoll endet.\n\nkeine Preisangabe\n\nhttps://r
+ ausgegangen.de/events/christian-muller-quartett-0/
 URL:https://rausgegangen.de/events/christian-muller-quartett-0/
 BEGIN:VALARM
 ACTION:DISPLAY

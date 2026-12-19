@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b2e9ad29b55d@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261223T170000
 DTEND;TZID=Europe/Berlin:20261223T190000
 SUMMARY:Ein zauberhafter Weihnachtsworkshop für Mama & Kind!
 LOCATION:Gewandhaus zu Leipzig\, Leipzig
-DESCRIPTION:59\,00 €\n\nhttps://rausgegangen.de/events/ein-zauberhafter
- -weihnachtsworkshop-fur-mama-kind-0/
+DESCRIPTION:🎄 Kleine Wunder\, große Wünsche ✨ Ein zauberhafter Wei
+ hnachtsworkshop für Mama & Kind! Manchmal sind die schönsten Weihnachts
+ geschenke keine Dinge\, sondern gemeinsame Momente. ❤️ Wir laden euch
+  ein\, den Alltag hinter euch zu lassen und gemeinsam in eine kleine Weih
+ nachtswelt voller Kreativität\, Wärme und Herzenswünsche einzutauchen!
+  ✨ Entdeckt die kleinen Wunder des vergangenen Jahres.\n\n59\,00 €\n\
+ nhttps://rausgegangen.de/events/ein-zauberhafter-weihnachtsworkshop-fur-m
+ ama-kind-0/
 URL:https://rausgegangen.de/events/ein-zauberhafter-weihnachtsworkshop-fu
  r-mama-kind-0/
 BEGIN:VALARM

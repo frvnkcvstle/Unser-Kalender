@@ -21,12 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0ec0997329b0@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T120000
 DTEND;TZID=Europe/Berlin:20261220T140000
 SUMMARY:WINTERMARKT
 LOCATION:Kulturzentrum Engelsburg\, Erfurt
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/wintermarkt-705/
+DESCRIPTION:Es ist wieder soweit\, die besinnliche Jahreszeit beginnt! Au
+ ch in diesem Jahr öffnet der Engelsburg Weihnachtsmarkt die Pforten vom 
+ 13.11. - 31.01. für euch. Neben Drinks und leckerem Essen wird es Freita
+ gs und Samstags Musik von wechselnden DJs für euch geben. Der Eintritt i
+ st frei.\n\nfrei\n\nhttps://rausgegangen.de/events/wintermarkt-705/
 URL:https://rausgegangen.de/events/wintermarkt-705/
 BEGIN:VALARM
 ACTION:DISPLAY

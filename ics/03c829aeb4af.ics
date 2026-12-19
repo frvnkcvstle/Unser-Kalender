@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:03c829aeb4af@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Stadthalle
 LOCATION:Schwarzmaerkte (überdacht)\, Doberlug
-DESCRIPTION:https://www.marktcom.de/veranstaltung/stadthalle-03253-doberl
- ug-kirchhain
+DESCRIPTION:Unser schöner Antik+Trödelmarkt in Eisenberg (Thüringen) i
+ n der attraktiven Stadthalle im Zentrum Aufbau ab 07:00 Uhr / Verkauf 09:
+ 00-16:00 Uhr (Einlass für Besucher ab 08:30 Uhr) nur Altware (Antik\, Tr
+ ödel\, Sammlerware\, Gebrauchtwaren\, Kleidung u.ä.)\, keine Neuware An
+ meldung möglich (erwünscht) Standmieten für Trödel / Altware: 9 € p
+ ro lfdm. (es gelten hier auch unsere Pauschalen für 4 lfdm. (27 €) und
+  10 lfdm. (60 €) Eintritt 2\,00 € im Nahbereich ausgeschildert\n\nhtt
+ ps://www.marktcom.de/veranstaltung/stadthalle-03253-doberlug-kirchhain
 URL:https://www.marktcom.de/veranstaltung/stadthalle-03253-doberlug-kirch
  hain
 BEGIN:VALARM

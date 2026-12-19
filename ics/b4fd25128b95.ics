@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b4fd25128b95@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Weihnachtsmarkt an der Frauenkirche
 LOCATION:Frauenkirche Dresden\, Dresden
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/weihnachtsmarkt-an-der
- -frauenkirche-53/
+DESCRIPTION:Der Traditionelle Weihnachtsmarkt an der Frauenkirche liegt m
+ itten in der Dresdner Altstadt\, in der Münzgasse direkt neben der Fraue
+ nkirche. Der Markt ist vor allem für traditionelle Handwerkskunst bekann
+ t\, allen voran für erzgebirgische Volkskunst. Schon von Weitem siehst d
+ u die große Glühweinpyramide\, die den Markt in festliches Licht taucht
+ .\n\nfrei\n\nhttps://rausgegangen.de/events/weihnachtsmarkt-an-der-frauen
+ kirche-53/
 URL:https://rausgegangen.de/events/weihnachtsmarkt-an-der-frauenkirche-53/
 BEGIN:VALARM
 ACTION:DISPLAY

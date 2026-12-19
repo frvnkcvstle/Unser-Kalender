@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:455151c0d914@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T140000
 DTEND;TZID=Europe/Berlin:20261219T160000
 SUMMARY:MEDLZ „Weihnachtsleuchten“
 LOCATION:Himmelsfahrtskirche Leuben\, Dresden
-DESCRIPTION:20\,00–42\,00 €\n\nhttps://rausgegangen.de/events/medlz-w
- eihnachtsleuchten-12/
+DESCRIPTION:Die A-cappella-Popband MEDLZ möchte in ihren Weihnachtskonz
+ erten die Menschen aus dem oft stressigen Alltag entführen und sie in g
+ anz andere Licht- und Klangwelten eintauchen lassen.Die MEDLZ\, das sind 
+ Sabine Kaufmann\, Nelly Palmowske\, Juliane Köbe und Bianca Dolabella.\
+ n\n20\,00–42\,00 €\n\nhttps://rausgegangen.de/events/medlz-weihnachts
+ leuchten-12/
 URL:https://rausgegangen.de/events/medlz-weihnachtsleuchten-12/
 BEGIN:VALARM
 ACTION:DISPLAY

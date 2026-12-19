@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bdccc56625c7@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:13. Dresdner Winter - Eisbahn & Wintergarten
 LOCATION:Konzertplatz Weißer Hirsch\, Dresden
-DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/13-dresdn
- er-winter-eisbahn-wintergarten-37/
+DESCRIPTION:Ab dem 13. November 2026 verwandelt sich der Konzertplatz wie
+ der in eine zauberhafte Winterlandschaft. Taucht mit Eurer Familie\, Freu
+ nden oder Kollegen in unser Winter-Wunderland ein und erlebt abwechslungs
+ reiche Stunden auf Dresdens romantischster Natureisbahn mit über 1.250 q
+ m Eisfläche\, drei separaten Eisstockbahnen\, Feuerschalen\, einem bunte
+ n Veranstaltungsprogramm und Leckereien aus der Konzertplatz-Küche.\n\nk
+ eine Preisangabe\n\nhttps://rausgegangen.de/events/13-dresdner-winter-eis
+ bahn-wintergarten-37/
 URL:https://rausgegangen.de/events/13-dresdner-winter-eisbahn-wintergarte
  n-37/
 BEGIN:VALARM

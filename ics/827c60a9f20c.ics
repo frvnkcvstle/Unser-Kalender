@@ -21,12 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:827c60a9f20c@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Lametta Lasziv
 LOCATION:projekttheater Dresden\, Dresden
-DESCRIPTION:18\,00 €\n\nhttps://rausgegangen.de/events/lametta-lasziv-2/
+DESCRIPTION:Lametta Lasziv ist eine außergewöhnliche Geschichte rund u
+ m das Weihnachtsfest.Sie kreist um Lametta\, die schöne junge Frau aus 
+ dem Osten\, die im Westen ein Vermögen macht\, als sie begreift\, dass 
+ Weihnachten ein Fest der käuflichen Liebe und der funkelnden Gelüste 
+ ist. Bei genauerem Hinsehen wird klar: Lametta bedient nicht\, was wir im
+  klassischen Sinne unter Prostitution verstehen.\n\n18\,00 €\n\nhttps:/
+ /rausgegangen.de/events/lametta-lasziv-2/
 URL:https://rausgegangen.de/events/lametta-lasziv-2/
 BEGIN:VALARM
 ACTION:DISPLAY

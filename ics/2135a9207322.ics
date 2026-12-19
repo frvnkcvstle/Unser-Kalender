@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2135a9207322@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T210000
 DTEND;TZID=Europe/Berlin:20261219T230000
 SUMMARY:Eine Nase voll Schnee
 LOCATION:Kabarett "DIE ARCHE" Waidspeicher - Erfurt\, Erfurt
-DESCRIPTION:23\,00–32\,00 €\n\nhttps://rausgegangen.de/events/eine-na
- se-voll-schnee-42/
+DESCRIPTION:Beatrice Thron und Tom Dewulf bündeln ihre Kräfte – und s
+ ervieren ein Weihnachtsspecial der besonderen Art! Mit treffsicherem Witz
+  und musikalischen Highlights nehmen sie die festliche Jahreszeit aufs Ko
+ rn: von Geschenkestress über Familienwahnsinn bis zur Frage\, ob Besinnl
+ ichkeit heutzutage nicht vor allem im Glühweinbecher zu finden ist.\n\n2
+ 3\,00–32\,00 €\n\nhttps://rausgegangen.de/events/eine-nase-voll-schne
+ e-42/
 URL:https://rausgegangen.de/events/eine-nase-voll-schnee-42/
 BEGIN:VALARM
 ACTION:DISPLAY

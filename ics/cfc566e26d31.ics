@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cfc566e26d31@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261225T150000
 DTEND;TZID=Europe/Berlin:20261225T170000
 SUMMARY:4. Erfurter Weihnachtscircus
 LOCATION:Erfurter Weihnachtscircus\, Erfurt
-DESCRIPTION:19\,00–69\,00 €\n\nhttps://rausgegangen.de/events/4-erfur
- ter-weihnachtscircus-21/
+DESCRIPTION:Vom 12. Dezember 2026 bis zum 3. Januar 2027 ist der Erfurter
+  Weihnachtscircus zurück.Und dieses Jahr wird alles noch intensiver.Int
+ ernationale Artisten aus mehreren Ländern\, moderne Showacts und Moment
+ e\, bei denen man einfach nur staunt.\n\n19\,00–69\,00 €\n\nhttps://r
+ ausgegangen.de/events/4-erfurter-weihnachtscircus-21/
 URL:https://rausgegangen.de/events/4-erfurter-weihnachtscircus-21/
 BEGIN:VALARM
 ACTION:DISPLAY

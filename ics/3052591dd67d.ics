@@ -21,14 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3052591dd67d@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261228T110000
 DTEND;TZID=Europe/Berlin:20261228T130000
 SUMMARY:Raunächte im raum hoch drei – Offene Winterauszeit für Groß 
  und Klein
 LOCATION:raum hoch drei\, Leipzig
-DESCRIPTION:Auf Spendenbasis\n\nhttps://rausgegangen.de/events/raunachte-
- im-raum-hoch-drei-offene-winterauszeit-fur-gro-und-0/
+DESCRIPTION:Zwischen Weihnachten und Silvester öffnen wir unsere Türen 
+ für alle\, die Lust auf eine kleine Auszeit vom Feiertagstrubel haben. A
+ m 28. und 29. Dezember laden wir euch zum Spielen\, Basteln\, Bewegen\, T
+ räumen und Zusammensein ein. Euch erwarten eine offene Kreativwerkstatt\
+ , Brettspiele für Groß und Klein\, ein Bewegungsraum\, gemütliche Gesc
+ hichten und kleine Aktionen rund um Wünsche und das neue Jahr. Dazu gibt
+  es Tee\, Obst\, Kekse und jede Menge Zeit\, einfach da zu sein.\n\nAuf S
+ pendenbasis\n\nhttps://rausgegangen.de/events/raunachte-im-raum-hoch-drei
+ -offene-winterauszeit-fur-gro-und-0/
 URL:https://rausgegangen.de/events/raunachte-im-raum-hoch-drei-offene-win
  terauszeit-fur-gro-und-0/
 BEGIN:VALARM

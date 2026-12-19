@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5040802bc4a6@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261230T150000
 DTEND;TZID=Europe/Berlin:20261230T170000
 SUMMARY:Silvester-Retreat 2026/27
 LOCATION:YogaLounge Erfurt\, Erfurt
-DESCRIPTION:460\,00 €\n\nhttps://rausgegangen.de/events/silvester-retre
- at-202627-0/
+DESCRIPTION:Bewusst und gemeinsam ins neue Jahr 30.12.2026 (15:00 Uhr) - 
+ 01.01.2027 (13:00 Uhr) Drei Tage mit Yoga\, Klang und Musik\, gutem Essen
+ \, kleinen Ritualen\, Begegnung\, Zeit zum Innehalten und einem gemeinsam
+ en Silvesterabend\, an dem wir den Jahreswechsel ganz bewusst erleben.\n\
+ n460\,00 €\n\nhttps://rausgegangen.de/events/silvester-retreat-202627-0
+ /
 URL:https://rausgegangen.de/events/silvester-retreat-202627-0/
 BEGIN:VALARM
 ACTION:DISPLAY

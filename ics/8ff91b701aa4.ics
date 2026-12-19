@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8ff91b701aa4@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T143000
 DTEND;TZID=Europe/Berlin:20261219T163000
 SUMMARY:Offenes Zentrum & Kostenlose Meditation
 LOCATION:Kadampa Meditationszentrum Dresden e.V\, Dresden
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/offenes-zentrum-kosten
- lose-meditation-2/
+DESCRIPTION:Hier ist die Tür des Kadampa Meditationszentrums Dresden off
+ en für alle\, die sich das einfach mal anschauen wollen\, Infos mitnehme
+ n oder Fragen stellen wollen - zum Programm\, zu Meditation & Buddhismus\
+ , und wie das im Leben helfen soll\, auch wenn wir glauben nicht meditier
+ en zu können. Jeder ist herzlich willkommen\, unverbindlich vorbei zu sc
+ hauen. Im Anschluss kann\, wer mag\, an einer kostenlosen 15-Min.-Meditat
+ ion teilnehmen. Aktuelle Termine siehe Kalender\, an ca.\n\nfrei\n\nhttps
+ ://rausgegangen.de/events/offenes-zentrum-kostenlose-meditation-2/
 URL:https://rausgegangen.de/events/offenes-zentrum-kostenlose-meditation-
  2/
 BEGIN:VALARM

@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3088d40dc40a@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Wie geht's? Die Ausstellung über mentale Gesundheit
 LOCATION:Deutsches Hygiene-Museum\, Dresden
-DESCRIPTION:Eintritt\n\nhttps://rausgegangen.de/events/wie-gehts-die-auss
- tellung-zu-mentaler-gesundheit-245/
+DESCRIPTION:Die neue Sonderausstellung „Wie geht’s? im Deutschen Hygi
+ ene-Museum zeigt spannende Perspektiven auf das Zusammenspiel von körper
+ licher und psychischer Gesundheit\, gesellschaftlichen Erwartungen und in
+ dividueller Resilienz. Interaktiv\, künstlerisch und bewegend lädt die 
+ Ausstellung dazu ein\, der Frage „Wie geht’s?“ wirklich auf den Gru
+ nd zu gehen – ein Thema\, das uns alle betrifft.\n\nEintritt\n\nhttps:/
+ /rausgegangen.de/events/wie-gehts-die-ausstellung-zu-mentaler-gesundheit-
+ 245/
 URL:https://rausgegangen.de/events/wie-gehts-die-ausstellung-zu-mentaler-
  gesundheit-245/
 BEGIN:VALARM

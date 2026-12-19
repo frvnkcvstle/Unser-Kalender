@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a5475688cf23@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Weihnachtsmarkt Erfurt
 LOCATION:Domplatz Erfurt\, Erfurt
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/weihnachtsmarkt-erfurt
- -53/
+DESCRIPTION:Der Erfurter Weihnachtsmarkt zieht jährlich über eine Milli
+ on Besucher aus nah und fern an und gehört zu den traditionsreichsten We
+ ihnachtsmärkten Deutschlands. Auch 2026 lädt er wieder dazu ein\, die A
+ dventszeit in ganz besonderer Atmosphäre zu genießen. Vor der einzigart
+ igen Kulisse von Domplatz\, Mariendom und Severikirche verwandelt sich Er
+ furt in ein funkelndes Weihnachtsparadies.\n\nfrei\n\nhttps://rausgegange
+ n.de/events/weihnachtsmarkt-erfurt-53/
 URL:https://rausgegangen.de/events/weihnachtsmarkt-erfurt-53/
 BEGIN:VALARM
 ACTION:DISPLAY

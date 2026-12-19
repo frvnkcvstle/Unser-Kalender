@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:17841f6c9939@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T180000
 DTEND;TZID=Europe/Berlin:20261219T200000
 SUMMARY:GLOWMARKT by Zwielicht
 LOCATION:GegenüBar\, Leipzig
-DESCRIPTION:Auf Spendenbasis\n\nhttps://rausgegangen.de/events/glowmarkt-
- by-zwielicht-0/
+DESCRIPTION:https://www.instagram.com/zwielicht.ig/ Die Zwielichter treib
+ en ihr Unwesen und laden zu einem Fest des Lichts ein. Mit euch wollen wi
+ r eine gemütliche Atmosphäre schaffen\, mit Glühwein die Seele erwärm
+ en und in unseren winterlichen Workshops der Kreativität freien Lauf las
+ sen. Ihr könnt euch an unserem Lagerfeuer aufwärmen und ansonsten auf d
+ em Dancefloor zwischen Neonlichtern und glitzernden Synths die Füße war
+ m tanzen.\n\nAuf Spendenbasis\n\nhttps://rausgegangen.de/events/glowmarkt
+ -by-zwielicht-0/
 URL:https://rausgegangen.de/events/glowmarkt-by-zwielicht-0/
 BEGIN:VALARM
 ACTION:DISPLAY

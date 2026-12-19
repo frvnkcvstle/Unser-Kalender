@@ -21,12 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3439a029576f@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Winterabend
 LOCATION:projekttheater Dresden\, Dresden
-DESCRIPTION:Abgesagt\n\nhttps://rausgegangen.de/events/winterabend-0/
+DESCRIPTION:„Der Winter ist meine heimliche Liebe als Reisezeit. Vielle
+ icht\, weil dann die Natur die Menschen dazu bewegt\, näher zusammen zu
+  rücken um wundervolle Schauspiele zu betrachten\, wie das erhabene Nor
+ dlicht in Skandinavien oder die Mittagssonne im endlos blauen Himmel im g
+ roßen Himalaya.“Krishn Kypke ist Musiker und Weltenentdecker.\n\nAbges
+ agt\n\nhttps://rausgegangen.de/events/winterabend-0/
 URL:https://rausgegangen.de/events/winterabend-0/
 BEGIN:VALARM
 ACTION:DISPLAY

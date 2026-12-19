@@ -21,13 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ef95bafba3ff@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T150000
 DTEND;TZID=Europe/Berlin:20261219T170000
 SUMMARY:Weihnachtskonzert 2026
 LOCATION:Johanniskirche\, Magdeburg
-DESCRIPTION:18\,00–20\,00 €\n\nhttps://rausgegangen.de/events/weihnac
- htskonzert-2026-1/
+DESCRIPTION:Wenn Weihnachten ist - stimmt Sie der Polizeichor Magdeburg w
+ ieder ein auf besinnliche Tage zum Jahresende 2026.https://polizeichor-ma
+ gdeburg.jimdoweb.com/Einlass: 14:15 Uhr\n\n18\,00–20\,00 €\n\nhttps:/
+ /rausgegangen.de/events/weihnachtskonzert-2026-1/
 URL:https://rausgegangen.de/events/weihnachtskonzert-2026-1/
 BEGIN:VALARM
 ACTION:DISPLAY

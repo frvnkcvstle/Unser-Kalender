@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:89ac84752475@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:glänzend & geprägt
 LOCATION:Museum für Sächsische Volkskunst\, Dresden
-DESCRIPTION:5\,00 €\n\nhttps://rausgegangen.de/events/glanzend-gepragt-
- 15/
+DESCRIPTION:Geprägt\, gestanzt\, bedruckt – Papiere mit Metallbeschich
+ tung wurden auf vielfältige Weise eingesetzt\, vor allem zu dekorativen 
+ Zwecken: als Borten oder Einfassungen\, auf Alltagsgegenständen wie Spie
+ lverpackungen\, Leuchtengeln und Souvenirbildern oder auch als Etiketten 
+ für zahlreiche Werbeartikel. Ab der Mitte des 19. Jahrhunderts erlebten 
+ die mechanischen Herstellungsverfahren dafür eine rasante Entwicklung\, 
+ um der starken Nachfrage gerecht zu werden.\n\n5\,00 €\n\nhttps://rausg
+ egangen.de/events/glanzend-gepragt-15/
 URL:https://rausgegangen.de/events/glanzend-gepragt-15/
 BEGIN:VALARM
 ACTION:DISPLAY

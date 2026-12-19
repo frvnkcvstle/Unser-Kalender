@@ -21,14 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:aa9a383b5302@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
 SUMMARY:Kleinster Weihnachtsmarkt Altreick - ganz großes Weihnachtsgefü
  hl
 LOCATION:Altreick 19\, Dresden
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/kleinster-weihnachtsma
- rkt-altreick-ganz-groes-weihnachtsgefu-23/
+DESCRIPTION:Unser kleiner Weihnachtsmarkt voller Weihnachtszauber geht di
+ eses Jahr in die dritte Runde. In gemütlicher Atmosphäre im Innenhof ei
+ nes Fachwerkhauses könnt ihr leckere Köstlichkeiten und jede Menge Weih
+ nachtsstimmung genießen. Neben klassischem Glühwein dieses Jahr neu im 
+ Angebot auch Granatapfel- und Pflaumenglühwein. Außerdem Leckeres vom G
+ rill\, Knoblauchbaguettes\, Mandeln und kleine Süßigkeiten. Schnappt Eu
+ ch Freunde und Bekannte und kommt vorbei.\n\nfrei\n\nhttps://rausgegangen
+ .de/events/kleinster-weihnachtsmarkt-altreick-ganz-groes-weihnachtsgefu-2
+ 3/
 URL:https://rausgegangen.de/events/kleinster-weihnachtsmarkt-altreick-gan
  z-groes-weihnachtsgefu-23/
 BEGIN:VALARM

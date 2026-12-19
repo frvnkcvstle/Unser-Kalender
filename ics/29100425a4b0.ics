@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:29100425a4b0@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Weihnachten im Jägerhof
 LOCATION:Museum für Sächsische Volkskunst\, Dresden
-DESCRIPTION:5\,00 €\n\nhttps://rausgegangen.de/events/weihnachten-im-ja
- gerhof-15/
+DESCRIPTION:Alle Jahre wieder verwandelt sich das Museum für Sächsische
+  Volkskunst zur stimmungsvollen Kulisse vorweihnachtlicher Erwartung. Dut
+ zende duftende Weihnachtsbäume präsentieren sich in den Ausstellungsrä
+ umen des historischen Jägerhofs – fantasiereich geschmückt mit selbst
+  Erdachtem und selbst Gefertigtem. Aus einer bunten Mischung aus Konzerte
+ n\, Vorträgen und Lesungen besteht das Begleitprogramm der Vorweihnachts
+ zeit\; Familien schätzen besonders das Bastelangebot. Vom 28.11.\n\n5\,0
+ 0 €\n\nhttps://rausgegangen.de/events/weihnachten-im-jagerhof-15/
 URL:https://rausgegangen.de/events/weihnachten-im-jagerhof-15/
 BEGIN:VALARM
 ACTION:DISPLAY

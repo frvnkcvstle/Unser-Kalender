@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b8078c5df856@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Ich bin ein Sender... Die Zeichnungen von Joseph Beuys
 LOCATION:Kupferstich-Kabinett\, Dresden
-DESCRIPTION:18\,00 €\n\nhttps://rausgegangen.de/events/ich-bin-ein-send
- er-die-zeichnungen-von-joseph-beuys-50/
+DESCRIPTION:Joseph Beuys (1921–1986) zählt zu den bedeutendsten Künst
+ lern der deutschen Nachkriegszeit. Als Zeichner\, Bildhauer\, Aktions- un
+ d Installationskünstler sowie als Lehrer und Denker entwickelte er einen
+  erweiterten Kunstbegriff\, der Kunst auch als gesellschaftliche Gestaltu
+ ngskraft verstand.\n\n18\,00 €\n\nhttps://rausgegangen.de/events/ich-bi
+ n-ein-sender-die-zeichnungen-von-joseph-beuys-50/
 URL:https://rausgegangen.de/events/ich-bin-ein-sender-die-zeichnungen-von
  -joseph-beuys-50/
 BEGIN:VALARM

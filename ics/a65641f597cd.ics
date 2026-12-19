@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a65641f597cd@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T163000
 DTEND;TZID=Europe/Berlin:20261220T183000
 SUMMARY:Christmas Garden Dresden
 LOCATION:Christmas Garden Dresden\, Dresden
-DESCRIPTION:15\,90–24\,90 €\n\nhttps://rausgegangen.de/events/christm
- as-garden-dresden-179/
+DESCRIPTION:Zwischen Bäumen und Lichtinstallationen sieht ein Winterspaz
+ iergang plötzlich nach viel mehr aus als nur nach einer Runde im Park. I
+ m Christmas Garden Dresden gehst Du durch eine weihnachtlich beleuchtete 
+ Anlage und kannst zwischendurch warme Drinks holen 🤶🏻\n\n15\,90–2
+ 4\,90 €\n\nhttps://rausgegangen.de/events/christmas-garden-dresden-179/
 URL:https://rausgegangen.de/events/christmas-garden-dresden-179/
 BEGIN:VALARM
 ACTION:DISPLAY

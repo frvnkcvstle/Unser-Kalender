@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:99c08ef7b88d@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T173000
 DTEND;TZID=Europe/Berlin:20261219T193000
 SUMMARY:1. SHOW • COMEDYFLASH • Die Stand Up Comedy Show
 LOCATION:Klubhaus Kickerkeller\, Erfurt
-DESCRIPTION:Link\n\nhttps://rausgegangen.de/events/1-show-comedyflash-die
- -stand-up-comedy-show-6/
+DESCRIPTION:1. SHOW • COMEDYFLASH • Die Stand Up Comedy Show SAMSTAG\
+ , 19.12. • 17:30 UHR LIVE Stand Up Comedy in Erfurt! ᴛɪᴄᴋᴇᴛ 
+ ʟɪɴᴋ ɪɴ ʙɪᴏ Wir zeigen euch einen Mix aus erfahrenen Profi-Com
+ edians und den heißesten Newcomern der deutschen Comedy-Szene. Comedyfla
+ sh - bekannt aus TikTok und Instagram\, die junge authentische Comedy-Sho
+ w.\n\nLink\n\nhttps://rausgegangen.de/events/1-show-comedyflash-die-stand
+ -up-comedy-show-6/
 URL:https://rausgegangen.de/events/1-show-comedyflash-die-stand-up-comedy
  -show-6/
 BEGIN:VALARM

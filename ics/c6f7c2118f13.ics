@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c6f7c2118f13@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T100000
 DTEND;TZID=Europe/Berlin:20261220T120000
 SUMMARY:Neu: Mitmach-Ausstellung dyna mix lab
 LOCATION:Verkehrsmuseum Dresden\, Dresden
-DESCRIPTION:12\,00 €\n\nhttps://rausgegangen.de/events/neu-mitmach-auss
- tellung-dyna-mix-lab-278/
+DESCRIPTION:Willkommen im dyna mix lab \, der neuen Mitmach-Ausstellung d
+ es Verkehrs­museums Dresden! Auf unserem interaktiven Experi­mentier-Pa
+ rcours dreht sich alles um Dynamik\, Physik und Mobilität. An über 18 S
+ tationen könnt ihr selbst erforschen\, welche Kräfte auf Fahrzeuge wirk
+ en\, wie Autos bremsen\, beschleunigen oder in Kurven fahren. So lassen s
+ ich Bewegungs­gesetze und physika­lische Prinzipien spielerisch\, praxi
+ snah und unterhaltsam verstehen.\n\n12\,00 €\n\nhttps://rausgegangen.de
+ /events/neu-mitmach-ausstellung-dyna-mix-lab-278/
 URL:https://rausgegangen.de/events/neu-mitmach-ausstellung-dyna-mix-lab-2
  78/
 BEGIN:VALARM

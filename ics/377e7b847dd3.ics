@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:377e7b847dd3@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T213000
 SUMMARY:Action&Drama Improtheater: PLANLOS! - Der Improabend
 LOCATION:Kammertheater Leipzig\, Leipzig
-DESCRIPTION:15\,00 €\n\nhttps://rausgegangen.de/events/actiondrama-impr
- otheater-planlos-der-improabend-0/
+DESCRIPTION:Beim Improvisationstheater entstehen Geschichten im Zauber de
+ s Moments – ohne Drehbuch\, aber mit viel Kreativität\, Spontaneität 
+ und Teamgeist. Es gibt kein Skript\, nur die unumschränkte Herrschaft vo
+ n spontaner Fantasie. Bei dieser Theaterform erleben jedes Stück und jed
+ e Szene an diesem Abend ihre Erst- und Letztaufführung zugleich. Wir mö
+ chten euch zeigen\, wie schreiend komisch\, wie spannend und wie rührend
+  Improtheater sein kann - und wie viel mehr noch darin steckt.\n\n15\,00 
+ €\n\nhttps://rausgegangen.de/events/actiondrama-improtheater-planlos-de
+ r-improabend-0/
 URL:https://rausgegangen.de/events/actiondrama-improtheater-planlos-der-i
  mproabend-0/
 BEGIN:VALARM

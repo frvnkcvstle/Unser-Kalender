@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a4e627613cda@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20270103T130000
 DTEND;TZID=Europe/Berlin:20270103T150000
 SUMMARY:3. Klemmbaustein-Trödelmarkt
 LOCATION:Museum für sächsische Fahrzeuge Chemnitz\, Chemnitz
-DESCRIPTION:Preis an AK\n\nhttps://rausgegangen.de/events/3-klemmbaustein
- -trodelmarkt-0/
+DESCRIPTION:Am 3. Januar 2027 von 13 bis 16 Uhr laden wir herzlich zu uns
+ erem großen Klemmbaustein-Trödelmarkt ein! Kommt vorbei und entdeckt ei
+ ne bunte Welt voller Steine\, Sets und Figuren von Lego\, Cobi und Co..\n
+ \nPreis an AK\n\nhttps://rausgegangen.de/events/3-klemmbaustein-trodelmar
+ kt-0/
 URL:https://rausgegangen.de/events/3-klemmbaustein-trodelmarkt-0/
 BEGIN:VALARM
 ACTION:DISPLAY

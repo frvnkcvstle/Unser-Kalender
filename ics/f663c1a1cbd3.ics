@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f663c1a1cbd3@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T120000
 DTEND;TZID=Europe/Berlin:20261220T140000
 SUMMARY:Finn Village Dorf Dresden
 LOCATION:Altmarkt-Galerie Dresden\, Dresden
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/finn-village-dorf-dres
- den-23/
+DESCRIPTION:Das Finn Village ist ein finnischer Weihnachtsmarkt in der Dr
+ esdner Innenstadt\, am Dr.-Külz-Ring an der Südseite der Altmarkt-Galer
+ ie. Zwischen nordischen Kotas und einem Lagerfeuer erlebst du\, wie Flamm
+ lachs am offenen Feuer gegart wird\, und wärmst dich mit Glögi auf\, de
+ m finnischen Beerenglühwein in Rot\, Weiß oder alkoholfrei. Organisiert
+  wird der Markt von einem Team\, das überwiegend aus Finninnen und Finne
+ n oder Menschen mit finnischen Wurzeln besteht.\n\nfrei\n\nhttps://rausge
+ gangen.de/events/finn-village-dorf-dresden-23/
 URL:https://rausgegangen.de/events/finn-village-dorf-dresden-23/
 BEGIN:VALARM
 ACTION:DISPLAY

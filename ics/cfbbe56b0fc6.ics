@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cfbbe56b0fc6@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T130000
 SUMMARY:Romantischer Weihnachtsmarkt am Dresdner Residenzschloss
 LOCATION:Dresdner Residenzschloss\, Dresden
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/romantischer-weihnacht
- smarkt-am-dresdner-residenzschloss-22/
+DESCRIPTION:Weihnachtsmarkt an der Südseite des Dresdner Schlosses Den g
+ anzen Advent über lädt der Romantische Weihnachtsmarkt am Dresdner Schl
+ oss zum Bummeln ein. Er liegt an der Südseite des Residenzschlosses am T
+ aschenberg\, inmitten der historischen Kulisse der Dresdner Altstadt\, un
+ d läuft bis Heiligabend. An den Ständen findest du erzgebirgische und s
+ ächsische Holzkunst\, Kerzen und Herrnhuter Sterne\, Keramik sowie Mütz
+ en\, Schals\, Socken und Handschuhe.\n\nfrei\n\nhttps://rausgegangen.de/e
+ vents/romantischer-weihnachtsmarkt-am-dresdner-residenzschloss-22/
 URL:https://rausgegangen.de/events/romantischer-weihnachtsmarkt-am-dresdn
  er-residenzschloss-22/
 BEGIN:VALARM

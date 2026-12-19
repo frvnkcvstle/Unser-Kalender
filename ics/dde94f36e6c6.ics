@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dde94f36e6c6@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T150000
 DTEND;TZID=Europe/Berlin:20261219T170000
 SUMMARY:Winter Träumerei - Klosterkirche Grimma - SOLD OUT
 LOCATION:Klosterkirche Grimma\, Leipzig
-DESCRIPTION:https://rausgegangen.de/events/winter-traumerei-klosterkirche
- -grimma-0/
+DESCRIPTION:Magische Lichter\, kalte Temperaturen\, feinste Deep & TechHo
+ use Klänge... Wir laden ein – zur Winter TRÄUMEREI __________ 19.12.2
+ 026 von 15–23 Uhr __________ Liebe Winterfreunde\, lasst uns gemeinsam 
+ das 4. Mal die Klosterkirche in Grimma zum Leben erwecken. Unter dem Mott
+ o „Elektronischer Weihnachtsmarkt“ erwarten euch viele kleine Highlig
+ hts. Freut euch auf heiße Getränke\, frische Speisen vom Grill & lecker
+ e Crêpes.\n\nhttps://rausgegangen.de/events/winter-traumerei-klosterkirc
+ he-grimma-0/
 URL:https://rausgegangen.de/events/winter-traumerei-klosterkirche-grimma-
  0/
 BEGIN:VALARM

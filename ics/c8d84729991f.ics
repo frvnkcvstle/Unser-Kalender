@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c8d84729991f@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T140000
 DTEND;TZID=Europe/Berlin:20261220T160000
 SUMMARY:VOM ZAUBER DER WEIHNACHTSZEIT
 LOCATION:Halle 5 e.V.\, Leipzig
-DESCRIPTION:Auf Spendenbasis\n\nhttps://rausgegangen.de/events/vom-zauber
- -der-weihnachtszeit-6/
+DESCRIPTION:Spitzt eure Ohren und reibt euch die Augen! Bemerkt ihr ihn a
+ uch überall- den Weihnachtszauber? Wir erzählen euch vom Klang der Heim
+ lichkeiten\, von der Wärme der Manteltaschen\, vom Duft der Gemütlichke
+ it und von all den kleinen und großen Helfern\, die in der dunklen Zeit 
+ so manch zauberhafte Wunder vollbringen! Kommt und lauscht unseren vorwei
+ hnachtlichen Geschichten für Groß und Klein. Eine Kooperation HALLE 5 e
+ . V. und ERZÄHLRAUM e. V. Weitere Infos: www.erzaehlraum.de\n\nAuf Spend
+ enbasis\n\nhttps://rausgegangen.de/events/vom-zauber-der-weihnachtszeit-6
+ /
 URL:https://rausgegangen.de/events/vom-zauber-der-weihnachtszeit-6/
 BEGIN:VALARM
 ACTION:DISPLAY

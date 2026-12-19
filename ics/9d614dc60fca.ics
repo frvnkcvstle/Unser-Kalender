@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9d614dc60fca@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
 SUMMARY:Der Traumzauberbaum
 LOCATION:AMO Kultur- und Kongresshaus\, Magdeburg
-DESCRIPTION:25\,20–28\,50 €\n\nhttps://rausgegangen.de/events/der-tra
- umzauberbaum-18/
+DESCRIPTION:Der Traumzauberbaum am 19.12.2026 in Magdeburg ► Alle Infos
+  & Tickets auf Rausgegangen!\n\n25\,20–31\,60 €\n\nhttps://rausgegang
+ en.de/events/der-traumzauberbaum-18/
 URL:https://rausgegangen.de/events/der-traumzauberbaum-18/
 BEGIN:VALARM
 ACTION:DISPLAY

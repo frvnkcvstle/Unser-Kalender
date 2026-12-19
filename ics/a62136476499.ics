@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a62136476499@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Jindrich Staidel Combo
 LOCATION:Dixiebahnhof Dresden\, Dresden
-DESCRIPTION:26\,30 €\n\nhttps://rausgegangen.de/events/jindrich-staidel
- -combo-1/
+DESCRIPTION:Jindrich Staidel Combo am 19.12.2026 in Dresden ► Alle Info
+ s & Tickets auf Rausgegangen!\n\n26\,30 €\n\nhttps://rausgegangen.de/ev
+ ents/jindrich-staidel-combo-1/
 URL:https://rausgegangen.de/events/jindrich-staidel-combo-1/
 BEGIN:VALARM
 ACTION:DISPLAY

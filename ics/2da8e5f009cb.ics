@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2da8e5f009cb@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Reif für die Insel – Warum wir reisen.
 LOCATION:Verkehrsmuseum Dresden\, Dresden
-DESCRIPTION:6\,00–12\,00 €\n\nhttps://rausgegangen.de/events/reif-fur
- -die-insel-warum-wir-reisen-175/
+DESCRIPTION:Warum reisen wir eigentlich? Die Sonderausstellung im Verkehr
+ smuseum Dresden lädt dazu ein\, das Reisen als kulturelles\, gesellschaf
+ tliches und persönliches Phänomen neu zu entdecken – von Fernweh und 
+ Urlaubsträumen bis hin zu Massentourismus und Zukunftsvisionen des Reise
+ ns. Die Besucherinnen und Besucher erwartet eine interaktive Reise durch 
+ Sehnsüchte\, Erinnerungen und Perspektivwechsel.\n\n6\,00–12\,00 €\n
+ \nhttps://rausgegangen.de/events/reif-fur-die-insel-warum-wir-reisen-175/
 URL:https://rausgegangen.de/events/reif-fur-die-insel-warum-wir-reisen-17
  5/
 BEGIN:VALARM

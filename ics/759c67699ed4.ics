@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:759c67699ed4@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T213000
 SUMMARY:Travestie Total
 LOCATION:Grüne Zitadelle Magdeburg\, Magdeburg
-DESCRIPTION:30\,90 €\n\nhttps://rausgegangen.de/events/travestie-total-
- 9/
+DESCRIPTION:Am 19. Dezember kommen Sally Williams & Joline Ready zurück
+  in die grüne Zitadelle mit ihrem neuen Programm. Gastkünstler Andy M
+ aine ist wieder mit dabei\, als Chansonsänger & Kunstpfeifer begeistert
+ e er bereits vor 4 Jahren das Publikum.Sally & Joline präsentieren zum 
+ 50. Jubiläum Discomusik aus Germany\, die damals die halbe Welt erobert
+  hat. Es gibt einen Kriminalfall aus der Welt der Oper und eine echte Hex
+ e\, denn Märchen gehören zur Weihnachtszeit dazu.\n\n30\,90 €\n\nht
+ tps://rausgegangen.de/events/travestie-total-9/
 URL:https://rausgegangen.de/events/travestie-total-9/
 BEGIN:VALARM
 ACTION:DISPLAY

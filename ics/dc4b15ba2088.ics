@@ -21,14 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dc4b15ba2088@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T170000
 DTEND;TZID=Europe/Berlin:20261220T190000
 SUMMARY:Santas Rock Dinner Show
 LOCATION:Leipzig Marriott Hotel\, Leipzig
 DESCRIPTION:Santas Rock Dinner Show am 20.12.2026 in Leipzig ► Alle Inf
- os & Tickets auf Rausgegangen!\n\n96\,88–103\,33 €\n\nhttps://rausgeg
- angen.de/events/santas-rock-dinner-show-2/
+ os & Tickets auf Rausgegangen!\n\n101\,18–103\,33 €\n\nhttps://rausge
+ gangen.de/events/santas-rock-dinner-show-2/
 URL:https://rausgegangen.de/events/santas-rock-dinner-show-2/
 BEGIN:VALARM
 ACTION:DISPLAY

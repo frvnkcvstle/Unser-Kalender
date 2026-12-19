@@ -21,12 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9c57314798dc@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T200000
 SUMMARY:MEINE GÜTE!
 LOCATION:Societaetstheater\, Dresden
-DESCRIPTION:29\,70 €\n\nhttps://rausgegangen.de/events/meine-gute-5/
+DESCRIPTION:Die Flut steht unmittelbar bevor. Müller\, Mayer\, Schulzes
+  und noch viele\, viele mehr werden eingeladen\, auf dem rettenden Schiff
+  ihren Platz einzunehmen. Um an Bord gehen zu können scheint die mensch
+ liche Güte als Eintrittskarte zu genügen. Nichts Geringeres als die R
+ ettung der Menschheit haben sich die tragikomischen Figuren der Compagnie
+  Bodecker & Neander an diesem Theaterabend vorgenommen.\n\n29\,70 €\n\n
+ https://rausgegangen.de/events/meine-gute-5/
 URL:https://rausgegangen.de/events/meine-gute-5/
 BEGIN:VALARM
 ACTION:DISPLAY

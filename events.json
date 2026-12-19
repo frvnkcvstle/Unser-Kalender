@@ -1,12 +1,10 @@
 {
- "updated": "2026-12-19T04:54+01:00",
- "note": "marktcom: 190 neu, 0 behalten; rausgegangen: 905 neu, 63 behalten; leipzig.de: 475 neu, 66 behalten",
+ "updated": "2026-12-19T23:43+01:00",
+ "note": "marktcom: 190 neu, 3 behalten; rausgegangen: 906 neu, 6 behalten; leipzig.de: 475 neu, 7 behalten",
  "desc_stats": {
-  "rausgegangen 200 mit Text": 24,
-  "rausgegangen 403 ohne Text": 12,
+  "rausgegangen 200 mit Text": 69,
   "leipzig.de 200 ohne Text": 55,
-  "leipzig.de 200 mit Text": 6,
-  "marktcom 200 mit Text": 3
+  "rausgegangen 403 ohne Text": 21
  },
  "events": [
   {
@@ -234,34 +232,6 @@
   {
    "d": "2026-12-19",
    "t": "10:00",
-   "title": "Yadegar Asisis 360°-Panorama \"ANTARKTIS\"",
-   "venue": "Panometer Leipzig - 360°-Panoramaausstellungen",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "8,00–16,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/yadegar-asisis-360-panorama-antarktis-243/",
-   "id": "9c97bd0ab6a7",
-   "desc": "Erkundet eine der lebensfeindlichsten und zugleich faszinierendsten Regionen unseres Planeten im neuen 360°-Panorama im Panometer Leipzig - die ANTARKTIS . Im aktuellen Rundbild des Berliner Künstlers Yadegar Asisi reist Ihr zum südlichsten Kontinent. Im Mittelpunkt steht die antarktische Küstenlandschaft – dort, wo Gletscher, Schelfeis und Eisberge aufeinandertreffen und sich in einer reduzierten Farbpalette aus Weiß- und Blautönen entfalten."
-  },
-  {
-   "d": "2026-12-19",
-   "t": "10:00",
-   "title": "Der Kleine Prinz auf Reisen - Multimediales Ausstellungserlebnis",
-   "venue": "Kunstkraftwerk Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "14,00–20,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/der-kleine-prinz-auf-reisen-multimediales-ausstellungserlebn-38/",
-   "id": "fb89e0241a25",
-   "desc": "Der Weltklassiker als eindrucksvolle Multimedia-Ausstellung im Kunstkraftwerk Leipzig Der Kleine Prinz auf Reisen lädt dich ein, einen der bedeutendsten Klassiker der Weltliteratur auf völlig neue Weise zu entdecken. Die Multimedia-Ausstellung erweckt die poetische Welt des Kleinen Prinzen durch eindrucksvolle Projektionen zum Leben und schafft ein Erlebnis, das alle Sinne berührt."
-  },
-  {
-   "d": "2026-12-19",
-   "t": "10:00",
    "title": "Lass dich porträtieren!",
    "venue": "Simsala Ost",
    "city": "Leipzig",
@@ -314,6 +284,20 @@
    "url": "https://rausgegangen.de/events/dauerausstellung-kostenfrei-fur-alle-867/",
    "id": "f047c7519a3c",
    "desc": "Ab 2024 ist der Eintritt in die Ständige Ausstellung für alle kostenfrei! Die Dauerausstellung des Museums zeigt auf zwei Etagen und insgesamt 3.500 Quadratmetern Kunsthandwerk und Design von der Antike bis zur Gegenwart."
+  },
+  {
+   "d": "2026-12-19",
+   "t": "10:00",
+   "title": "Der Kleine Prinz auf Reisen - Multimediales Ausstellungserlebnis",
+   "venue": "Kunstkraftwerk Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "14,00–20,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/der-kleine-prinz-auf-reisen-multimediales-ausstellungserlebn-38/",
+   "id": "fb89e0241a25",
+   "desc": "Der Weltklassiker als eindrucksvolle Multimedia-Ausstellung im Kunstkraftwerk Leipzig Der Kleine Prinz auf Reisen lädt dich ein, einen der bedeutendsten Klassiker der Weltliteratur auf völlig neue Weise zu entdecken. Die Multimedia-Ausstellung erweckt die poetische Welt des Kleinen Prinzen durch eindrucksvolle Projektionen zum Leben und schafft ein Erlebnis, das alle Sinne berührt."
   },
   {
    "d": "2026-12-19",
@@ -472,6 +456,20 @@
   {
    "d": "2026-12-19",
    "t": "10:00",
+   "title": "Yadegar Asisis 360°-Panorama \"ANTARKTIS\"",
+   "venue": "Panometer Leipzig - 360°-Panoramaausstellungen",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "8,00–16,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/yadegar-asisis-360-panorama-antarktis-243/",
+   "id": "9c97bd0ab6a7",
+   "desc": "Erkundet eine der lebensfeindlichsten und zugleich faszinierendsten Regionen unseres Planeten im neuen 360°-Panorama im Panometer Leipzig - die ANTARKTIS . Im aktuellen Rundbild des Berliner Künstlers Yadegar Asisi reist Ihr zum südlichsten Kontinent. Im Mittelpunkt steht die antarktische Küstenlandschaft – dort, wo Gletscher, Schelfeis und Eisberge aufeinandertreffen und sich in einer reduzierten Farbpalette aus Weiß- und Blautönen entfalten."
+  },
+  {
+   "d": "2026-12-19",
+   "t": "10:00",
    "title": "Dauerausstellung: 5.000 Jahre Mediengeschichte kostenfrei erleben",
    "venue": "Deutsches Buch- und Schriftmuseum",
    "city": "Leipzig",
@@ -514,30 +512,16 @@
   {
    "d": "2026-12-19",
    "t": "10:00",
-   "title": "13. Dresdner Winter - Eisbahn & Wintergarten",
-   "venue": "Konzertplatz Weißer Hirsch",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Fest",
-   "price": "keine Preisangabe",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/13-dresdner-winter-eisbahn-wintergarten-36/",
-   "id": "c97c6989bf72",
-   "desc": "Ab dem 13. November 2026 verwandelt sich der Konzertplatz wieder in eine zauberhafte Winterlandschaft. Taucht mit Eurer Familie, Freunden oder Kollegen in unser Winter-Wunderland ein und erlebt abwechslungsreiche Stunden auf Dresdens romantischster Natureisbahn mit über 1.250 qm Eisfläche, drei separaten Eisstockbahnen, Feuerschalen, einem bunten Veranstaltungsprogramm und Leckereien aus der Konzertplatz-Küche."
-  },
-  {
-   "d": "2026-12-19",
-   "t": "10:00",
-   "title": "Dresdner Winterlichter",
-   "venue": "Prager Straße",
+   "title": "Dresdner Augustusmarkt",
+   "venue": "Neustädter Markt Dresden",
    "city": "Dresden",
    "km": 100,
    "cat": "Markt",
    "price": "frei",
    "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/dresdner-winterlichter-24/",
-   "id": "cd4d5e050afc",
-   "desc": "Der Weihnachtsmarkt auf der Prager Straße stellt das südliche Entrée zur Weihnachtsstadt Dresden dar und lädt zum Bummeln auf Dresdens bekanntester Shopping-Meile ein. Der Markt, der seit 2012 den Namen \"Dresdner Winterlichter\" trägt, bietet neben zahlreichen Verkaufsständen mit regionalen Spezialitäten aus Dresden und Umgebung auch einen Lichterglanzpunkt. Jeden Abend wird der 15 Meter hohe Weihnachtsbaum fantastisch beleuchtet, das ganze Spektakel noch musikalisch umrahmt."
+   "url": "https://rausgegangen.de/events/dresdner-augustusmarkt-24/",
+   "id": "4fab4e19b808",
+   "desc": "Der Augustusmarkt ist der internationale Weihnachtsmarkt in der Inneren Neustadt von Dresden und erstreckt sich auf rund 500 Metern entlang der Hauptstraße, vom Neustädter Markt mit dem Goldenen Reiter bis zum Albertplatz. Sein Markenzeichen sind die weiß-golden illuminierten Pagodenzelte, die der Flaniermeile in der Adventszeit und bis in die ersten Tage des neuen Jahres ein festliches Bild geben."
   },
   {
    "d": "2026-12-19",
@@ -556,86 +540,16 @@
   {
    "d": "2026-12-19",
    "t": "10:00",
-   "title": "Dresdner Augustusmarkt",
-   "venue": "Neustädter Markt Dresden",
+   "title": "Dresdner Winterlichter",
+   "venue": "Prager Straße",
    "city": "Dresden",
    "km": 100,
    "cat": "Markt",
    "price": "frei",
    "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/dresdner-augustusmarkt-24/",
-   "id": "4fab4e19b808",
-   "desc": "Der Augustusmarkt ist der internationale Weihnachtsmarkt in der Inneren Neustadt von Dresden und erstreckt sich auf rund 500 Metern entlang der Hauptstraße, vom Neustädter Markt mit dem Goldenen Reiter bis zum Albertplatz. Sein Markenzeichen sind die weiß-golden illuminierten Pagodenzelte, die der Flaniermeile in der Adventszeit und bis in die ersten Tage des neuen Jahres ein festliches Bild geben."
-  },
-  {
-   "d": "2026-12-19",
-   "t": "10:00",
-   "title": "Weihnachten im Jägerhof",
-   "venue": "Museum für Sächsische Volkskunst",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Ausstellung",
-   "price": "5,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/weihnachten-im-jagerhof-14/",
-   "id": "29b26b171fe0",
-   "desc": "Alle Jahre wieder verwandelt sich das Museum für Sächsische Volkskunst zur stimmungsvollen Kulisse vorweihnachtlicher Erwartung. Dutzende duftende Weihnachtsbäume präsentieren sich in den Ausstellungsräumen des historischen Jägerhofs – fantasiereich geschmückt mit selbst Erdachtem und selbst Gefertigtem. Aus einer bunten Mischung aus Konzerten, Vorträgen und Lesungen besteht das Begleitprogramm der Vorweihnachtszeit; Familien schätzen besonders das Bastelangebot. Vom 28.11."
-  },
-  {
-   "d": "2026-12-19",
-   "t": "10:00",
-   "title": "Wie geht's? Die Ausstellung über mentale Gesundheit",
-   "venue": "Deutsches Hygiene-Museum",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Ausstellung",
-   "price": "Eintritt",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/wie-gehts-die-ausstellung-zu-mentaler-gesundheit-244/",
-   "id": "a61935447c6a",
-   "desc": "Die neue Sonderausstellung „Wie geht’s? im Deutschen Hygiene-Museum zeigt spannende Perspektiven auf das Zusammenspiel von körperlicher und psychischer Gesundheit, gesellschaftlichen Erwartungen und individueller Resilienz. Interaktiv, künstlerisch und bewegend lädt die Ausstellung dazu ein, der Frage „Wie geht’s?“ wirklich auf den Grund zu gehen – ein Thema, das uns alle betrifft."
-  },
-  {
-   "d": "2026-12-19",
-   "t": "10:00",
-   "title": "Ich bin ein Sender... Die Zeichnungen von Joseph Beuys",
-   "venue": "Kupferstich-Kabinett",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Ausstellung",
-   "price": "18,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/ich-bin-ein-sender-die-zeichnungen-von-joseph-beuys-49/",
-   "id": "5d95c7f28978",
-   "desc": "Joseph Beuys (1921–1986) zählt zu den bedeutendsten Künstlern der deutschen Nachkriegszeit. Als Zeichner, Bildhauer, Aktions- und Installationskünstler sowie als Lehrer und Denker entwickelte er einen erweiterten Kunstbegriff, der Kunst auch als gesellschaftliche Gestaltungskraft verstand."
-  },
-  {
-   "d": "2026-12-19",
-   "t": "10:00",
-   "title": "Krypto, was?",
-   "venue": "Münzkabinett",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Ausstellung",
-   "price": "18,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/krypto-was-54/",
-   "id": "e9741f3beb3d",
-   "desc": "Was hat ein Chiffriergerät aus dem 16. Jahrhundert mit Kryptowerten zu tun? Und warum können historische Banknoten helfen, heutige Stablecoins besser zu verstehen? Die Sonderausstellung „Krypto, was?“ verfolgt historische Meilensteine der Kryptografie, der Rechentechnik und der globalen Vernetzung und gewährt Einblicke in den heutigen heterogenen Kryptomarkt, der auf diesen technologischen Grundlagen basiert."
-  },
-  {
-   "d": "2026-12-19",
-   "t": "10:00",
-   "title": "Correggio. Berührend menschlich",
-   "venue": "Gemäldegalerie Alte Meister",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Ausstellung",
-   "price": "14,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/correggio-beruhrend-menschlich-59/",
-   "id": "4c9bb9e3f0bc",
-   "desc": "Die Werke von Antonio Allegri, genannt Correggio (um 1489—1534), zählen zu den originellsten künstlerischen Leistungen der italienischen Renaissance. Seine religiösen und profan-erotischen Gemälde faszinieren durch den geschickten Einsatz von Licht und Schatten und die lebhafte Anmut und Sinnlichkeit seiner Figuren. Damit prägte er das Schaffen von Künstlern seiner Zeit und späterer Jahrhunderte, darunter Parmigianino, Peter Paul Rubens und Anton Raphael Mengs."
+   "url": "https://rausgegangen.de/events/dresdner-winterlichter-24/",
+   "id": "cd4d5e050afc",
+   "desc": "Der Weihnachtsmarkt auf der Prager Straße stellt das südliche Entrée zur Weihnachtsstadt Dresden dar und lädt zum Bummeln auf Dresdens bekanntester Shopping-Meile ein. Der Markt, der seit 2012 den Namen \"Dresdner Winterlichter\" trägt, bietet neben zahlreichen Verkaufsständen mit regionalen Spezialitäten aus Dresden und Umgebung auch einen Lichterglanzpunkt. Jeden Abend wird der 15 Meter hohe Weihnachtsbaum fantastisch beleuchtet, das ganze Spektakel noch musikalisch umrahmt."
   },
   {
    "d": "2026-12-19",
@@ -650,6 +564,20 @@
    "url": "https://rausgegangen.de/events/weihnachtsmarkt-an-der-frauenkirche-52/",
    "id": "5eb9be1078e2",
    "desc": "Der Traditionelle Weihnachtsmarkt an der Frauenkirche liegt mitten in der Dresdner Altstadt, in der Münzgasse direkt neben der Frauenkirche. Der Markt ist vor allem für traditionelle Handwerkskunst bekannt, allen voran für erzgebirgische Volkskunst. Schon von Weitem siehst du die große Glühweinpyramide, die den Markt in festliches Licht taucht."
+  },
+  {
+   "d": "2026-12-19",
+   "t": "10:00",
+   "title": "Correggio. Berührend menschlich",
+   "venue": "Gemäldegalerie Alte Meister",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Ausstellung",
+   "price": "14,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/correggio-beruhrend-menschlich-59/",
+   "id": "4c9bb9e3f0bc",
+   "desc": "Die Werke von Antonio Allegri, genannt Correggio (um 1489—1534), zählen zu den originellsten künstlerischen Leistungen der italienischen Renaissance. Seine religiösen und profan-erotischen Gemälde faszinieren durch den geschickten Einsatz von Licht und Schatten und die lebhafte Anmut und Sinnlichkeit seiner Figuren. Damit prägte er das Schaffen von Künstlern seiner Zeit und späterer Jahrhunderte, darunter Parmigianino, Peter Paul Rubens und Anton Raphael Mengs."
   },
   {
    "d": "2026-12-19",
@@ -696,6 +624,34 @@
   {
    "d": "2026-12-19",
    "t": "10:00",
+   "title": "Ich bin ein Sender... Die Zeichnungen von Joseph Beuys",
+   "venue": "Kupferstich-Kabinett",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Ausstellung",
+   "price": "18,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/ich-bin-ein-sender-die-zeichnungen-von-joseph-beuys-49/",
+   "id": "5d95c7f28978",
+   "desc": "Joseph Beuys (1921–1986) zählt zu den bedeutendsten Künstlern der deutschen Nachkriegszeit. Als Zeichner, Bildhauer, Aktions- und Installationskünstler sowie als Lehrer und Denker entwickelte er einen erweiterten Kunstbegriff, der Kunst auch als gesellschaftliche Gestaltungskraft verstand."
+  },
+  {
+   "d": "2026-12-19",
+   "t": "10:00",
+   "title": "Krypto, was?",
+   "venue": "Münzkabinett",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Ausstellung",
+   "price": "18,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/krypto-was-54/",
+   "id": "e9741f3beb3d",
+   "desc": "Was hat ein Chiffriergerät aus dem 16. Jahrhundert mit Kryptowerten zu tun? Und warum können historische Banknoten helfen, heutige Stablecoins besser zu verstehen? Die Sonderausstellung „Krypto, was?“ verfolgt historische Meilensteine der Kryptografie, der Rechentechnik und der globalen Vernetzung und gewährt Einblicke in den heutigen heterogenen Kryptomarkt, der auf diesen technologischen Grundlagen basiert."
+  },
+  {
+   "d": "2026-12-19",
+   "t": "10:00",
    "title": "Modellbahn Weihnachts-Special",
    "venue": "Verkehrsmuseum Dresden",
    "city": "Dresden",
@@ -731,7 +687,50 @@
    "price": "6,00–12,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/reif-fur-die-insel-warum-wir-reisen-175/",
-   "id": "2da8e5f009cb"
+   "id": "2da8e5f009cb",
+   "desc": "Warum reisen wir eigentlich? Die Sonderausstellung im Verkehrsmuseum Dresden lädt dazu ein, das Reisen als kulturelles, gesellschaftliches und persönliches Phänomen neu zu entdecken – von Fernweh und Urlaubsträumen bis hin zu Massentourismus und Zukunftsvisionen des Reisens. Die Besucherinnen und Besucher erwartet eine interaktive Reise durch Sehnsüchte, Erinnerungen und Perspektivwechsel."
+  },
+  {
+   "d": "2026-12-19",
+   "t": "10:00",
+   "title": "Weihnachten im Jägerhof",
+   "venue": "Museum für Sächsische Volkskunst",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Ausstellung",
+   "price": "5,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/weihnachten-im-jagerhof-14/",
+   "id": "29b26b171fe0",
+   "desc": "Alle Jahre wieder verwandelt sich das Museum für Sächsische Volkskunst zur stimmungsvollen Kulisse vorweihnachtlicher Erwartung. Dutzende duftende Weihnachtsbäume präsentieren sich in den Ausstellungsräumen des historischen Jägerhofs – fantasiereich geschmückt mit selbst Erdachtem und selbst Gefertigtem. Aus einer bunten Mischung aus Konzerten, Vorträgen und Lesungen besteht das Begleitprogramm der Vorweihnachtszeit; Familien schätzen besonders das Bastelangebot. Vom 28.11."
+  },
+  {
+   "d": "2026-12-19",
+   "t": "10:00",
+   "title": "Wie geht's? Die Ausstellung über mentale Gesundheit",
+   "venue": "Deutsches Hygiene-Museum",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Ausstellung",
+   "price": "Eintritt",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/wie-gehts-die-ausstellung-zu-mentaler-gesundheit-244/",
+   "id": "a61935447c6a",
+   "desc": "Die neue Sonderausstellung „Wie geht’s? im Deutschen Hygiene-Museum zeigt spannende Perspektiven auf das Zusammenspiel von körperlicher und psychischer Gesundheit, gesellschaftlichen Erwartungen und individueller Resilienz. Interaktiv, künstlerisch und bewegend lädt die Ausstellung dazu ein, der Frage „Wie geht’s?“ wirklich auf den Grund zu gehen – ein Thema, das uns alle betrifft."
+  },
+  {
+   "d": "2026-12-19",
+   "t": "10:00",
+   "title": "13. Dresdner Winter - Eisbahn & Wintergarten",
+   "venue": "Konzertplatz Weißer Hirsch",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Fest",
+   "price": "keine Preisangabe",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/13-dresdner-winter-eisbahn-wintergarten-36/",
+   "id": "c97c6989bf72",
+   "desc": "Ab dem 13. November 2026 verwandelt sich der Konzertplatz wieder in eine zauberhafte Winterlandschaft. Taucht mit Eurer Familie, Freunden oder Kollegen in unser Winter-Wunderland ein und erlebt abwechslungsreiche Stunden auf Dresdens romantischster Natureisbahn mit über 1.250 qm Eisfläche, drei separaten Eisstockbahnen, Feuerschalen, einem bunten Veranstaltungsprogramm und Leckereien aus der Konzertplatz-Küche."
   },
   {
    "d": "2026-12-19",
@@ -744,7 +743,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/weihnachtsmarkt-erfurt-52/",
-   "id": "9661f7bdf572"
+   "id": "9661f7bdf572",
+   "desc": "Der Erfurter Weihnachtsmarkt zieht jährlich über eine Million Besucher aus nah und fern an und gehört zu den traditionsreichsten Weihnachtsmärkten Deutschlands. Auch 2026 lädt er wieder dazu ein, die Adventszeit in ganz besonderer Atmosphäre zu genießen. Vor der einzigartigen Kulisse von Domplatz, Mariendom und Severikirche verwandelt sich Erfurt in ein funkelndes Weihnachtsparadies."
   },
   {
    "d": "2026-12-19",
@@ -960,7 +960,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/romantischer-weihnachtsmarkt-am-dresdner-residenzschloss-22/",
-   "id": "cfbbe56b0fc6"
+   "id": "cfbbe56b0fc6",
+   "desc": "Weihnachtsmarkt an der Südseite des Dresdner Schlosses Den ganzen Advent über lädt der Romantische Weihnachtsmarkt am Dresdner Schloss zum Bummeln ein. Er liegt an der Südseite des Residenzschlosses am Taschenberg, inmitten der historischen Kulisse der Dresdner Altstadt, und läuft bis Heiligabend. An den Ständen findest du erzgebirgische und sächsische Holzkunst, Kerzen und Herrnhuter Sterne, Keramik sowie Mützen, Schals, Socken und Handschuhe."
   },
   {
    "d": "2026-12-19",
@@ -987,21 +988,8 @@
    "price": "5,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/kader-attia-le-sacre-du-printemps-am-vorabend-des-krieges-32/",
-   "id": "1afe216e0895"
-  },
-  {
-   "d": "2026-12-19",
-   "t": "11:00",
-   "title": "Why so serious?",
-   "venue": "Galerie Waidspeicher",
-   "city": "Erfurt",
-   "km": 100,
-   "cat": "Ausstellung",
-   "price": "Preis an AK",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/why-so-serious-101/",
-   "id": "9867508bb313",
-   "desc": "Die Ausstellung „Why so serious?“ verzichtet auf die üblichen Verbotshinweise in Galerie- und Museumsräumen und bittet stattdessen, die ausgestellten Kunstwerke zu berühren, in die Hand zu nehmen oder auszuprobieren. Ob Hüpfburg, Schießbude, Tischtennisplatte oder Videospiel – Humor und Ironie dienen als Strategien, um allzu traditionelle Vorstellungen von Kunst als Teil einer unantastbaren Hochkultur in Frage zu stellen."
+   "id": "1afe216e0895",
+   "desc": "Die Ausstellung “Kader Attia: Le Sacre du Printemps – Am Vorabend des Krieges” ist in Zusammenarbeit mit dem Künstler Kader Attia (*1970) entstanden. Ausgehend von Igor Strawinskys berühmten Ballett “Le Sacre du Printemps”, das 1913 in Paris uraufgeführt wurde, wirft die Präsentation einen kritischen Blick auf die Verbindungen zwischen den historischen Avantgarden – wie Kubismus, Futurismus und Expressionismus – und der Wirkungsgeschichte des Ersten Weltkrieges."
   },
   {
    "d": "2026-12-19",
@@ -1030,6 +1018,20 @@
    "url": "https://rausgegangen.de/events/ausstellung-life-ticker-bildpublizistik-im-20-jahrhundert-17/",
    "id": "de594b6db566",
    "desc": "Vom 29. November 2026 bis 21. Februar 2027 zeigt die Kunsthalle Erfurt die Ausstellung „Life_Ticker. Bildpublizistik im 20. Jahrhundert“. Life_Ticker lädt zu einer ebenso dichten wie faszinierenden Reise durch 100 Jahre Fotografie und Bildjournalismus ein. Seit den 1920er-Jahren prägen fotografische Bilder unseren Blick auf die Welt – verbreitet durch Zeitschriften und Massenmedien, die zugleich Arbeitsgrundlage und Bühne für Fotografinnen und Fotografen waren."
+  },
+  {
+   "d": "2026-12-19",
+   "t": "11:00",
+   "title": "Why so serious?",
+   "venue": "Galerie Waidspeicher",
+   "city": "Erfurt",
+   "km": 100,
+   "cat": "Ausstellung",
+   "price": "Preis an AK",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/why-so-serious-101/",
+   "id": "9867508bb313",
+   "desc": "Die Ausstellung „Why so serious?“ verzichtet auf die üblichen Verbotshinweise in Galerie- und Museumsräumen und bittet stattdessen, die ausgestellten Kunstwerke zu berühren, in die Hand zu nehmen oder auszuprobieren. Ob Hüpfburg, Schießbude, Tischtennisplatte oder Videospiel – Humor und Ironie dienen als Strategien, um allzu traditionelle Vorstellungen von Kunst als Teil einer unantastbaren Hochkultur in Frage zu stellen."
   },
   {
    "d": "2026-12-19",
@@ -1138,7 +1140,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/finn-village-dorf-dresden-22/",
-   "id": "6ea4dd87fe00"
+   "id": "6ea4dd87fe00",
+   "desc": "Das Finn Village ist ein finnischer Weihnachtsmarkt in der Dresdner Innenstadt, am Dr.-Külz-Ring an der Südseite der Altmarkt-Galerie. Zwischen nordischen Kotas und einem Lagerfeuer erlebst du, wie Flammlachs am offenen Feuer gegart wird, und wärmst dich mit Glögi auf, dem finnischen Beerenglühwein in Rot, Weiß oder alkoholfrei. Organisiert wird der Markt von einem Team, das überwiegend aus Finninnen und Finnen oder Menschen mit finnischen Wurzeln besteht."
   },
   {
    "d": "2026-12-19",
@@ -1151,7 +1154,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/wintermarkt-687/",
-   "id": "90a75145e8f5"
+   "id": "90a75145e8f5",
+   "desc": "Es ist wieder soweit, die besinnliche Jahreszeit beginnt! Auch in diesem Jahr öffnet der Engelsburg Weihnachtsmarkt die Pforten vom 13.11. - 31.01. für euch. Neben Drinks und leckerem Essen wird es Freitags und Samstags Musik von wechselnden DJs für euch geben. Der Eintritt ist frei."
   },
   {
    "d": "2026-12-19",
@@ -1308,7 +1312,8 @@
    "price": "Auf Spendenbasis",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/vom-zauber-der-weihnachtszeit-4/",
-   "id": "ef3740f7e7be"
+   "id": "ef3740f7e7be",
+   "desc": "Spitzt eure Ohren und reibt euch die Augen! Bemerkt ihr ihn auch überall- den Weihnachtszauber? Wir erzählen euch vom Klang der Heimlichkeiten, von der Wärme der Manteltaschen, vom Duft der Gemütlichkeit und von all den kleinen und großen Helfern, die in der dunklen Zeit so manch zauberhafte Wunder vollbringen! Kommt und lauscht unseren vorweihnachtlichen Geschichten für Groß und Klein. Eine Kooperation HALLE 5 e. V. und ERZÄHLRAUM e. V. Weitere Infos: www.erzaehlraum.de"
   },
   {
    "d": "2026-12-19",
@@ -1321,7 +1326,8 @@
    "price": "20,00–42,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/medlz-weihnachtsleuchten-12/",
-   "id": "455151c0d914"
+   "id": "455151c0d914",
+   "desc": "Die A-cappella-Popband MEDLZ möchte in ihren Weihnachtskonzerten die Menschen aus dem oft stressigen Alltag entführen und sie in ganz andere Licht- und Klangwelten eintauchen lassen.Die MEDLZ, das sind Sabine Kaufmann, Nelly Palmowske, Juliane Köbe und Bianca Dolabella."
   },
   {
    "d": "2026-12-19",
@@ -1334,7 +1340,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-nachmittags-show-1400-uhr-1/",
-   "id": "902d35a86e59"
+   "id": "902d35a86e59",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-19",
@@ -1347,7 +1354,8 @@
    "price": "55,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/stars-glamour-weihnachtsrevue-60/",
-   "id": "26044c43d58b"
+   "id": "26044c43d58b",
+   "desc": "\"Stars & Glamour\" - die Weihnachtsrevue: vom 12.November bis 31.Dezember Der rote Teppich wird ausgerollt - unzählige Kristalle, schwindelerregende Eleganz und pure Extravaganz: „Stars & Glamour” entführt Sie in die glanzvolle Welt der großen Filmikonen und unvergesslichen Stars. Mit einer einzigartigen Mischung aus Travestie, Musik und fesselndem Entertainment wird die Bühne zur Leinwand für Ihre Träume. Ein Abend im Stil der großen Hollywood-Legenden."
   },
   {
    "d": "2026-12-19",
@@ -1360,7 +1368,8 @@
    "price": "12,50–27,50 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/der-tannenbaum-9/",
-   "id": "2598b574b077"
+   "id": "2598b574b077",
+   "desc": "Ein Weihnachtsmärchen aus Papier nach H. C. Andersen – für alle ab 4 Jahren. Ein kleiner Tannenbaum wuchs draußen im Walde an einem sonnigen Platz auf, und die Welt könnte nicht schöner sein. Die frische Luft tat ihm gut, die Vögel sangen, und ein Hase sprang über ihn hinweg. Aber der kleine Baum träumte so sehr davon, größer und älter zu werden."
   },
   {
    "d": "2026-12-19",
@@ -1387,7 +1396,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/offenes-zentrum-kostenlose-meditation-2/",
-   "id": "8ff91b701aa4"
+   "id": "8ff91b701aa4",
+   "desc": "Hier ist die Tür des Kadampa Meditationszentrums Dresden offen für alle, die sich das einfach mal anschauen wollen, Infos mitnehmen oder Fragen stellen wollen - zum Programm, zu Meditation & Buddhismus, und wie das im Leben helfen soll, auch wenn wir glauben nicht meditieren zu können. Jeder ist herzlich willkommen, unverbindlich vorbei zu schauen. Im Anschluss kann, wer mag, an einer kostenlosen 15-Min.-Meditation teilnehmen. Aktuelle Termine siehe Kalender, an ca."
   },
   {
    "d": "2026-12-19",
@@ -1400,18 +1410,6 @@
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261219-7",
    "id": "1818516c4ec5"
-  },
-  {
-   "d": "2026-12-19",
-   "t": "15:00",
-   "title": "Winter Träumerei - Klosterkirche Grimma - SOLD OUT",
-   "venue": "Klosterkirche Grimma",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/winter-traumerei-klosterkirche-grimma-0/",
-   "id": "dde94f36e6c6"
   },
   {
    "d": "2026-12-19",
@@ -1430,6 +1428,19 @@
   {
    "d": "2026-12-19",
    "t": "15:00",
+   "title": "Winter Träumerei - Klosterkirche Grimma - SOLD OUT",
+   "venue": "Klosterkirche Grimma",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/winter-traumerei-klosterkirche-grimma-0/",
+   "id": "dde94f36e6c6",
+   "desc": "Magische Lichter, kalte Temperaturen, feinste Deep & TechHouse Klänge... Wir laden ein – zur Winter TRÄUMEREI __________ 19.12.2026 von 15–23 Uhr __________ Liebe Winterfreunde, lasst uns gemeinsam das 4. Mal die Klosterkirche in Grimma zum Leben erwecken. Unter dem Motto „Elektronischer Weihnachtsmarkt“ erwarten euch viele kleine Highlights. Freut euch auf heiße Getränke, frische Speisen vom Grill & leckere Crêpes."
+  },
+  {
+   "d": "2026-12-19",
+   "t": "15:00",
    "title": "Jenaer Bläserweihnacht",
    "venue": "Volksbad Jena",
    "city": "Jena",
@@ -1438,7 +1449,8 @@
    "price": "25,40 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/jenaer-blaserweihnacht-0/",
-   "id": "d31bf59dafd0"
+   "id": "d31bf59dafd0",
+   "desc": "Festliche Einstimmung auf die schönsten Tage des Jahres mit der Brass Band BlechKLANG Wenn die ersten Lichter leuchten, der Duft von Weihnachten in der Luft liegt und die Vorfreude auf die Feiertage wächst, ist es Zeit für die Jenaer Bläserweihnacht. Am 19. Dezember lädt die Brass Band BlechKLANG zu einem festlichen Konzerterlebnis ins Volksbad Jena ein."
   },
   {
    "d": "2026-12-19",
@@ -1451,7 +1463,8 @@
    "price": "23,00–42,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/ein-herz-aus-schokolade-70/",
-   "id": "a10f021b0c59"
+   "id": "a10f021b0c59",
+   "desc": "Henri ist mit Leib und Seele Chocolatier, doch niemand in seiner Familie will den traditionsreichen Betrieb übernehmen. Dann verlässt ihn auch noch seine Frau. Das ist bitter – und plötzlich schmecken auch seine Pralinen so, denn Henri hat seinen Geschmackssinn verloren. Eine neue Liebe muss sein gebrochenes Schokoladenherz heilen, befindet sein Arzt und schaltet heimlich eine Kontaktanzeige. Henri wiederum gibt eine Stellenausschreibung auf."
   },
   {
    "d": "2026-12-19",
@@ -1464,20 +1477,8 @@
    "price": "29,70 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/meine-gute-3/",
-   "id": "e538add6949a"
-  },
-  {
-   "d": "2026-12-19",
-   "t": "15:00",
-   "title": "4. Erfurter Weihnachtscircus",
-   "venue": "Erfurter Weihnachtscircus",
-   "city": "Erfurt",
-   "km": 100,
-   "cat": "Bühne",
-   "price": "19,00–69,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/4-erfurter-weihnachtscircus-10/",
-   "id": "961f38bc266f"
+   "id": "e538add6949a",
+   "desc": "Die Flut steht unmittelbar bevor. Müller, Mayer, Schulzes und noch viele, viele mehr werden eingeladen, auf dem rettenden Schiff ihren Platz einzunehmen. Um an Bord gehen zu können scheint die menschliche Güte als Eintrittskarte zu genügen. Nichts Geringeres als die Rettung der Menschheit haben sich die tragikomischen Figuren der Compagnie Bodecker & Neander an diesem Theaterabend vorgenommen."
   },
   {
    "d": "2026-12-19",
@@ -1490,7 +1491,8 @@
    "price": "5,00–18,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/angstman-ab-8-j-19/",
-   "id": "71d7a996df30"
+   "id": "71d7a996df30",
+   "desc": "Angstmän von Hartmut El Kurdi Puppentheater ab 8 Jahre | Dauer: 70 Minuten Regie: Naemi Friedmann Bühne und Kostüme: Sarah Wolters Puppen: Melanie Sowa und Mario Hohmann Probenhospitanz: Anton Ole Zang Es spielen: Karoline Vogel, Heinrich Bennke, Paul S. Kemner Die neunjährige Jennifer ist allein zu Hause. Ihr Vater wohnt weit weg bei seiner neuen Familie und ihre Mutter muss spontan zur Nachtschicht ins Krankenhaus."
   },
   {
    "d": "2026-12-19",
@@ -1503,7 +1505,22 @@
    "price": "12,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/der-prinz-und-die-erbse-0/",
-   "id": "9529d495837d"
+   "id": "9529d495837d",
+   "desc": "Der Prinz und die Erbse am 19.12.2026 in Erfurt ► Alle Infos & Tickets auf Rausgegangen!"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "15:00",
+   "title": "4. Erfurter Weihnachtscircus",
+   "venue": "Erfurter Weihnachtscircus",
+   "city": "Erfurt",
+   "km": 100,
+   "cat": "Bühne",
+   "price": "19,00–69,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/4-erfurter-weihnachtscircus-10/",
+   "id": "961f38bc266f",
+   "desc": "Vom 12. Dezember 2026 bis zum 3. Januar 2027 ist der Erfurter Weihnachtscircus zurück.Und dieses Jahr wird alles noch intensiver.Internationale Artisten aus mehreren Ländern, moderne Showacts und Momente, bei denen man einfach nur staunt."
   },
   {
    "d": "2026-12-19",
@@ -1516,7 +1533,8 @@
    "price": "18,00–20,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/weihnachtskonzert-2026-1/",
-   "id": "ef95bafba3ff"
+   "id": "ef95bafba3ff",
+   "desc": "Wenn Weihnachten ist - stimmt Sie der Polizeichor Magdeburg wieder ein auf besinnliche Tage zum Jahresende 2026.https://polizeichor-magdeburg.jimdoweb.com/Einlass: 14:15 Uhr"
   },
   {
    "d": "2026-12-19",
@@ -1554,7 +1572,8 @@
    "price": "14,00–23,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/lumagica-magdeburg-78/",
-   "id": "c2f648f638ee"
+   "id": "c2f648f638ee",
+   "desc": "Weltpremiere in Magdeburg: Lumagica entführt mit „Magdeburger Märchenwelt“ in eine magische Lichtwelt Wenn der Herbst die letzten Blätter über die Wege trägt, die Luft klarer wird und die Dunkelheit früher über die Stadt hereinbricht, beginnt im Elbauenpark Magdeburg eine ganz besondere Zeit. Dann verwandelt sich der Park erneut in eine strahlende Fantasiewelt voller Farben, Klänge und Emotionen."
   },
   {
    "d": "2026-12-19",
@@ -1808,7 +1827,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/winter-markt-sektor-evoltuion-0/",
-   "id": "0287a82cdab2"
+   "id": "0287a82cdab2",
+   "desc": "Was hilft besser gegen die anstehende Kälte als ein Zwiebellook? Am 19.12.2026 von 16:00 bis 20:00 Uhr könnt ihr im Sektor Evolution auf unserem Flohmarkt shoppen, bis euer Geldbeutel glüht. Von Socken über Jacken und Taschen bis hin zu Vinyls wird alles dabei sein."
   },
   {
    "d": "2026-12-19",
@@ -1821,7 +1841,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/kleinster-weihnachtsmarkt-altreick-ganz-groes-weihnachtsgefu-23/",
-   "id": "aa9a383b5302"
+   "id": "aa9a383b5302",
+   "desc": "Unser kleiner Weihnachtsmarkt voller Weihnachtszauber geht dieses Jahr in die dritte Runde. In gemütlicher Atmosphäre im Innenhof eines Fachwerkhauses könnt ihr leckere Köstlichkeiten und jede Menge Weihnachtsstimmung genießen. Neben klassischem Glühwein dieses Jahr neu im Angebot auch Granatapfel- und Pflaumenglühwein. Außerdem Leckeres vom Grill, Knoblauchbaguettes, Mandeln und kleine Süßigkeiten. Schnappt Euch Freunde und Bekannte und kommt vorbei."
   },
   {
    "d": "2026-12-19",
@@ -1834,7 +1855,8 @@
    "price": "8,00–16,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/drei-kleine-schweinchen-ua-6/",
-   "id": "adddc6c56932"
+   "id": "adddc6c56932",
+   "desc": "Sie bauen ein Haus aus Stroh, eins aus Holz und eins aus Stein. Dann kommt der Wolf und pustet die Häuser weg. – Das ist die Geschichte der drei kleinen Schweine. Aber war das wirklich so? Stimmt nicht, sagt der Wolf, und er erzählt die Geschichte, wie er sie erlebt hat. In seinem schönen Garten sitzt der junge Wolf ganz allein. Die anderen Wölfe sind viel schneller als er. Aber vielleicht gehen kleine Schweinchen die Dinge viel langsamer an, denkt der Wolf."
   },
   {
    "d": "2026-12-19",
@@ -1847,7 +1869,8 @@
    "price": "8,00–16,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/spuk-unterm-riesenrad-16/",
-   "id": "eb2aaf27f0c5"
+   "id": "eb2aaf27f0c5",
+   "desc": "Die Geschwister Keks, Umbo und Tammi kennen die Dresdner Geisterbahn ihrer Oma in- und auswendig. Die quietschenden Monster mit den gruseligen Gesichtern jagen ihnen keinen Schrecken mehr ein. Doch als die Geschwister die menschengroßen Geisterbahnfiguren nach einer Puddingschlacht in der Elbe waschen wollen, erwachen die Hexe Emma, der Riese und das Rumpelstilzchen plötzlich zum Leben."
   },
   {
    "d": "2026-12-19",
@@ -1873,7 +1896,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/balkan-strings-winter-tunes-weltmusik-weihnacht-mit-the-stri-1/",
-   "id": "e73603bdc490"
+   "id": "e73603bdc490",
+   "desc": "Wenn der erste Frost die Fensterscheiben ziert und die Dunkelheit früher einkehrt, beginnt eine Zeit, die nach Einkehr und Wärme ruft. Wir laden Sie ein zu einer besonderen Konzertreihe in der Adventszeit – ein musikalisches Innehalten zwischen Kerzenschein, Klang und dem Duft von Glühwein. Freuen Sie sich auf traditionelle Weihnachtslieder aus Deutschland, England, Russland, Amerika und dem Libanon – zart, geheimnisvoll und leuchtend wie Schneekristalle im Winterlicht."
   },
   {
    "d": "2026-12-19",
@@ -1883,10 +1907,11 @@
    "city": "Magdeburg",
    "km": 100,
    "cat": "Bühne",
-   "price": "25,20–28,50 €",
+   "price": "25,20–31,60 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/der-traumzauberbaum-18/",
-   "id": "9d614dc60fca"
+   "id": "9d614dc60fca",
+   "desc": "Der Traumzauberbaum am 19.12.2026 in Magdeburg ► Alle Infos & Tickets auf Rausgegangen!"
   },
   {
    "d": "2026-12-19",
@@ -1952,7 +1977,8 @@
    "price": "15,90–24,90 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/christmas-garden-dresden-178/",
-   "id": "131d00031b9f"
+   "id": "131d00031b9f",
+   "desc": "Zwischen Bäumen und Lichtinstallationen sieht ein Winterspaziergang plötzlich nach viel mehr aus als nur nach einer Runde im Park. Im Christmas Garden Dresden gehst Du durch eine weihnachtlich beleuchtete Anlage und kannst zwischendurch warme Drinks holen 🤶🏻"
   },
   {
    "d": "2026-12-19",
@@ -2057,7 +2083,8 @@
    "price": "12,10 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/das-letzte-schaf-0/",
-   "id": "03b1a52a757d"
+   "id": "03b1a52a757d",
+   "desc": "In einer dunklen Nacht landet eine riesige, leuchtende Erscheinung mitten auf dem Feld. Als am nächsten Morgen zwei Schafe erwachen, steht ein neuer Stern am Himmel und die Hirten sind verschwunden. Die Schafe sind mutterseelenallein! Es stellt sich heraus, dass in der Nacht ein ganz besonderes Kind geboren wurde, ein Kind, das später angeblich mal die Welt retten soll. Die Schafe wollen sich auf den Weg zu dem Baby machen."
   },
   {
    "d": "2026-12-19",
@@ -2070,7 +2097,8 @@
    "price": "26,00–33,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/tunnel-in-sicht-20/",
-   "id": "0c54c6c51fde"
+   "id": "0c54c6c51fde",
+   "desc": "TUNNEL IN SICHTLachen wenns zum Heulen istEin Kabarettstück von Wolfgang SchallerAuf einem Bahnsteig warten die arbeitslose Schweinsohrverkäuferin Dörte, die Superstar werden will (Birgit Schaller), der Doktor in spe Walentin Karl, der immer Bescheid weiß (Alexander Pluquett), und der Sachse Fridolin Kasper, dessen Firma Särge & Co es immer gut geht, wenn es anderen schlecht geht (Frank Weiland). Inmitten aller Krisen heißt ihr Motto: Lachen, wenns zum Heulen ist."
   },
   {
    "d": "2026-12-19",
@@ -2109,7 +2137,8 @@
    "price": "Link",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/1-show-comedyflash-die-stand-up-comedy-show-6/",
-   "id": "99c08ef7b88d"
+   "id": "99c08ef7b88d",
+   "desc": "1. SHOW • COMEDYFLASH • Die Stand Up Comedy Show SAMSTAG, 19.12. • 17:30 UHR LIVE Stand Up Comedy in Erfurt! ᴛɪᴄᴋᴇᴛ ʟɪɴᴋ ɪɴ ʙɪᴏ Wir zeigen euch einen Mix aus erfahrenen Profi-Comedians und den heißesten Newcomern der deutschen Comedy-Szene. Comedyflash - bekannt aus TikTok und Instagram, die junge authentische Comedy-Show."
   },
   {
    "d": "2026-12-19",
@@ -2140,19 +2169,6 @@
   {
    "d": "2026-12-19",
    "t": "18:00",
-   "title": "Comedy Happy Hour | Eine Stunde Comedy",
-   "venue": "Moritzbastei",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "10,00–12,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/comedy-happy-hour-eine-stunde-comedy-74/",
-   "id": "5ca6455e3bd6"
-  },
-  {
-   "d": "2026-12-19",
-   "t": "18:00",
    "title": "Spieglein, Spieglein, halt's Maul, wir müssen nachdenken",
    "venue": "Schauspiel Leipzig",
    "city": "Leipzig",
@@ -2166,6 +2182,20 @@
   {
    "d": "2026-12-19",
    "t": "18:00",
+   "title": "Comedy Happy Hour | Eine Stunde Comedy",
+   "venue": "Moritzbastei",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "Abgesagt",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/comedy-happy-hour-eine-stunde-comedy-74/",
+   "id": "5ca6455e3bd6",
+   "desc": "Im Karli Comedy Club Leipzig bringt die Comedy Happy Hour regelmäßig frische Newcomer:innen auf die Bühne, die mit ihrem modernen Stand-up Lustige Impulse setzen. Hier erlebst du knackige 60 Minuten voller Witz und Vielfalt mitten in einer entspannten Lounge-Atmosphäre. Schau gern auf Instagram vorbei, um die Acts des Abends zu entdecken 🎤🍻"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "18:00",
    "title": "GLOWMARKT by Zwielicht",
    "venue": "GegenüBar",
    "city": "Leipzig",
@@ -2174,7 +2204,8 @@
    "price": "Auf Spendenbasis",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/glowmarkt-by-zwielicht-0/",
-   "id": "17841f6c9939"
+   "id": "17841f6c9939",
+   "desc": "https://www.instagram.com/zwielicht.ig/ Die Zwielichter treiben ihr Unwesen und laden zu einem Fest des Lichts ein. Mit euch wollen wir eine gemütliche Atmosphäre schaffen, mit Glühwein die Seele erwärmen und in unseren winterlichen Workshops der Kreativität freien Lauf lassen. Ihr könnt euch an unserem Lagerfeuer aufwärmen und ansonsten auf dem Dancefloor zwischen Neonlichtern und glitzernden Synths die Füße warm tanzen."
   },
   {
    "d": "2026-12-19",
@@ -2187,7 +2218,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/geburtstagskaraoke-feat-5-engel-fur-tobi-0/",
-   "id": "627218a42c5e"
+   "id": "627218a42c5e",
+   "desc": "Wie jedes Jahr möchte euer Karaoke-Host Tobias seinen Ehrentag wieder im Lokomov feiern. Dieses Jahr wird auch wieder musikalisch begleitet durch begnadete Sängerinnen, die einige Geburtstags-Ständchen darbieten werden. Danach geht es ganz klassisch in den Abend mit offener Karaoke für alle! 18:00 - 21:30 Uhr Liveauftritte (Gesang mit DJ zur Begleitung) Ab 22 Uhr Start reguläres Karaoke"
   },
   {
    "d": "2026-12-19",
@@ -2200,7 +2232,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/neustadter-advent-18/",
-   "id": "2eaa1ec32d5b"
+   "id": "2eaa1ec32d5b",
+   "desc": "Ein romantisch illuminiertes Gründer- und Szeneviertel, sinnlicher Kerzenschein auf den Weihnachtsmärkten und an den herausgeputzten Ständen Kunsthandwerkliches, klassische und historische Geschenkideen: Das ist der Neustädter Advent in der Dresdner Neustadt. Die Erzgebirge-Pyramide zeigt ihr kunstfertiges Gesicht, und gemütliche Sitzgruppen laden ein, in besinnlicher Atmosphäre den festlichen Klängen von Chören und Bläsergruppen zu lauschen."
   },
   {
    "d": "2026-12-19",
@@ -2347,19 +2380,6 @@
   {
    "d": "2026-12-19",
    "t": "19:00",
-   "title": "Leise rieselt der Putz - Ein Theaterkurs bricht aus",
-   "venue": "Beyerhaus Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "12,00–15,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/leise-rieselt-der-putz-ein-theaterkurs-bricht-aus-0/",
-   "id": "c9a3ea0dd466"
-  },
-  {
-   "d": "2026-12-19",
-   "t": "19:00",
    "title": "Alte Weihnachtslieder Neu - Christian Steyer & Der Berliner Solistenchor",
    "venue": "Evangelisch Reformierte Kirche zu Leipzig",
    "city": "Leipzig",
@@ -2416,6 +2436,20 @@
   {
    "d": "2026-12-19",
    "t": "19:00",
+   "title": "Leise rieselt der Putz - Ein Theaterkurs bricht aus",
+   "venue": "Beyerhaus Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "12,00–15,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/leise-rieselt-der-putz-ein-theaterkurs-bricht-aus-0/",
+   "id": "c9a3ea0dd466",
+   "desc": "Leise rieselt der PutzEin Theaterkurs bricht ausAlle Jahre wieder trifft sich die Familie Krause zum Weihnachtsfest. Und alle Jahre wieder liegen die Nerven blank. Opa Willi zweifelt an der Erziehung der neuen Generation, alte Konflikte kommen auf den Tisch und Enkelin Iris sorgt mit ihrem ganz eigenen Weihnachtsgeschenk für zusätzlichen Wirbel, denn sie hat kurzerhand beschlossen, einen obdachlosen Mann mit nach Hause zu bringen.Zwischen Familiengeheimnissen und den …"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "19:00",
    "title": "PASSION - Die Dinnershow 26/27",
    "venue": "Stadtbad Leipzig",
    "city": "Leipzig",
@@ -2451,7 +2485,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-abend-show-1900-uhr-10/",
-   "id": "216df9fc2cc1"
+   "id": "216df9fc2cc1",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-19",
@@ -2464,7 +2499,8 @@
    "price": "95,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/magische-weihnachten-die-dinnershow-15/",
-   "id": "1ca10e132a9e"
+   "id": "1ca10e132a9e",
+   "desc": "Magische Weihnachten Der charmante Franzose \"Kylian\" verschmilzt mit scheinbar unmöglichen Vorhersagen, Körper erzählen Geschichten, die der Verstand kaum greifen kann, und jeder einzelne Moment fordert die Wahrnehmung Ihres Publikums heraus. Mit einem entschieden modernen und immersiven Ansatz erfinden Kylian & Mkos die klassischen Codes der Magie völlig neu."
   },
   {
    "d": "2026-12-19",
@@ -2611,7 +2647,8 @@
    "price": "15,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/actiondrama-improtheater-planlos-der-improabend-0/",
-   "id": "377e7b847dd3"
+   "id": "377e7b847dd3",
+   "desc": "Beim Improvisationstheater entstehen Geschichten im Zauber des Moments – ohne Drehbuch, aber mit viel Kreativität, Spontaneität und Teamgeist. Es gibt kein Skript, nur die unumschränkte Herrschaft von spontaner Fantasie. Bei dieser Theaterform erleben jedes Stück und jede Szene an diesem Abend ihre Erst- und Letztaufführung zugleich. Wir möchten euch zeigen, wie schreiend komisch, wie spannend und wie rührend Improtheater sein kann - und wie viel mehr noch darin steckt."
   },
   {
    "d": "2026-12-19",
@@ -2624,7 +2661,8 @@
    "price": "3,50–26,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/weihnachts-impro-show-0/",
-   "id": "14054c40a1e0"
+   "id": "14054c40a1e0",
+   "desc": "Improtheater zu Weihnachten. Szenen aus einer wilden Zeit. Die Zeit kommt wieder schneller als gedacht, zu der man die Lichtlein anzündet und Geschenke bastelt. Im Fernsehen haben alle Filme, Serien und Talk-Shows irgendwie mit Weihnachten zu tun. Gefühlt sieht man jedes Jahr die gleichen Geschichten."
   },
   {
    "d": "2026-12-19",
@@ -2650,7 +2688,8 @@
    "price": "Link",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/2-show-comedyflash-die-stand-up-comedy-show-7/",
-   "id": "49c6b16076cf"
+   "id": "49c6b16076cf",
+   "desc": "2. SHOW • COMEDYFLASH • Die Stand Up Comedy Show SAMSTAG, 19.12. • 19:30 UHR LIVE Stand Up Comedy in Erfurt! ᴛɪᴄᴋᴇᴛ ʟɪɴᴋ ɪɴ ʙɪᴏ Wir zeigen euch einen Mix aus erfahrenen Profi-Comedians und den heißesten Newcomern der deutschen Comedy-Szene. Comedyflash - bekannt aus TikTok und Instagram, die junge authentische Comedy-Show."
   },
   {
    "d": "2026-12-19",
@@ -2663,7 +2702,8 @@
    "price": "34,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/alles-auer-kontrolle-26/",
-   "id": "6f3f3fd81423"
+   "id": "6f3f3fd81423",
+   "desc": "Das neue politisch-satirische Kabarettprogramm zur Spielzeit 2026-2027mit Thomas Müller & Hans-Günther PölitzREGIE: Matthias SchwarzmüllerFrüher hatten wir nichts. Außer Kontrolle.Heute haben wir alles."
   },
   {
    "d": "2026-12-19",
@@ -2689,7 +2729,8 @@
    "price": "30,90 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/travestie-total-9/",
-   "id": "759c67699ed4"
+   "id": "759c67699ed4",
+   "desc": "Am 19. Dezember kommen Sally Williams & Joline Ready zurück in die grüne Zitadelle mit ihrem neuen Programm. Gastkünstler Andy Maine ist wieder mit dabei, als Chansonsänger & Kunstpfeifer begeisterte er bereits vor 4 Jahren das Publikum.Sally & Joline präsentieren zum 50. Jubiläum Discomusik aus Germany, die damals die halbe Welt erobert hat. Es gibt einen Kriminalfall aus der Welt der Oper und eine echte Hexe, denn Märchen gehören zur Weihnachtszeit dazu."
   },
   {
    "d": "2026-12-19",
@@ -2702,7 +2743,8 @@
    "price": "18,00–20,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/die-kammerspiele-magdeburg-zu-gast-im-literaturhaus-1/",
-   "id": "17d6d362ac55"
+   "id": "17d6d362ac55",
+   "desc": "Die Kammerspiele Magdeburg zu Gast im Literaturhaus am 19.12.2026 in Magdeburg ► Alle Infos & Tickets auf Rausgegangen!"
   },
   {
    "d": "2026-12-19",
@@ -2889,7 +2931,8 @@
    "price": "19,00–21,90 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/singalong-das-groe-mitsing-event-weihnachtslieder-37/",
-   "id": "0c9eef7c03c9"
+   "id": "0c9eef7c03c9",
+   "desc": "Bist du bereit für ein tolles Mitsing-Event in Leipzig? SingAlong - Das große Mitsing-Event lädt dich ein, gemeinsam mit Hunderten von Menschen die größten Hits der Weihnachtszeit zu singen1 Die Songauswahl und der Moderator vor Ort sorgen für ein unvergessliches Mitsing-Erlebnis! Alle Songtexte werden zum Mitsingen auf einer großen Leinwand visualisiert."
   },
   {
    "d": "2026-12-19",
@@ -2916,7 +2959,8 @@
    "price": "20,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/sogno-numero-sette-4/",
-   "id": "930ddf27845a"
+   "id": "930ddf27845a",
+   "desc": "Ein Roadtrip durch reale und imaginierte Landschaften: schmel-zende Gletscher, der Amazonas, mediterrane Inseln, verlassene Dörfer. Räume, die sich im Wandel befinden und zugleich als Pro-jektionsflächen dienen."
   },
   {
    "d": "2026-12-19",
@@ -2942,7 +2986,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/christian-muller-quartett-0/",
-   "id": "13aa335b9b2a"
+   "id": "13aa335b9b2a",
+   "desc": "Das Christian Müller Quartett ist ein Berliner Ensemble rund um den Bassisten und Komponisten Christian Müller. Die Band bewegt sich musikalisch zwischen zeitgenössischem Jazz, klassischer Klangsprache und der rohen Energie von Alternative Rock – eine Mischung aus durchdachter Komposition und freier Improvisation. Die Kompositionen sind geprägt von komplexen Rhythmen, dunklen Harmonien und einer melancholischen Note, die aber stets hoffnungsvoll endet."
   },
   {
    "d": "2026-12-19",
@@ -2955,7 +3000,8 @@
    "price": "18,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/lametta-lasziv-2/",
-   "id": "827c60a9f20c"
+   "id": "827c60a9f20c",
+   "desc": "Lametta Lasziv ist eine außergewöhnliche Geschichte rund um das Weihnachtsfest.Sie kreist um Lametta, die schöne junge Frau aus dem Osten, die im Westen ein Vermögen macht, als sie begreift, dass Weihnachten ein Fest der käuflichen Liebe und der funkelnden Gelüste ist. Bei genauerem Hinsehen wird klar: Lametta bedient nicht, was wir im klassischen Sinne unter Prostitution verstehen."
   },
   {
    "d": "2026-12-19",
@@ -2968,7 +3014,8 @@
    "price": "Abgesagt",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/winterabend-0/",
-   "id": "3439a029576f"
+   "id": "3439a029576f",
+   "desc": "„Der Winter ist meine heimliche Liebe als Reisezeit. Vielleicht, weil dann die Natur die Menschen dazu bewegt, näher zusammen zu rücken um wundervolle Schauspiele zu betrachten, wie das erhabene Nordlicht in Skandinavien oder die Mittagssonne im endlos blauen Himmel im großen Himalaya.“Krishn Kypke ist Musiker und Weltenentdecker."
   },
   {
    "d": "2026-12-19",
@@ -2994,7 +3041,8 @@
    "price": "26,30 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/jindrich-staidel-combo-1/",
-   "id": "a62136476499"
+   "id": "a62136476499",
+   "desc": "Jindrich Staidel Combo am 19.12.2026 in Dresden ► Alle Infos & Tickets auf Rausgegangen!"
   },
   {
    "d": "2026-12-19",
@@ -3034,7 +3082,8 @@
    "price": "23,00–32,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/eine-nase-voll-schnee-42/",
-   "id": "2135a9207322"
+   "id": "2135a9207322",
+   "desc": "Beatrice Thron und Tom Dewulf bündeln ihre Kräfte – und servieren ein Weihnachtsspecial der besonderen Art! Mit treffsicherem Witz und musikalischen Highlights nehmen sie die festliche Jahreszeit aufs Korn: von Geschenkestress über Familienwahnsinn bis zur Frage, ob Besinnlichkeit heutzutage nicht vor allem im Glühweinbecher zu finden ist."
   },
   {
    "d": "2026-12-19",
@@ -3060,7 +3109,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/karaoke-sekt-22/",
-   "id": "3f73eefa2181"
+   "id": "3f73eefa2181",
+   "desc": "KARAOKE & SEKT SAMSTAG, 19.12. • 22 UHR EINTRITT FREI Mikro an, Hemmungen aus. Karaoke & Sekt – sing, was du fühlst (oder was du vergessen hast zu üben). Lip Sync mit Drama, Acapella mit Mut, Chor mit Chaos – alles erlaubt, alles geil. Sekttag: prickelnder Secco & Secco Mische zum Sonderpreis bis die Stimmbänder lächeln. Wer nicht singen will, spielt vorn den Helden am Kicker oder philosophiert beim Schach."
   },
   {
    "d": "2026-12-19",
@@ -3153,7 +3203,8 @@
    "price": "10,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/winterleuchten-45/",
-   "id": "138cb74c6cb3"
+   "id": "138cb74c6cb3",
+   "desc": "In den dunklen Wintertagen erstrahlt der egapark in leuchtenden Farben. Zauberhafte Lichtskulpturen und stimmungsvolle Leuchtelemente warten darauf, auf einem 3 km langen Rundgang entdeckt zu werden. Flanieren Sie vom Haupteingang, entlang der großen Wiese, über Danakil bis hin zum Rosengarten und dem Deutschen Gartenbaumuseum."
   },
   {
    "d": "2026-12-20",
@@ -3237,20 +3288,6 @@
   {
    "d": "2026-12-20",
    "t": "10:00",
-   "title": "Sonderausstellung AL DENTE. Pasta & Design",
-   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/sonderausstellung-al-dente-past-design-37/",
-   "id": "7ed796ee1a25",
-   "desc": "Was hat Pasta mit Design zu tun? Pasta ist ein Produkt, das nur in großen Mengen Sinn macht, denn von einer Nudel allein ist noch niemand satt, geschweige denn glücklich geworden. Pasta ist ein Paradebeispiel für ein Erzeugnis aus der seriellen Massenfertigung. Design als schöpferische Tätigkeit macht aus dem undefinierten Teig ein formschönes, kulinarisch adäquates Lebensmittel, das heute weltweit auf die Teller kommt."
-  },
-  {
-   "d": "2026-12-20",
-   "t": "10:00",
    "title": "Sonderausstellung \"Liebe auf den ersten Blick\"",
    "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
    "city": "Leipzig",
@@ -3261,6 +3298,20 @@
    "url": "https://rausgegangen.de/events/sonderausstellung-liebe-auf-den-ersten-blick-21/",
    "id": "5fd273f2dc5a",
    "desc": "Das Museum zeigt Kunst, Design und Fotografien des Sammlers Prof. Jochen Voigt. Im Zentrum der Ausstellung stehen frühe Fotografieverfahren, Handzeichnungen, Aquarellen und Radierungen des 19. Jahrhunderts sowie Industriedesign der 1920er und 30er Jahre."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "10:00",
+   "title": "Sonderausstellung AL DENTE. Pasta & Design",
+   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/sonderausstellung-al-dente-past-design-37/",
+   "id": "7ed796ee1a25",
+   "desc": "Was hat Pasta mit Design zu tun? Pasta ist ein Produkt, das nur in großen Mengen Sinn macht, denn von einer Nudel allein ist noch niemand satt, geschweige denn glücklich geworden. Pasta ist ein Paradebeispiel für ein Erzeugnis aus der seriellen Massenfertigung. Design als schöpferische Tätigkeit macht aus dem undefinierten Teig ein formschönes, kulinarisch adäquates Lebensmittel, das heute weltweit auf die Teller kommt."
   },
   {
    "d": "2026-12-20",
@@ -3461,32 +3512,6 @@
   {
    "d": "2026-12-20",
    "t": "10:00",
-   "title": "Weihnachtsmarkt an der Frauenkirche",
-   "venue": "Frauenkirche Dresden",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Markt",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/weihnachtsmarkt-an-der-frauenkirche-53/",
-   "id": "b4fd25128b95"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "10:00",
-   "title": "Dresdner Striezelmarkt",
-   "venue": "Altmarkt Dresden",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Markt",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/dresdner-striezelmarkt-80/",
-   "id": "d98d78303bb9"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "10:00",
    "title": "13. Dresdner Winter - Eisbahn & Wintergarten",
    "venue": "Konzertplatz Weißer Hirsch",
    "city": "Dresden",
@@ -3495,20 +3520,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/13-dresdner-winter-eisbahn-wintergarten-37/",
-   "id": "bdccc56625c7"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "10:00",
-   "title": "Dresdner Augustusmarkt",
-   "venue": "Neustädter Markt Dresden",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Markt",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/dresdner-augustusmarkt-25/",
-   "id": "e968c7292531"
+   "id": "bdccc56625c7",
+   "desc": "Ab dem 13. November 2026 verwandelt sich der Konzertplatz wieder in eine zauberhafte Winterlandschaft. Taucht mit Eurer Familie, Freunden oder Kollegen in unser Winter-Wunderland ein und erlebt abwechslungsreiche Stunden auf Dresdens romantischster Natureisbahn mit über 1.250 qm Eisfläche, drei separaten Eisstockbahnen, Feuerschalen, einem bunten Veranstaltungsprogramm und Leckereien aus der Konzertplatz-Küche."
   },
   {
    "d": "2026-12-20",
@@ -3521,7 +3534,36 @@
    "price": "5,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/weihnachten-im-jagerhof-15/",
-   "id": "29100425a4b0"
+   "id": "29100425a4b0",
+   "desc": "Alle Jahre wieder verwandelt sich das Museum für Sächsische Volkskunst zur stimmungsvollen Kulisse vorweihnachtlicher Erwartung. Dutzende duftende Weihnachtsbäume präsentieren sich in den Ausstellungsräumen des historischen Jägerhofs – fantasiereich geschmückt mit selbst Erdachtem und selbst Gefertigtem. Aus einer bunten Mischung aus Konzerten, Vorträgen und Lesungen besteht das Begleitprogramm der Vorweihnachtszeit; Familien schätzen besonders das Bastelangebot. Vom 28.11."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "10:00",
+   "title": "Dresdner Augustusmarkt",
+   "venue": "Neustädter Markt Dresden",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Markt",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/dresdner-augustusmarkt-25/",
+   "id": "e968c7292531",
+   "desc": "Der Augustusmarkt ist der internationale Weihnachtsmarkt in der Inneren Neustadt von Dresden und erstreckt sich auf rund 500 Metern entlang der Hauptstraße, vom Neustädter Markt mit dem Goldenen Reiter bis zum Albertplatz. Sein Markenzeichen sind die weiß-golden illuminierten Pagodenzelte, die der Flaniermeile in der Adventszeit und bis in die ersten Tage des neuen Jahres ein festliches Bild geben."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "10:00",
+   "title": "Dresdner Striezelmarkt",
+   "venue": "Altmarkt Dresden",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Markt",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/dresdner-striezelmarkt-80/",
+   "id": "d98d78303bb9",
+   "desc": "Der Pflaumentoffel grinst unterm Zylinder, und plötzlich ist klar, warum dieser Weihnachtsmarkt so viele Leute seit Jahren wieder anzieht. Dazu kommt handgemachtes aus dem Erzgebirge statt bloßer Deko von der Stange 🤶🏻"
   },
   {
    "d": "2026-12-20",
@@ -3534,20 +3576,22 @@
    "price": "Eintritt",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/wie-gehts-die-ausstellung-zu-mentaler-gesundheit-245/",
-   "id": "3088d40dc40a"
+   "id": "3088d40dc40a",
+   "desc": "Die neue Sonderausstellung „Wie geht’s? im Deutschen Hygiene-Museum zeigt spannende Perspektiven auf das Zusammenspiel von körperlicher und psychischer Gesundheit, gesellschaftlichen Erwartungen und individueller Resilienz. Interaktiv, künstlerisch und bewegend lädt die Ausstellung dazu ein, der Frage „Wie geht’s?“ wirklich auf den Grund zu gehen – ein Thema, das uns alle betrifft."
   },
   {
    "d": "2026-12-20",
    "t": "10:00",
-   "title": "Ich bin ein Sender... Die Zeichnungen von Joseph Beuys",
-   "venue": "Kupferstich-Kabinett",
+   "title": "Weihnachtsmarkt an der Frauenkirche",
+   "venue": "Frauenkirche Dresden",
    "city": "Dresden",
    "km": 100,
-   "cat": "Ausstellung",
-   "price": "18,00 €",
+   "cat": "Markt",
+   "price": "frei",
    "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/ich-bin-ein-sender-die-zeichnungen-von-joseph-beuys-50/",
-   "id": "b8078c5df856"
+   "url": "https://rausgegangen.de/events/weihnachtsmarkt-an-der-frauenkirche-53/",
+   "id": "b4fd25128b95",
+   "desc": "Der Traditionelle Weihnachtsmarkt an der Frauenkirche liegt mitten in der Dresdner Altstadt, in der Münzgasse direkt neben der Frauenkirche. Der Markt ist vor allem für traditionelle Handwerkskunst bekannt, allen voran für erzgebirgische Volkskunst. Schon von Weitem siehst du die große Glühweinpyramide, die den Markt in festliches Licht taucht."
   },
   {
    "d": "2026-12-20",
@@ -3560,20 +3604,8 @@
    "price": "18,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/krypto-was-55/",
-   "id": "8062f01d82a9"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "10:00",
-   "title": "Reif für die Insel – Warum wir reisen.",
-   "venue": "Verkehrsmuseum Dresden",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Ausstellung",
-   "price": "6,00–12,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/reif-fur-die-insel-warum-wir-reisen-176/",
-   "id": "fb63c0c8a604"
+   "id": "8062f01d82a9",
+   "desc": "Was hat ein Chiffriergerät aus dem 16. Jahrhundert mit Kryptowerten zu tun? Und warum können historische Banknoten helfen, heutige Stablecoins besser zu verstehen? Die Sonderausstellung „Krypto, was?“ verfolgt historische Meilensteine der Kryptografie, der Rechentechnik und der globalen Vernetzung und gewährt Einblicke in den heutigen heterogenen Kryptomarkt, der auf diesen technologischen Grundlagen basiert."
   },
   {
    "d": "2026-12-20",
@@ -3599,7 +3631,36 @@
    "price": "14,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/correggio-beruhrend-menschlich-60/",
-   "id": "51e9409866ba"
+   "id": "51e9409866ba",
+   "desc": "Die Werke von Antonio Allegri, genannt Correggio (um 1489—1534), zählen zu den originellsten künstlerischen Leistungen der italienischen Renaissance. Seine religiösen und profan-erotischen Gemälde faszinieren durch den geschickten Einsatz von Licht und Schatten und die lebhafte Anmut und Sinnlichkeit seiner Figuren. Damit prägte er das Schaffen von Künstlern seiner Zeit und späterer Jahrhunderte, darunter Parmigianino, Peter Paul Rubens und Anton Raphael Mengs."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "10:00",
+   "title": "Ich bin ein Sender... Die Zeichnungen von Joseph Beuys",
+   "venue": "Kupferstich-Kabinett",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Ausstellung",
+   "price": "18,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/ich-bin-ein-sender-die-zeichnungen-von-joseph-beuys-50/",
+   "id": "b8078c5df856",
+   "desc": "Joseph Beuys (1921–1986) zählt zu den bedeutendsten Künstlern der deutschen Nachkriegszeit. Als Zeichner, Bildhauer, Aktions- und Installationskünstler sowie als Lehrer und Denker entwickelte er einen erweiterten Kunstbegriff, der Kunst auch als gesellschaftliche Gestaltungskraft verstand."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "10:00",
+   "title": "Reif für die Insel – Warum wir reisen.",
+   "venue": "Verkehrsmuseum Dresden",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Ausstellung",
+   "price": "6,00–12,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/reif-fur-die-insel-warum-wir-reisen-176/",
+   "id": "fb63c0c8a604",
+   "desc": "Warum reisen wir eigentlich? Die Sonderausstellung im Verkehrsmuseum Dresden lädt dazu ein, das Reisen als kulturelles, gesellschaftliches und persönliches Phänomen neu zu entdecken – von Fernweh und Urlaubsträumen bis hin zu Massentourismus und Zukunftsvisionen des Reisens. Die Besucherinnen und Besucher erwartet eine interaktive Reise durch Sehnsüchte, Erinnerungen und Perspektivwechsel."
   },
   {
    "d": "2026-12-20",
@@ -3612,7 +3673,8 @@
    "price": "6,00–12,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dauerausstellungen-975/",
-   "id": "39ccbf7e9e82"
+   "id": "39ccbf7e9e82",
+   "desc": "Im Verkehrsmuseum Dresden erwartet euch eine spannende Reise durch die Welt der Mobilität – mitten im Herzen der Dresdner Altstadt. Die vier ständigen Ausstellungen zeigen, wie sich Verkehr und Technik über Jahrhunderte entwickelt haben – zu Wasser, in der Luft, auf der Straße und auf der Schiene. Der Straßenverkehr erzählt von 200 Jahren Mobilitätsgeschichte und verbindet historische Perspektiven mit Zukunftsfragen."
   },
   {
    "d": "2026-12-20",
@@ -3625,7 +3687,8 @@
    "price": "5,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/glanzend-gepragt-15/",
-   "id": "89ac84752475"
+   "id": "89ac84752475",
+   "desc": "Geprägt, gestanzt, bedruckt – Papiere mit Metallbeschichtung wurden auf vielfältige Weise eingesetzt, vor allem zu dekorativen Zwecken: als Borten oder Einfassungen, auf Alltagsgegenständen wie Spielverpackungen, Leuchtengeln und Souvenirbildern oder auch als Etiketten für zahlreiche Werbeartikel. Ab der Mitte des 19. Jahrhunderts erlebten die mechanischen Herstellungsverfahren dafür eine rasante Entwicklung, um der starken Nachfrage gerecht zu werden."
   },
   {
    "d": "2026-12-20",
@@ -3638,7 +3701,8 @@
    "price": "5,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/happy-hour-wir-haben-den-schonsten-stau-284/",
-   "id": "290ca661da81"
+   "id": "290ca661da81",
+   "desc": "Wir haben den schönsten Stau: Entdecke zwischen 17 und 18 Uhr für kleines Geld die mobile Welt."
   },
   {
    "d": "2026-12-20",
@@ -3651,7 +3715,8 @@
    "price": "12,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/neu-mitmach-ausstellung-dyna-mix-lab-278/",
-   "id": "c6f7c2118f13"
+   "id": "c6f7c2118f13",
+   "desc": "Willkommen im dyna mix lab , der neuen Mitmach-Ausstellung des Verkehrs­museums Dresden! Auf unserem interaktiven Experi­mentier-Parcours dreht sich alles um Dynamik, Physik und Mobilität. An über 18 Stationen könnt ihr selbst erforschen, welche Kräfte auf Fahrzeuge wirken, wie Autos bremsen, beschleunigen oder in Kurven fahren. So lassen sich Bewegungs­gesetze und physika­lische Prinzipien spielerisch, praxisnah und unterhaltsam verstehen."
   },
   {
    "d": "2026-12-20",
@@ -3664,7 +3729,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/weihnachtsmarkt-erfurt-53/",
-   "id": "a5475688cf23"
+   "id": "a5475688cf23",
+   "desc": "Der Erfurter Weihnachtsmarkt zieht jährlich über eine Million Besucher aus nah und fern an und gehört zu den traditionsreichsten Weihnachtsmärkten Deutschlands. Auch 2026 lädt er wieder dazu ein, die Adventszeit in ganz besonderer Atmosphäre zu genießen. Vor der einzigartigen Kulisse von Domplatz, Mariendom und Severikirche verwandelt sich Erfurt in ein funkelndes Weihnachtsparadies."
   },
   {
    "d": "2026-12-20",
@@ -3677,7 +3743,8 @@
    "price": "Kasse vor Ort",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/nur-mut-eva-bruszis-wege-und-welten-einer-kunstlerin-63/",
-   "id": "4c75372291ac"
+   "id": "4c75372291ac",
+   "desc": "Vom 28. August 2026 bis 10. Januar 2027 zeigt das Angermuseum Erfurt die Ausstellung „Nur Mut! Eva Bruszis. Wege und Welten einer Künstlerin“. Das Angermuseum Erfurt widmet der Künstlerin Eva Bruszis (*1944) anlässlich ihres 80. Geburtstags eine erste umfassende Retrospektive. Sie zeigt das facettenreiche Schaffen der in Erfurt lebenden und arbeitenden Künstlerin und verortet es in der ostdeutschen Kunstgeschichte seit den 1960er Jahren über die Wendezeit bis heute."
   },
   {
    "d": "2026-12-20",
@@ -3702,8 +3769,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/ueber-bethlehem-ein-stern-6",
-   "id": "bb0968179e83",
-   "desc": ""
+   "id": "bb0968179e83"
   },
   {
    "d": "2026-12-20",
@@ -3768,8 +3834,7 @@
    "cat": "Ausstellung",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261220-8",
-   "id": "a5f9bdaf6f67",
-   "desc": ""
+   "id": "a5f9bdaf6f67"
   },
   {
    "d": "2026-12-20",
@@ -3794,8 +3859,7 @@
    "cat": "Fest",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gefuehrter-rundgang-durch-das-gohliser-schloesschen-2-20261220-1",
-   "id": "5908ee4de7a8",
-   "desc": ""
+   "id": "5908ee4de7a8"
   },
   {
    "d": "2026-12-20",
@@ -3977,6 +4041,20 @@
   {
    "d": "2026-12-20",
    "t": "11:00",
+   "title": "Dresdner Winterlichter",
+   "venue": "Prager Straße",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Markt",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/dresdner-winterlichter-25/",
+   "id": "ec51b6d329d0",
+   "desc": "Der Weihnachtsmarkt auf der Prager Straße stellt das südliche Entrée zur Weihnachtsstadt Dresden dar und lädt zum Bummeln auf Dresdens bekanntester Shopping-Meile ein. Der Markt, der seit 2012 den Namen \"Dresdner Winterlichter\" trägt, bietet neben zahlreichen Verkaufsständen mit regionalen Spezialitäten aus Dresden und Umgebung auch einen Lichterglanzpunkt. Jeden Abend wird der 15 Meter hohe Weihnachtsbaum fantastisch beleuchtet, das ganze Spektakel noch musikalisch umrahmt."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "11:00",
    "title": "Dresdner Weihnachts-Circus - Vormittags-Show 11:00 Uhr",
    "venue": "Dresdner Weihnachts-Circus",
    "city": "Dresden",
@@ -4003,19 +4081,6 @@
   {
    "d": "2026-12-20",
    "t": "11:00",
-   "title": "Dresdner Winterlichter",
-   "venue": "Prager Straße",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Markt",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/dresdner-winterlichter-25/",
-   "id": "ec51b6d329d0"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "11:00",
    "title": "Romantischer Weihnachtsmarkt am Dresdner Residenzschloss",
    "venue": "Dresdner Residenzschloss",
    "city": "Dresden",
@@ -4024,7 +4089,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/romantischer-weihnachtsmarkt-am-dresdner-residenzschloss-23/",
-   "id": "789163e5e93b"
+   "id": "789163e5e93b",
+   "desc": "Weihnachtsmarkt an der Südseite des Dresdner Schlosses Den ganzen Advent über lädt der Romantische Weihnachtsmarkt am Dresdner Schloss zum Bummeln ein. Er liegt an der Südseite des Residenzschlosses am Taschenberg, inmitten der historischen Kulisse der Dresdner Altstadt, und läuft bis Heiligabend. An den Ständen findest du erzgebirgische und sächsische Holzkunst, Kerzen und Herrnhuter Sterne, Keramik sowie Mützen, Schals, Socken und Handschuhe."
   },
   {
    "d": "2026-12-20",
@@ -4037,7 +4103,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/das-groe-drama-auguste-rodin-und-der-streit-um-die-moderne-43/",
-   "id": "20a8f3d1e4a5"
+   "id": "20a8f3d1e4a5",
+   "desc": "Dresden um 1900: Der visionäre Direktor des Albertinum, Georg Treu, will zeigen „was in der Weltplastik in unserer Zeit geleistet wird“ und richtet den Blick dafür vor allem auf Paris. Er erwirbt 1894 die Werke „Das Eherne Zeitalter“ und „Mann mit gebrochener Nase“ von Auguste Rodins und tätigt damit die ersten Ankäufe von Arbeiten des großen französischen Bildhauers für ein deutsches Museum überhaupt."
   },
   {
    "d": "2026-12-20",
@@ -4050,7 +4117,22 @@
    "price": "5,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/kader-attia-le-sacre-du-printemps-am-vorabend-des-krieges-33/",
-   "id": "be09b88c5aae"
+   "id": "be09b88c5aae",
+   "desc": "Die Ausstellung “Kader Attia: Le Sacre du Printemps – Am Vorabend des Krieges” ist in Zusammenarbeit mit dem Künstler Kader Attia (*1970) entstanden. Ausgehend von Igor Strawinskys berühmten Ballett “Le Sacre du Printemps”, das 1913 in Paris uraufgeführt wurde, wirft die Präsentation einen kritischen Blick auf die Verbindungen zwischen den historischen Avantgarden – wie Kubismus, Futurismus und Expressionismus – und der Wirkungsgeschichte des Ersten Weltkrieges."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "11:00",
+   "title": "Why so serious?",
+   "venue": "Galerie Waidspeicher",
+   "city": "Erfurt",
+   "km": 100,
+   "cat": "Ausstellung",
+   "price": "Preis an AK",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/why-so-serious-102/",
+   "id": "b487a2b81b1d",
+   "desc": "Die Ausstellung „Why so serious?“ verzichtet auf die üblichen Verbotshinweise in Galerie- und Museumsräumen und bittet stattdessen, die ausgestellten Kunstwerke zu berühren, in die Hand zu nehmen oder auszuprobieren. Ob Hüpfburg, Schießbude, Tischtennisplatte oder Videospiel – Humor und Ironie dienen als Strategien, um allzu traditionelle Vorstellungen von Kunst als Teil einer unantastbaren Hochkultur in Frage zu stellen."
   },
   {
    "d": "2026-12-20",
@@ -4068,6 +4150,20 @@
   {
    "d": "2026-12-20",
    "t": "11:00",
+   "title": "Ausstellung „Life_Ticker. Bildpublizistik im 20. Jahrhundert“",
+   "venue": "Kunsthalle Erfurt",
+   "city": "Erfurt",
+   "km": 100,
+   "cat": "Ausstellung",
+   "price": "Kasse vor Ort",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/ausstellung-life-ticker-bildpublizistik-im-20-jahrhundert-18/",
+   "id": "f247853723a0",
+   "desc": "Vom 29. November 2026 bis 21. Februar 2027 zeigt die Kunsthalle Erfurt die Ausstellung „Life_Ticker. Bildpublizistik im 20. Jahrhundert“. Life_Ticker lädt zu einer ebenso dichten wie faszinierenden Reise durch 100 Jahre Fotografie und Bildjournalismus ein. Seit den 1920er-Jahren prägen fotografische Bilder unseren Blick auf die Welt – verbreitet durch Zeitschriften und Massenmedien, die zugleich Arbeitsgrundlage und Bühne für Fotografinnen und Fotografen waren."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "11:00",
    "title": "Der Mann, der eine Blume sein wollte (ab 4 J.)",
    "venue": "Theater Waidspeicher",
    "city": "Erfurt",
@@ -4077,32 +4173,6 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/der-mann-der-eine-blume-sein-wollte-ab-4-j-10/",
    "id": "b20bb63ed2cd"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "11:00",
-   "title": "Why so serious?",
-   "venue": "Galerie Waidspeicher",
-   "city": "Erfurt",
-   "km": 100,
-   "cat": "Ausstellung",
-   "price": "Preis an AK",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/why-so-serious-102/",
-   "id": "b487a2b81b1d"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "11:00",
-   "title": "Ausstellung „Life_Ticker. Bildpublizistik im 20. Jahrhundert“",
-   "venue": "Kunsthalle Erfurt",
-   "city": "Erfurt",
-   "km": 100,
-   "cat": "Ausstellung",
-   "price": "Kasse vor Ort",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/ausstellung-life-ticker-bildpublizistik-im-20-jahrhundert-18/",
-   "id": "f247853723a0"
   },
   {
    "d": "2026-12-20",
@@ -4116,33 +4186,6 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-stadt-und-weihnachtsgeschichten-20261220-7",
    "id": "ee5264ac53dc",
    "desc": "Spätestens im November wächst die Vorfreude auf die wohl gemütlichste Zeit des Jahres mit jedem Tag. Der Duft von Lebkuchen und Glühwein, festlich geschmückte Plätze und Gassen sowie zauberhafte Geschichten machen die Adventszeit zu etwas ganz Besonderem."
-  },
-  {
-   "d": "2026-12-20",
-   "t": "12:00",
-   "title": "Wintermarkt Garage Ost",
-   "venue": "Garage Ost Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Markt",
-   "price": "21,80–90,70 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/wintermarkt-garage-ost-7/",
-   "id": "bd94b02e4853"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "12:00",
-   "title": "Trödeln für den Tierschutz",
-   "venue": "Trödeln für den Tierschutz",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Markt",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/trodeln-fur-den-tierschutz-3/",
-   "id": "60e3f1642bf3",
-   "desc": "Wir lösen unsere Trödelhalle 500m2 Lützner Str. 27 Leipzig Lindenau im Hof auf und alles muss bis 20.12. raus. Erlös geht in den Tierschutz. Kommt gern vorbei und helft mit"
   },
   {
    "d": "2026-12-20",
@@ -4161,6 +4204,20 @@
   {
    "d": "2026-12-20",
    "t": "12:00",
+   "title": "Wintermarkt Garage Ost",
+   "venue": "Garage Ost Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Markt",
+   "price": "21,80–90,70 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/wintermarkt-garage-ost-7/",
+   "id": "bd94b02e4853",
+   "desc": "✨ WINTERMARKT IN DER GARAGE OST ✨ Draußen wird es kalt, drinnen machen wir es uns gemeinsam warm. Ab dem 29. November verwandelt sich die Garage Ost jeden Sonntag in einen liebevoll gestalteten Wintermarkt voller Kunst, Kreativität und besonderer Begegnungen. Bis Weihnachten möchten wir einen Ort schaffen, an dem Menschen stöbern, entdecken, ins Gespräch kommen und handgemachte Geschenke finden können. 🗓 Jeden Sonntag ab dem 29.11."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "12:00",
    "title": "Die Schönsten Deutschen Bücher 2026",
    "venue": "Galerie für Zeitgenössische Kunst Leipzig",
    "city": "Leipzig",
@@ -4171,6 +4228,20 @@
    "url": "https://rausgegangen.de/events/die-schonsten-deutschen-bucher-2026-69/",
    "id": "56c912fbd970",
    "desc": "Die Stiftung Buchkunst kürt jährlich die bestgestalteten Bücher des Jahres – schon seit 60 Jahren. Die 25 ausgewählten Publikationen sind vorbildlich in Gestaltung, Konzeption und Verarbeitung. Sie zeigen eine große Bandbreite gestalterischer und herstellerischer Möglichkeiten sowie wichtige Trends und Strömungen der deutschen Buchproduktion."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "12:00",
+   "title": "Trödeln für den Tierschutz",
+   "venue": "Trödeln für den Tierschutz",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Markt",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/trodeln-fur-den-tierschutz-3/",
+   "id": "60e3f1642bf3",
+   "desc": "Wir lösen unsere Trödelhalle 500m2 Lützner Str. 27 Leipzig Lindenau im Hof auf und alles muss bis 20.12. raus. Erlös geht in den Tierschutz. Kommt gern vorbei und helft mit"
   },
   {
    "d": "2026-12-20",
@@ -4210,7 +4281,8 @@
    "price": "5,00–10,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/its-not-about-nothing-183/",
-   "id": "78dc1cc8a767"
+   "id": "78dc1cc8a767",
+   "desc": "Wie machen Bilder soziale und politische Realitäten erfahrbar? Welches Wissen vermitteln sie? Und wie sind sie selbst in die Produktion von Wirklichkeit verstrickt? Die Ausstellung It’s not about nothing präsentiert filmische und fotografische Arbeiten, die mit dokumentarischen Mitteln das Sichtbare befragen."
   },
   {
    "d": "2026-12-20",
@@ -4237,7 +4309,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/finn-village-dorf-dresden-23/",
-   "id": "f663c1a1cbd3"
+   "id": "f663c1a1cbd3",
+   "desc": "Das Finn Village ist ein finnischer Weihnachtsmarkt in der Dresdner Innenstadt, am Dr.-Külz-Ring an der Südseite der Altmarkt-Galerie. Zwischen nordischen Kotas und einem Lagerfeuer erlebst du, wie Flammlachs am offenen Feuer gegart wird, und wärmst dich mit Glögi auf, dem finnischen Beerenglühwein in Rot, Weiß oder alkoholfrei. Organisiert wird der Markt von einem Team, das überwiegend aus Finninnen und Finnen oder Menschen mit finnischen Wurzeln besteht."
   },
   {
    "d": "2026-12-20",
@@ -4250,7 +4323,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/wintermarkt-705/",
-   "id": "0ec0997329b0"
+   "id": "0ec0997329b0",
+   "desc": "Es ist wieder soweit, die besinnliche Jahreszeit beginnt! Auch in diesem Jahr öffnet der Engelsburg Weihnachtsmarkt die Pforten vom 13.11. - 31.01. für euch. Neben Drinks und leckerem Essen wird es Freitags und Samstags Musik von wechselnden DJs für euch geben. Der Eintritt ist frei."
   },
   {
    "d": "2026-12-20",
@@ -4343,7 +4417,8 @@
    "price": "Auf Spendenbasis",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/vom-zauber-der-weihnachtszeit-6/",
-   "id": "c8d84729991f"
+   "id": "c8d84729991f",
+   "desc": "Spitzt eure Ohren und reibt euch die Augen! Bemerkt ihr ihn auch überall- den Weihnachtszauber? Wir erzählen euch vom Klang der Heimlichkeiten, von der Wärme der Manteltaschen, vom Duft der Gemütlichkeit und von all den kleinen und großen Helfern, die in der dunklen Zeit so manch zauberhafte Wunder vollbringen! Kommt und lauscht unseren vorweihnachtlichen Geschichten für Groß und Klein. Eine Kooperation HALLE 5 e. V. und ERZÄHLRAUM e. V. Weitere Infos: www.erzaehlraum.de"
   },
   {
    "d": "2026-12-20",
@@ -4369,7 +4444,8 @@
    "price": "12,50–27,50 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/der-tannenbaum-11/",
-   "id": "83223b06b864"
+   "id": "83223b06b864",
+   "desc": "Ein Weihnachtsmärchen aus Papier nach H. C. Andersen – für alle ab 4 Jahren. Ein kleiner Tannenbaum wuchs draußen im Walde an einem sonnigen Platz auf, und die Welt könnte nicht schöner sein. Die frische Luft tat ihm gut, die Vögel sangen, und ein Hase sprang über ihn hinweg. Aber der kleine Baum träumte so sehr davon, größer und älter zu werden."
   },
   {
    "d": "2026-12-20",
@@ -4488,8 +4564,7 @@
    "price": "32,00–69,00€",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/petticoat-das-rockabilly-variete-60",
-   "id": "a8e389fbf839",
-   "desc": ""
+   "id": "a8e389fbf839"
   },
   {
    "d": "2026-12-20",
@@ -4580,7 +4655,8 @@
    "price": "23,00–42,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/ein-herz-aus-schokolade-62/",
-   "id": "17e979bc2a41"
+   "id": "17e979bc2a41",
+   "desc": "Henri ist mit Leib und Seele Chocolatier, doch niemand in seiner Familie will den traditionsreichen Betrieb übernehmen. Dann verlässt ihn auch noch seine Frau. Das ist bitter – und plötzlich schmecken auch seine Pralinen so, denn Henri hat seinen Geschmackssinn verloren. Eine neue Liebe muss sein gebrochenes Schokoladenherz heilen, befindet sein Arzt und schaltet heimlich eine Kontaktanzeige. Henri wiederum gibt eine Stellenausschreibung auf."
   },
   {
    "d": "2026-12-20",
@@ -4593,7 +4669,8 @@
    "price": "19,00–69,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/4-erfurter-weihnachtscircus-12/",
-   "id": "3cb3abf57ae9"
+   "id": "3cb3abf57ae9",
+   "desc": "Vom 12. Dezember 2026 bis zum 3. Januar 2027 ist der Erfurter Weihnachtscircus zurück.Und dieses Jahr wird alles noch intensiver.Internationale Artisten aus mehreren Ländern, moderne Showacts und Momente, bei denen man einfach nur staunt."
   },
   {
    "d": "2026-12-20",
@@ -4631,7 +4708,8 @@
    "price": "14,00–23,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/lumagica-magdeburg-79/",
-   "id": "7730bd913e08"
+   "id": "7730bd913e08",
+   "desc": "Weltpremiere in Magdeburg: Lumagica entführt mit „Magdeburger Märchenwelt“ in eine magische Lichtwelt Wenn der Herbst die letzten Blätter über die Wege trägt, die Luft klarer wird und die Dunkelheit früher über die Stadt hereinbricht, beginnt im Elbauenpark Magdeburg eine ganz besondere Zeit. Dann verwandelt sich der Park erneut in eine strahlende Fantasiewelt voller Farben, Klänge und Emotionen."
   },
   {
    "d": "2026-12-20",
@@ -4713,6 +4791,20 @@
   {
    "d": "2026-12-20",
    "t": "16:00",
+   "title": "Der kauzige Wintermarkt 2026/2027 im Herr Kauzig Leipzig",
+   "venue": "Herr KAUZIG",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Markt",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/der-kauzige-wintermarkt-20262027-im-herr-kauzig-leipzig-44/",
+   "id": "2ab92e8e3551",
+   "desc": "Kurzbeschreibung: Glühwein, Feuerstellen und winterliche Leckereien mitten in Leipzig! Der kauzige Wintermarkt im Herr Kauzig lädt von Oktober bis Januar zum gemütlichen Beisammensein ein. Eintritt frei! Leipzigs kauzigster Wintermarkt ist zurück! ❄️🦉 Vom 30. Oktober 2026 bis zum 31. Januar 2027 verwandelt sich der Biergarten des Herr Kauzig in eine gemütliche Winterwelt."
+  },
+  {
+   "d": "2026-12-20",
+   "t": "16:00",
    "title": "Die Butter steht wirklich im Kühlschrank! Männer sind anders. Frauen auch.",
    "venue": "Kabarett-Theater Sanftwut",
    "city": "Leipzig",
@@ -4739,16 +4831,16 @@
   {
    "d": "2026-12-20",
    "t": "16:00",
-   "title": "Der kauzige Wintermarkt 2026/2027 im Herr Kauzig Leipzig",
-   "venue": "Herr KAUZIG",
-   "city": "Leipzig",
-   "km": 0,
+   "title": "Kleinster Weihnachtsmarkt Altreick - ganz großes Weihnachtsgefühl",
+   "venue": "Altreick 19",
+   "city": "Dresden",
+   "km": 100,
    "cat": "Markt",
    "price": "frei",
    "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/der-kauzige-wintermarkt-20262027-im-herr-kauzig-leipzig-44/",
-   "id": "2ab92e8e3551",
-   "desc": "Kurzbeschreibung: Glühwein, Feuerstellen und winterliche Leckereien mitten in Leipzig! Der kauzige Wintermarkt im Herr Kauzig lädt von Oktober bis Januar zum gemütlichen Beisammensein ein. Eintritt frei! Leipzigs kauzigster Wintermarkt ist zurück! ❄️🦉 Vom 30. Oktober 2026 bis zum 31. Januar 2027 verwandelt sich der Biergarten des Herr Kauzig in eine gemütliche Winterwelt."
+   "url": "https://rausgegangen.de/events/kleinster-weihnachtsmarkt-altreick-ganz-groes-weihnachtsgefu-24/",
+   "id": "f8525611fc1f",
+   "desc": "Unser kleiner Weihnachtsmarkt voller Weihnachtszauber geht dieses Jahr in die dritte Runde. In gemütlicher Atmosphäre im Innenhof eines Fachwerkhauses könnt ihr leckere Köstlichkeiten und jede Menge Weihnachtsstimmung genießen. Neben klassischem Glühwein dieses Jahr neu im Angebot auch Granatapfel- und Pflaumenglühwein. Außerdem Leckeres vom Grill, Knoblauchbaguettes, Mandeln und kleine Süßigkeiten. Schnappt Euch Freunde und Bekannte und kommt vorbei."
   },
   {
    "d": "2026-12-20",
@@ -4761,7 +4853,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-nachmittags-show-1600-uhr-0/",
-   "id": "222835f87863"
+   "id": "222835f87863",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-20",
@@ -4792,28 +4885,15 @@
   {
    "d": "2026-12-20",
    "t": "16:00",
-   "title": "Kleinster Weihnachtsmarkt Altreick - ganz großes Weihnachtsgefühl",
-   "venue": "Altreick 19",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Markt",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/kleinster-weihnachtsmarkt-altreick-ganz-groes-weihnachtsgefu-24/",
-   "id": "f8525611fc1f"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "16:00",
-   "title": "DAS LETZTE SCHAF",
-   "venue": "Societaetstheater",
+   "title": "Dresden Frankfurt Dance Company, Down the Road mit Werken von William Forsythe & Cyril Baldy",
+   "venue": "HELLERAU - Europäisches Zentrum der Künste",
    "city": "Dresden",
    "km": 100,
    "cat": "Bühne",
-   "price": "12,10 €",
+   "price": "24,00–34,00 €",
    "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/das-letzte-schaf-1/",
-   "id": "24214a6bfdc1"
+   "url": "https://rausgegangen.de/events/down-the-road-7/",
+   "id": "459504c850db"
   },
   {
    "d": "2026-12-20",
@@ -4826,7 +4906,8 @@
    "price": "8,00–16,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/drei-kleine-schweinchen-ua-7/",
-   "id": "e2a4087459e8"
+   "id": "e2a4087459e8",
+   "desc": "Sie bauen ein Haus aus Stroh, eins aus Holz und eins aus Stein. Dann kommt der Wolf und pustet die Häuser weg. – Das ist die Geschichte der drei kleinen Schweine. Aber war das wirklich so? Stimmt nicht, sagt der Wolf, und er erzählt die Geschichte, wie er sie erlebt hat. In seinem schönen Garten sitzt der junge Wolf ganz allein. Die anderen Wölfe sind viel schneller als er. Aber vielleicht gehen kleine Schweinchen die Dinge viel langsamer an, denkt der Wolf."
   },
   {
    "d": "2026-12-20",
@@ -4839,20 +4920,22 @@
    "price": "8,00–16,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/spuk-unterm-riesenrad-17/",
-   "id": "f19627818152"
+   "id": "f19627818152",
+   "desc": "Die Geschwister Keks, Umbo und Tammi kennen die Dresdner Geisterbahn ihrer Oma in- und auswendig. Die quietschenden Monster mit den gruseligen Gesichtern jagen ihnen keinen Schrecken mehr ein. Doch als die Geschwister die menschengroßen Geisterbahnfiguren nach einer Puddingschlacht in der Elbe waschen wollen, erwachen die Hexe Emma, der Riese und das Rumpelstilzchen plötzlich zum Leben."
   },
   {
    "d": "2026-12-20",
    "t": "16:00",
-   "title": "Dresden Frankfurt Dance Company, Down the Road mit Werken von William Forsythe & Cyril Baldy",
-   "venue": "HELLERAU - Europäisches Zentrum der Künste",
+   "title": "DAS LETZTE SCHAF",
+   "venue": "Societaetstheater",
    "city": "Dresden",
    "km": 100,
    "cat": "Bühne",
-   "price": "24,00–34,00 €",
+   "price": "12,10 €",
    "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/down-the-road-7/",
-   "id": "459504c850db"
+   "url": "https://rausgegangen.de/events/das-letzte-schaf-1/",
+   "id": "24214a6bfdc1",
+   "desc": "In einer dunklen Nacht landet eine riesige, leuchtende Erscheinung mitten auf dem Feld. Als am nächsten Morgen zwei Schafe erwachen, steht ein neuer Stern am Himmel und die Hirten sind verschwunden. Die Schafe sind mutterseelenallein! Es stellt sich heraus, dass in der Nacht ein ganz besonderes Kind geboren wurde, ein Kind, das später angeblich mal die Welt retten soll. Die Schafe wollen sich auf den Weg zu dem Baby machen."
   },
   {
    "d": "2026-12-20",
@@ -4905,7 +4988,8 @@
    "price": "15,90–24,90 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/christmas-garden-dresden-179/",
-   "id": "a65641f597cd"
+   "id": "a65641f597cd",
+   "desc": "Zwischen Bäumen und Lichtinstallationen sieht ein Winterspaziergang plötzlich nach viel mehr aus als nur nach einer Runde im Park. Im Christmas Garden Dresden gehst Du durch eine weihnachtlich beleuchtete Anlage und kannst zwischendurch warme Drinks holen 🤶🏻"
   },
   {
    "d": "2026-12-20",
@@ -4991,7 +5075,7 @@
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
-   "price": "96,88–103,33 €",
+   "price": "101,18–103,33 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/santas-rock-dinner-show-2/",
    "id": "dc4b15ba2088",
@@ -5098,8 +5182,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-dinnershow-23",
-   "id": "953457a4791d",
-   "desc": ""
+   "id": "953457a4791d"
   },
   {
    "d": "2026-12-20",
@@ -5219,7 +5302,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/neustadter-advent-19/",
-   "id": "b6651f027c33"
+   "id": "b6651f027c33",
+   "desc": "Ein romantisch illuminiertes Gründer- und Szeneviertel, sinnlicher Kerzenschein auf den Weihnachtsmärkten und an den herausgeputzten Ständen Kunsthandwerkliches, klassische und historische Geschenkideen: Das ist der Neustädter Advent in der Dresdner Neustadt. Die Erzgebirge-Pyramide zeigt ihr kunstfertiges Gesicht, und gemütliche Sitzgruppen laden ein, in besinnlicher Atmosphäre den festlichen Klängen von Chören und Bläsergruppen zu lauschen."
   },
   {
    "d": "2026-12-20",
@@ -5232,7 +5316,8 @@
    "price": "95,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/magische-weihnachten-die-dinnershow-16/",
-   "id": "91519d858d50"
+   "id": "91519d858d50",
+   "desc": "Magische Weihnachten Der charmante Franzose \"Kylian\" verschmilzt mit scheinbar unmöglichen Vorhersagen, Körper erzählen Geschichten, die der Verstand kaum greifen kann, und jeder einzelne Moment fordert die Wahrnehmung Ihres Publikums heraus. Mit einem entschieden modernen und immersiven Ansatz erfinden Kylian & Mkos die klassischen Codes der Magie völlig neu."
   },
   {
    "d": "2026-12-20",
@@ -5245,7 +5330,8 @@
    "price": "29,70 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/meine-gute-5/",
-   "id": "9c57314798dc"
+   "id": "9c57314798dc",
+   "desc": "Die Flut steht unmittelbar bevor. Müller, Mayer, Schulzes und noch viele, viele mehr werden eingeladen, auf dem rettenden Schiff ihren Platz einzunehmen. Um an Bord gehen zu können scheint die menschliche Güte als Eintrittskarte zu genügen. Nichts Geringeres als die Rettung der Menschheit haben sich die tragikomischen Figuren der Compagnie Bodecker & Neander an diesem Theaterabend vorgenommen."
   },
   {
    "d": "2026-12-20",
@@ -5258,7 +5344,8 @@
    "price": "36,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/ritualabend-zu-den-rauhnachten-0/",
-   "id": "b9da02154534"
+   "id": "b9da02154534",
+   "desc": "Der Jahreskreislauf bietet uns ganz wundervolle Rituale, die wir nutzen können um einerseits in Verbindung mit uns selbst zu kommen und andererseits im Einklang mit der Natur zu gehen. Am Vorabend der Wintersonnenwende stimmen wir uns in einem Frauenkreis ganz achtsam auf die kommenden Rauhnächte ein und werden ein Ritual gemeinsam zelebrieren. Außerdem erhältst du weitere Einblicke in die Bräuche und Traditionen der Rauhnächtetage und die möglichen Ritualbegleiter."
   },
   {
    "d": "2026-12-20",
@@ -5376,7 +5463,8 @@
    "price": "23,00–32,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/eine-nase-voll-schnee-43/",
-   "id": "a20148b2e4ee"
+   "id": "a20148b2e4ee",
+   "desc": "Beatrice Thron und Tom Dewulf bündeln ihre Kräfte – und servieren ein Weihnachtsspecial der besonderen Art! Mit treffsicherem Witz und musikalischen Highlights nehmen sie die festliche Jahreszeit aufs Korn: von Geschenkestress über Familienwahnsinn bis zur Frage, ob Besinnlichkeit heutzutage nicht vor allem im Glühweinbecher zu finden ist."
   },
   {
    "d": "2026-12-20",
@@ -5600,8 +5688,7 @@
    "cat": "Ausstellung",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261221-18",
-   "id": "c4ba921fa614",
-   "desc": ""
+   "id": "c4ba921fa614"
   },
   {
    "d": "2026-12-21",
@@ -5755,8 +5842,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-dinnershow-24",
-   "id": "22ecb25f59ba",
-   "desc": ""
+   "id": "22ecb25f59ba"
   },
   {
    "d": "2026-12-21",
@@ -5891,19 +5977,6 @@
   {
    "d": "2026-12-21",
    "t": "19:30",
-   "title": "Comedy Open Mic | Stand Up Comedy Karli Comedy Club",
-   "venue": "Karli Comedy Club Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "Abgesagt",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/karli-comedy-open-mic-stand-up-comedy-testbuhne-720/",
-   "id": "9fefa0a924f3"
-  },
-  {
-   "d": "2026-12-21",
-   "t": "19:30",
    "title": "Säggs'sch on the Beach",
    "venue": "Kabarett academixer",
    "city": "Leipzig",
@@ -5913,6 +5986,19 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/saggssch-on-the-beach-30/",
    "id": "661b83c56df4"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "19:30",
+   "title": "Comedy Open Mic | Stand Up Comedy Karli Comedy Club",
+   "venue": "Karli Comedy Club Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "Abgesagt",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/karli-comedy-open-mic-stand-up-comedy-testbuhne-720/",
+   "id": "9fefa0a924f3"
   },
   {
    "d": "2026-12-21",
@@ -6029,8 +6115,7 @@
    "cat": "Kreativ",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtskunstmarkt-letzter-tag-fuer-geschenke-20261222-1",
-   "id": "8e602156b5f1",
-   "desc": ""
+   "id": "8e602156b5f1"
   },
   {
    "d": "2026-12-22",
@@ -6082,7 +6167,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-nachmittags-show-1400-uhr-5/",
-   "id": "e5fa652d9bdc"
+   "id": "e5fa652d9bdc",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-22",
@@ -6094,8 +6180,7 @@
    "cat": "Ausstellung",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261222-19",
-   "id": "c96776dd68a9",
-   "desc": ""
+   "id": "c96776dd68a9"
   },
   {
    "d": "2026-12-22",
@@ -6107,8 +6192,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/ueber-bethlehem-ein-stern-8",
-   "id": "bdb28ef9831c",
-   "desc": ""
+   "id": "bdb28ef9831c"
   },
   {
    "d": "2026-12-22",
@@ -6185,8 +6269,7 @@
    "cat": "Musik",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/lebendiger-adventskalender-4",
-   "id": "48680c08a6ae",
-   "desc": ""
+   "id": "48680c08a6ae"
   },
   {
    "d": "2026-12-22",
@@ -6252,7 +6335,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-abend-show-1900-uhr-7/",
-   "id": "abac1e196878"
+   "id": "abac1e196878",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-22",
@@ -6277,8 +6361,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/saeggssch-on-the-beach-anke-geissler-ua-1",
-   "id": "6c01344f2089",
-   "desc": ""
+   "id": "6c01344f2089"
   },
   {
    "d": "2026-12-22",
@@ -6335,19 +6418,6 @@
   {
    "d": "2026-12-22",
    "t": "19:30",
-   "title": "Karli Comedy - Open Mic | Stand Up Comedy Testbühne",
-   "venue": "Karli Comedy Club Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "Abgesagt",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/karli-comedy-open-mic-stand-up-comedy-testbuhne-797/",
-   "id": "4a7ba8da7a04"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "19:30",
    "title": "Last QUIZmas – Das weihnachtliche Kneipenquiz",
    "venue": "Herr KAUZIG",
    "city": "Leipzig",
@@ -6357,6 +6427,19 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/last-quizmas-das-weihnachtliche-kneipenquiz-0/",
    "id": "9e4607d8414c"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "19:30",
+   "title": "Karli Comedy - Open Mic | Stand Up Comedy Testbühne",
+   "venue": "Karli Comedy Club Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "Abgesagt",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/karli-comedy-open-mic-stand-up-comedy-testbuhne-797/",
+   "id": "4a7ba8da7a04"
   },
   {
    "d": "2026-12-22",
@@ -6439,6 +6522,19 @@
   },
   {
    "d": "2026-12-22",
+   "t": "20:00",
+   "title": "Adventsliedersingen des Chores der Frauenkirche",
+   "venue": "Frauenkirche",
+   "city": "Dresden",
+   "km": 100,
+   "cat": "Musik",
+   "price": "16,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/adventsliedersingen-des-chores-der-frauenkirche-1/",
+   "id": "47d1c445b083"
+  },
+  {
+   "d": "2026-12-22",
    "t": "20:30",
    "title": "Running City Tours",
    "venue": "S-Punkt Markt Leipzig",
@@ -6499,8 +6595,7 @@
    "cat": "Kreativ",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtskunstmarkt-letzter-tag-fuer-geschenke-20261223-2",
-   "id": "6b896e28f3f1",
-   "desc": ""
+   "id": "6b896e28f3f1"
   },
   {
    "d": "2026-12-23",
@@ -6538,8 +6633,7 @@
    "cat": "Ausstellung",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261223-20",
-   "id": "412dd4fc0895",
-   "desc": ""
+   "id": "412dd4fc0895"
   },
   {
    "d": "2026-12-23",
@@ -6570,6 +6664,20 @@
   {
    "d": "2026-12-23",
    "t": "14:00",
+   "title": "Anatomische Sammlung Jena - Dauerausstellung",
+   "venue": "Institut für Anatomie",
+   "city": "Jena",
+   "km": 74,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/anatomische-sammlung-jena-dauerausstellung-229/",
+   "id": "fd54b308544e",
+   "desc": "Die Anatomische Sammlung in Jena ist auf die Anatomie des Menschen ausgerichtet. Seit dem Anfang des 19. Jahrhunderts dient sie der Ausbildung von Studierenden der Human- und Zahnmedizin und steht einer breiten medizinischen Fachöffentlichkeit zur Verfügung. Die öffentliche Dauerausstellung im Institut für Anatomie befindet sich in den ältesten Räumen der Universität, dem Collegium Jenense."
+  },
+  {
+   "d": "2026-12-23",
+   "t": "14:00",
    "title": "Dresdner Weihnachts-Circus - Nachmittags-Show 14:00 Uhr",
    "venue": "Dresdner Weihnachts-Circus",
    "city": "Dresden",
@@ -6578,7 +6686,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-nachmittags-show-1400-uhr-11/",
-   "id": "05fe221e36f0"
+   "id": "05fe221e36f0",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-23",
@@ -6629,8 +6738,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/ueber-bethlehem-ein-stern-9",
-   "id": "458cee0fadf5",
-   "desc": ""
+   "id": "458cee0fadf5"
   },
   {
    "d": "2026-12-23",
@@ -6721,7 +6829,8 @@
    "price": "59,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/ein-zauberhafter-weihnachtsworkshop-fur-mama-kind-0/",
-   "id": "b2e9ad29b55d"
+   "id": "b2e9ad29b55d",
+   "desc": "🎄 Kleine Wunder, große Wünsche ✨ Ein zauberhafter Weihnachtsworkshop für Mama & Kind! Manchmal sind die schönsten Weihnachtsgeschenke keine Dinge, sondern gemeinsame Momente. ❤️ Wir laden euch ein, den Alltag hinter euch zu lassen und gemeinsam in eine kleine Weihnachtswelt voller Kreativität, Wärme und Herzenswünsche einzutauchen! ✨ Entdeckt die kleinen Wunder des vergangenen Jahres."
   },
   {
    "d": "2026-12-23",
@@ -6771,7 +6880,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-abend-show-1900-uhr-6/",
-   "id": "a580bd2663e8"
+   "id": "a580bd2663e8",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-23",
@@ -6789,19 +6899,6 @@
   {
    "d": "2026-12-23",
    "t": "19:30",
-   "title": "Karli Comedy - Open Mic | Stand Up Comedy Testbühne",
-   "venue": "Karli Comedy Club Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "Abgesagt",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/karli-comedy-open-mic-stand-up-comedy-testbuhne-901/",
-   "id": "43a499370f42"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "19:30",
    "title": "Nepomuk Quiznight",
    "venue": "Nepomuk",
    "city": "Leipzig",
@@ -6811,6 +6908,19 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/nepomuk-quiznight-39/",
    "id": "48adf2722562"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "19:30",
+   "title": "Karli Comedy - Open Mic | Stand Up Comedy Testbühne",
+   "venue": "Karli Comedy Club Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "Abgesagt",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/karli-comedy-open-mic-stand-up-comedy-testbuhne-901/",
+   "id": "43a499370f42"
   },
   {
    "d": "2026-12-23",
@@ -6974,8 +7084,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/ueber-bethlehem-ein-stern-10",
-   "id": "d3c84f3f5e5c",
-   "desc": ""
+   "id": "d3c84f3f5e5c"
   },
   {
    "d": "2026-12-24",
@@ -7065,8 +7174,7 @@
    "cat": "Ausstellung",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261224-23",
-   "id": "c30c441dbc83",
-   "desc": ""
+   "id": "c30c441dbc83"
   },
   {
    "d": "2026-12-24",
@@ -7118,7 +7226,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/weihnachten-im-kaffeesatz-0/",
-   "id": "106a4768dec1"
+   "id": "106a4768dec1",
+   "desc": "Weihnachten allein Zuhaus? Das muss nicht sein! Komm zu uns ins Kaffeesatz. Hier erwarten dich nette Menschen, warme Getränke und ein leckeres, veganes Weihnachtsmenü auf Spendenbasis. Geöffnet ist ab 16 Uhr. Wir freuen uns auf dich. Eintritt frei"
   },
   {
    "d": "2026-12-24",
@@ -7354,7 +7463,8 @@
    "price": "10,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/winterleuchten-47/",
-   "id": "0d6c1472bce6"
+   "id": "0d6c1472bce6",
+   "desc": "In den dunklen Wintertagen erstrahlt der egapark in leuchtenden Farben. Zauberhafte Lichtskulpturen und stimmungsvolle Leuchtelemente warten darauf, auf einem 3 km langen Rundgang entdeckt zu werden. Flanieren Sie vom Haupteingang, entlang der großen Wiese, über Danakil bis hin zum Rosengarten und dem Deutschen Gartenbaumuseum."
   },
   {
    "d": "2026-12-25",
@@ -7399,20 +7509,6 @@
   {
    "d": "2026-12-25",
    "t": "10:00",
-   "title": "Sonderausstellung AL DENTE. Pasta & Design",
-   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/sonderausstellung-al-dente-past-design-41/",
-   "id": "fc28bc6bb72a",
-   "desc": "Was hat Pasta mit Design zu tun? Pasta ist ein Produkt, das nur in großen Mengen Sinn macht, denn von einer Nudel allein ist noch niemand satt, geschweige denn glücklich geworden. Pasta ist ein Paradebeispiel für ein Erzeugnis aus der seriellen Massenfertigung. Design als schöpferische Tätigkeit macht aus dem undefinierten Teig ein formschönes, kulinarisch adäquates Lebensmittel, das heute weltweit auf die Teller kommt."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "10:00",
    "title": "Sonderausstellung \"Liebe auf den ersten Blick\"",
    "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
    "city": "Leipzig",
@@ -7423,6 +7519,20 @@
    "url": "https://rausgegangen.de/events/sonderausstellung-liebe-auf-den-ersten-blick-25/",
    "id": "87c5fea23765",
    "desc": "Das Museum zeigt Kunst, Design und Fotografien des Sammlers Prof. Jochen Voigt. Im Zentrum der Ausstellung stehen frühe Fotografieverfahren, Handzeichnungen, Aquarellen und Radierungen des 19. Jahrhunderts sowie Industriedesign der 1920er und 30er Jahre."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "10:00",
+   "title": "Sonderausstellung AL DENTE. Pasta & Design",
+   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/sonderausstellung-al-dente-past-design-41/",
+   "id": "fc28bc6bb72a",
+   "desc": "Was hat Pasta mit Design zu tun? Pasta ist ein Produkt, das nur in großen Mengen Sinn macht, denn von einer Nudel allein ist noch niemand satt, geschweige denn glücklich geworden. Pasta ist ein Paradebeispiel für ein Erzeugnis aus der seriellen Massenfertigung. Design als schöpferische Tätigkeit macht aus dem undefinierten Teig ein formschönes, kulinarisch adäquates Lebensmittel, das heute weltweit auf die Teller kommt."
   },
   {
    "d": "2026-12-25",
@@ -7455,16 +7565,16 @@
   {
    "d": "2026-12-25",
    "t": "10:00",
-   "title": "MOMENTAUFNAHME Das Fotoarchiv Mittelmann",
-   "venue": "Haus Böttchergäßchen - Stadtgeschichtliches Museum",
+   "title": "Sylvie Fleury. First Spaceship on Venus",
+   "venue": "Museum der bildenden Künste Leipzig",
    "city": "Leipzig",
    "km": 0,
    "cat": "Ausstellung",
-   "price": "0,00–3,00 €",
+   "price": "frei",
    "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/momentaufnahme-das-fotoarchiv-mittelmann-176/",
-   "id": "d4cdfaa9d9af",
-   "desc": "Mehr als 2.000 Glasnegative wurden 1988 auf dem Dachboden des Wohnhauses Peterssteinweg 15 in der Leipziger Südvorstadt entdeckt, darunter etwa 1.800 Porträts von Frauen, Männern und Kindern um 1930, viele von ihnen Jüdinnen und Juden. Es handelt sich um das Archiv des jüdischen Fotografen Abram Mittelmann, der von 1909 bis 1938 in dem Haus mit seiner Familie lebte und arbeitete."
+   "url": "https://rausgegangen.de/events/sylvie-fleury-first-spaceship-on-venus-98/",
+   "id": "20f87b94fdb3",
+   "desc": "First Spaceship on Venus , so lautet der Titel einer Serie von Raketen, welche die Schweizer Objekt- und Installationskünstlerin Sylvie Fleury (*1961) seit den 1990er-Jahren schafft. Damals begann sie, monumentale Raumschiffe in unterschiedlichen Materialien, mal Eisblau oder in strahlendem Pink schimmernd, mal mit weißem Fell ummantelt, zu bauen. Eine Auswahl aus dieser Serie präsentiert das MdbK auf einer der großen Terrassen im 2. OG."
   },
   {
    "d": "2026-12-25",
@@ -7483,16 +7593,16 @@
   {
    "d": "2026-12-25",
    "t": "10:00",
-   "title": "„Ich bin in der Werkstatt“. Seit 25 Jahren gestalten wir Zukunft. Buchkinder e.V. Leipzig",
+   "title": "MOMENTAUFNAHME Das Fotoarchiv Mittelmann",
    "venue": "Haus Böttchergäßchen - Stadtgeschichtliches Museum",
    "city": "Leipzig",
    "km": 0,
    "cat": "Ausstellung",
    "price": "0,00–3,00 €",
    "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/ich-bin-in-der-werkstatt-seit-25-jahren-gestalten-wir-zukunf-29/",
-   "id": "a228d31a79da",
-   "desc": "Ihr wollt wissen, was es mit der hölzernen Unterhose auf sich hat, wie die Stromleute leben oder warum ein sperriger Teppich mit eigenem Kopf ganz schön für Furore sorgt? In den Buch- und Schreibwerkstätten des Buchkinder Leipzig e.V. entwickeln Kinder und Jugendliche im Alter von 4 bis 18 Jahren seit 2001 ihre Geschichten zu eigenen Büchern."
+   "url": "https://rausgegangen.de/events/momentaufnahme-das-fotoarchiv-mittelmann-176/",
+   "id": "d4cdfaa9d9af",
+   "desc": "Mehr als 2.000 Glasnegative wurden 1988 auf dem Dachboden des Wohnhauses Peterssteinweg 15 in der Leipziger Südvorstadt entdeckt, darunter etwa 1.800 Porträts von Frauen, Männern und Kindern um 1930, viele von ihnen Jüdinnen und Juden. Es handelt sich um das Archiv des jüdischen Fotografen Abram Mittelmann, der von 1909 bis 1938 in dem Haus mit seiner Familie lebte und arbeitete."
   },
   {
    "d": "2026-12-25",
@@ -7511,20 +7621,6 @@
   {
    "d": "2026-12-25",
    "t": "10:00",
-   "title": "Sylvie Fleury. First Spaceship on Venus",
-   "venue": "Museum der bildenden Künste Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/sylvie-fleury-first-spaceship-on-venus-98/",
-   "id": "20f87b94fdb3",
-   "desc": "First Spaceship on Venus , so lautet der Titel einer Serie von Raketen, welche die Schweizer Objekt- und Installationskünstlerin Sylvie Fleury (*1961) seit den 1990er-Jahren schafft. Damals begann sie, monumentale Raumschiffe in unterschiedlichen Materialien, mal Eisblau oder in strahlendem Pink schimmernd, mal mit weißem Fell ummantelt, zu bauen. Eine Auswahl aus dieser Serie präsentiert das MdbK auf einer der großen Terrassen im 2. OG."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "10:00",
    "title": "Freier Eintritt Kindermuseum",
    "venue": "Kindermuseum - Stadtgeschichtliches Museum Leipzig",
    "city": "Leipzig",
@@ -7535,6 +7631,20 @@
    "url": "https://rausgegangen.de/events/freier-eintritt-kindermuseum-132/",
    "id": "7ceab1bf529e",
    "desc": "In der Erlebnisausstellung »Kinder machen Messe« lernen Kinder von 6 bis 10 Jahren die lebendige Geschichte Leipzigs und ihre Bedeutung als Messestadt aus eigener Perspektive kennen. Interaktive Stationen animieren die Kinder zum Ausprobieren und Mitmachen. So erleben sie eine persönliche Reise in die Vergangenheit."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "10:00",
+   "title": "„Ich bin in der Werkstatt“. Seit 25 Jahren gestalten wir Zukunft. Buchkinder e.V. Leipzig",
+   "venue": "Haus Böttchergäßchen - Stadtgeschichtliches Museum",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "0,00–3,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/ich-bin-in-der-werkstatt-seit-25-jahren-gestalten-wir-zukunf-29/",
+   "id": "a228d31a79da",
+   "desc": "Ihr wollt wissen, was es mit der hölzernen Unterhose auf sich hat, wie die Stromleute leben oder warum ein sperriger Teppich mit eigenem Kopf ganz schön für Furore sorgt? In den Buch- und Schreibwerkstätten des Buchkinder Leipzig e.V. entwickeln Kinder und Jugendliche im Alter von 4 bis 18 Jahren seit 2001 ihre Geschichten zu eigenen Büchern."
   },
   {
    "d": "2026-12-25",
@@ -7603,7 +7713,8 @@
    "price": "Kasse vor Ort",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/nur-mut-eva-bruszis-wege-und-welten-einer-kunstlerin-67/",
-   "id": "87bccebe7c5c"
+   "id": "87bccebe7c5c",
+   "desc": "Vom 28. August 2026 bis 10. Januar 2027 zeigt das Angermuseum Erfurt die Ausstellung „Nur Mut! Eva Bruszis. Wege und Welten einer Künstlerin“. Das Angermuseum Erfurt widmet der Künstlerin Eva Bruszis (*1944) anlässlich ihres 80. Geburtstags eine erste umfassende Retrospektive. Sie zeigt das facettenreiche Schaffen der in Erfurt lebenden und arbeitenden Künstlerin und verortet es in der ostdeutschen Kunstgeschichte seit den 1960er Jahren über die Wendezeit bis heute."
   },
   {
    "d": "2026-12-25",
@@ -7682,7 +7793,8 @@
    "price": "Preis an AK",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/why-so-serious-106/",
-   "id": "36d2a74a546f"
+   "id": "36d2a74a546f",
+   "desc": "Die Ausstellung „Why so serious?“ verzichtet auf die üblichen Verbotshinweise in Galerie- und Museumsräumen und bittet stattdessen, die ausgestellten Kunstwerke zu berühren, in die Hand zu nehmen oder auszuprobieren. Ob Hüpfburg, Schießbude, Tischtennisplatte oder Videospiel – Humor und Ironie dienen als Strategien, um allzu traditionelle Vorstellungen von Kunst als Teil einer unantastbaren Hochkultur in Frage zu stellen."
   },
   {
    "d": "2026-12-25",
@@ -7695,7 +7807,8 @@
    "price": "Kasse vor Ort",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/ausstellung-life-ticker-bildpublizistik-im-20-jahrhundert-22/",
-   "id": "eb64dedc5151"
+   "id": "eb64dedc5151",
+   "desc": "Vom 29. November 2026 bis 21. Februar 2027 zeigt die Kunsthalle Erfurt die Ausstellung „Life_Ticker. Bildpublizistik im 20. Jahrhundert“. Life_Ticker lädt zu einer ebenso dichten wie faszinierenden Reise durch 100 Jahre Fotografie und Bildjournalismus ein. Seit den 1920er-Jahren prägen fotografische Bilder unseren Blick auf die Welt – verbreitet durch Zeitschriften und Massenmedien, die zugleich Arbeitsgrundlage und Bühne für Fotografinnen und Fotografen waren."
   },
   {
    "d": "2026-12-25",
@@ -7802,7 +7915,8 @@
    "price": "5,00–10,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/its-not-about-nothing-187/",
-   "id": "7888360bf544"
+   "id": "7888360bf544",
+   "desc": "Wie machen Bilder soziale und politische Realitäten erfahrbar? Welches Wissen vermitteln sie? Und wie sind sie selbst in die Produktion von Wirklichkeit verstrickt? Die Ausstellung It’s not about nothing präsentiert filmische und fotografische Arbeiten, die mit dokumentarischen Mitteln das Sichtbare befragen."
   },
   {
    "d": "2026-12-25",
@@ -7842,7 +7956,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-nachmittags-show-1400-uhr-9/",
-   "id": "6ff3fcd9ba76"
+   "id": "6ff3fcd9ba76",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-25",
@@ -7882,7 +7997,8 @@
    "price": "19,00–69,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/4-erfurter-weihnachtscircus-21/",
-   "id": "cfc566e26d31"
+   "id": "cfc566e26d31",
+   "desc": "Vom 12. Dezember 2026 bis zum 3. Januar 2027 ist der Erfurter Weihnachtscircus zurück.Und dieses Jahr wird alles noch intensiver.Internationale Artisten aus mehreren Ländern, moderne Showacts und Momente, bei denen man einfach nur staunt."
   },
   {
    "d": "2026-12-25",
@@ -7895,7 +8011,8 @@
    "price": "14,00–23,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/lumagica-magdeburg-84/",
-   "id": "700f42697da0"
+   "id": "700f42697da0",
+   "desc": "Weltpremiere in Magdeburg: Lumagica entführt mit „Magdeburger Märchenwelt“ in eine magische Lichtwelt Wenn der Herbst die letzten Blätter über die Wege trägt, die Luft klarer wird und die Dunkelheit früher über die Stadt hereinbricht, beginnt im Elbauenpark Magdeburg eine ganz besondere Zeit. Dann verwandelt sich der Park erneut in eine strahlende Fantasiewelt voller Farben, Klänge und Emotionen."
   },
   {
    "d": "2026-12-25",
@@ -8104,8 +8221,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-dinnershow-25",
-   "id": "fe4678271949",
-   "desc": ""
+   "id": "fe4678271949"
   },
   {
    "d": "2026-12-25",
@@ -8146,7 +8262,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-abend-show-1900-uhr-1/",
-   "id": "2439c5346be8"
+   "id": "2439c5346be8",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-25",
@@ -8292,7 +8409,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/anatomische-sammlung-jena-dauerausstellung-230/",
-   "id": "36d0e6114729"
+   "id": "36d0e6114729",
+   "desc": "Die Anatomische Sammlung in Jena ist auf die Anatomie des Menschen ausgerichtet. Seit dem Anfang des 19. Jahrhunderts dient sie der Ausbildung von Studierenden der Human- und Zahnmedizin und steht einer breiten medizinischen Fachöffentlichkeit zur Verfügung. Die öffentliche Dauerausstellung im Institut für Anatomie befindet sich in den ältesten Räumen der Universität, dem Collegium Jenense."
   },
   {
    "d": "2026-12-26",
@@ -8371,7 +8489,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/tattoo-walk-in-day-weihnachtsedition-0/",
-   "id": "6db6f6b1ac76"
+   "id": "6db6f6b1ac76",
+   "desc": "✨ WALK-IN DAY — Christmas Tattoo Edition ✨ Diesen Samstag , den 26. Dezembe r, von 12:00 bis 17:00 mache ich Walk-In-Tattoos im: 📍 OFF STUDIO Gießerstraße 14, 04329 Leipzig 🎄 C hristmas Special Prices • Kleine Tattoos ab 90 € • Spezialpreis , wenn ihr mit Freunden kommt — Gruppen ab 2 Personen bekommen einen noch besseren Preis Ihr könnt ein Design aus meiner Christmas-Flash-Auswahl wählen oder mit einer eigenen Idee kommen — alle Stilrichtungen sind willkommen."
   },
   {
    "d": "2026-12-26",
@@ -8449,7 +8568,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-nachmittags-show-1400-uhr-0/",
-   "id": "3d5e1dae75f7"
+   "id": "3d5e1dae75f7",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-26",
@@ -8619,8 +8739,7 @@
    "cat": "Fest",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/festliches-weihnachtskonzert-philharmonie-leipzig-1",
-   "id": "4211c16deff4",
-   "desc": ""
+   "id": "4211c16deff4"
   },
   {
    "d": "2026-12-26",
@@ -8711,8 +8830,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-dinnershow-26",
-   "id": "9ab740d1a073",
-   "desc": ""
+   "id": "9ab740d1a073"
   },
   {
    "d": "2026-12-26",
@@ -8752,7 +8870,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-abend-show-1900-uhr-3/",
-   "id": "285cb04378b6"
+   "id": "285cb04378b6",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-26",
@@ -8803,7 +8922,8 @@
    "price": "20,00–300,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/bach-weihnachtsoratorium-bwv-248-0/",
-   "id": "08de9a3ca20b"
+   "id": "08de9a3ca20b",
+   "desc": "Leipzig „blüht\" in der Adventszeit mit großartigen Aufführungen des Bach'schen Weihnachtsoratoriums. Wenige davon finden allerdings wirklich in der Weihnachtszeit und an den eigentlichen Festtagen statt – eine Tradition, der sich das Leipziger Ensemble „amici musicae, Chor & Orchester, Leipzig\" seit vielen Jahren verschrieben hat. In diesem Jahr erklingen die Kantaten I–III am 2."
   },
   {
    "d": "2026-12-26",
@@ -8922,7 +9042,8 @@
    "price": "20,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/sogno-numero-sette-5/",
-   "id": "2944027cfebc"
+   "id": "2944027cfebc",
+   "desc": "Ein Roadtrip durch reale und imaginierte Landschaften: schmel-zende Gletscher, der Amazonas, mediterrane Inseln, verlassene Dörfer. Räume, die sich im Wandel befinden und zugleich als Pro-jektionsflächen dienen."
   },
   {
    "d": "2026-12-26",
@@ -9094,8 +9215,7 @@
    "cat": "Ausstellung",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261227-27",
-   "id": "6f715f344aba",
-   "desc": ""
+   "id": "6f715f344aba"
   },
   {
    "d": "2026-12-27",
@@ -9134,7 +9254,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/winter-modus-open-air-27122026-0/",
-   "id": "e7dff98be1b3"
+   "id": "e7dff98be1b3",
+   "desc": "Wir schalten in den WINTER [MODUS] und laden euch zu einem ganz besonderen Open Air ins winterliche Parkschloss ein. Nach Weihnachten ist vor Silvester, lasst uns gemeinsam das Jahr ausklingen. Packt euch warm ein, bringt eure Lieblingsmenschen mit und lasst uns gemeinsam noch einmal tanzen, bevor das Jahr zu Ende geht. Euch erwartet Heißer Glühwein, feinste Leckereien, gute Menschen und ein bisschen Open Air mitten im Winter."
   },
   {
    "d": "2026-12-27",
@@ -9147,7 +9268,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-nachmittags-show-1400-uhr-6/",
-   "id": "debeb290acc2"
+   "id": "debeb290acc2",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-27",
@@ -9159,8 +9281,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/addams-family-8",
-   "id": "d82f69a08cfa",
-   "desc": ""
+   "id": "d82f69a08cfa"
   },
   {
    "d": "2026-12-27",
@@ -9172,8 +9293,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/petticoat-das-rockabilly-variete-61",
-   "id": "175e5f804bf5",
-   "desc": ""
+   "id": "175e5f804bf5"
   },
   {
    "d": "2026-12-27",
@@ -9378,7 +9498,8 @@
    "price": "34,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/alles-auer-kontrolle-27/",
-   "id": "49507113761d"
+   "id": "49507113761d",
+   "desc": "Das neue politisch-satirische Kabarettprogramm zur Spielzeit 2026-2027mit Thomas Müller & Hans-Günther PölitzREGIE: Matthias SchwarzmüllerFrüher hatten wir nichts. Außer Kontrolle.Heute haben wir alles."
   },
   {
    "d": "2026-12-27",
@@ -9416,8 +9537,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-dinnershow-27",
-   "id": "61d0e4cbbae6",
-   "desc": ""
+   "id": "61d0e4cbbae6"
   },
   {
    "d": "2026-12-27",
@@ -9482,7 +9602,8 @@
    "price": "keine Preisangabe",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-abend-show-1900-uhr-8/",
-   "id": "5a8f2e3f7f74"
+   "id": "5a8f2e3f7f74",
+   "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
   },
   {
    "d": "2026-12-27",
@@ -9495,7 +9616,8 @@
    "price": "23,00–32,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/eine-nase-voll-schnee-46/",
-   "id": "6b814e61d720"
+   "id": "6b814e61d720",
+   "desc": "Beatrice Thron und Tom Dewulf bündeln ihre Kräfte – und servieren ein Weihnachtsspecial der besonderen Art! Mit treffsicherem Witz und musikalischen Highlights nehmen sie die festliche Jahreszeit aufs Korn: von Geschenkestress über Familienwahnsinn bis zur Frage, ob Besinnlichkeit heutzutage nicht vor allem im Glühweinbecher zu finden ist."
   },
   {
    "d": "2026-12-27",
@@ -9642,7 +9764,8 @@
    "price": "Auf Spendenbasis",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/raunachte-im-raum-hoch-drei-offene-winterauszeit-fur-gro-und-0/",
-   "id": "3052591dd67d"
+   "id": "3052591dd67d",
+   "desc": "Zwischen Weihnachten und Silvester öffnen wir unsere Türen für alle, die Lust auf eine kleine Auszeit vom Feiertagstrubel haben. Am 28. und 29. Dezember laden wir euch zum Spielen, Basteln, Bewegen, Träumen und Zusammensein ein. Euch erwarten eine offene Kreativwerkstatt, Brettspiele für Groß und Klein, ein Bewegungsraum, gemütliche Geschichten und kleine Aktionen rund um Wünsche und das neue Jahr. Dazu gibt es Tee, Obst, Kekse und jede Menge Zeit, einfach da zu sein."
   },
   {
    "d": "2026-12-28",
@@ -9654,8 +9777,7 @@
    "cat": "Ausstellung",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261228-31",
-   "id": "3e9f98ecca75",
-   "desc": ""
+   "id": "3e9f98ecca75"
   },
   {
    "d": "2026-12-28",
@@ -9705,8 +9827,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-dinnershow-40",
-   "id": "a3d1890dd03a",
-   "desc": ""
+   "id": "a3d1890dd03a"
   },
   {
    "d": "2026-12-28",
@@ -9887,7 +10008,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/agra-flohmarkt-leipzig-22/",
-   "id": "145cb29d8f2c"
+   "id": "145cb29d8f2c",
+   "desc": "Der AGRA Flohmarkt in Leipzig versammelt seit über 30 Jahren handverlesene Kostbarkeiten aus allen Epochen. Zwischen Antiquitäten, Designunikaten und Kunst findest du echte Raritäten und kuriose Fundstücke zum Entdecken und Staunen 🪩"
   },
   {
    "d": "2026-12-29",
@@ -9965,8 +10087,7 @@
    "cat": "Ausstellung",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261229-34",
-   "id": "eccd3e09cebc",
-   "desc": ""
+   "id": "eccd3e09cebc"
   },
   {
    "d": "2026-12-29",
@@ -10030,8 +10151,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-gestiefelte-kater-das-musical-2",
-   "id": "06c87038a25d",
-   "desc": ""
+   "id": "06c87038a25d"
   },
   {
    "d": "2026-12-29",
@@ -10043,8 +10163,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/wirbel-wickel-weich",
-   "id": "214fe4cee018",
-   "desc": ""
+   "id": "214fe4cee018"
   },
   {
    "d": "2026-12-29",
@@ -10120,8 +10239,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/addams-family-9",
-   "id": "6ff68f969a35",
-   "desc": ""
+   "id": "6ff68f969a35"
   },
   {
    "d": "2026-12-29",
@@ -10133,8 +10251,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-dinnershow-28",
-   "id": "b59c87f596b9",
-   "desc": ""
+   "id": "b59c87f596b9"
   },
   {
    "d": "2026-12-29",
@@ -10263,8 +10380,7 @@
    "cat": "Bühne",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/petticoat-das-rockabilly-variete-62",
-   "id": "c81ad655708c",
-   "desc": ""
+   "id": "c81ad655708c"
   },
   {
    "d": "2026-12-29",
@@ -10408,7 +10524,8 @@
    "price": "460,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/silvester-retreat-202627-0/",
-   "id": "5040802bc4a6"
+   "id": "5040802bc4a6",
+   "desc": "Bewusst und gemeinsam ins neue Jahr 30.12.2026 (15:00 Uhr) - 01.01.2027 (13:00 Uhr) Drei Tage mit Yoga, Klang und Musik, gutem Essen, kleinen Ritualen, Begegnung, Zeit zum Innehalten und einem gemeinsamen Silvesterabend, an dem wir den Jahreswechsel ganz bewusst erleben."
   },
   {
    "d": "2026-12-30",
@@ -10554,6 +10671,19 @@
    "id": "b1e859aee5e7"
   },
   {
+   "d": "2027-01-01",
+   "t": "20:00",
+   "title": "PETTICOAT – Das Rockabilly-Varieté",
+   "venue": "Krystallpalast Varieté Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "32,00–69,00€",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/petticoat-das-rockabilly-variete-82/",
+   "id": "4c09096d762c"
+  },
+  {
    "d": "2027-01-02",
    "t": "12:00",
    "title": "Felsenkeller Neujahrsflohmarkt",
@@ -10564,7 +10694,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/felsenkeller-neujahrsflohmarkt-0/",
-   "id": "9dc8bf07c5c3"
+   "id": "9dc8bf07c5c3",
+   "desc": "Der Felsenkeller Flohmarkt startet ins neue Jahr. Auch in den kalten Monaten laden wir euch zum Flohmarkt, mit Streetfood, Musik und mehr ein und begrüßen euch im historischen Ballsaal. Genießt die entspannte Atmosphäre mit Livemusik, erfrischenden Getränken und Streetfood! Der perfekte Rahmen, um das neue Jahr mit Freunden und Familie einzuläuten und das eine oder andere Schnäppchen zu ergattern."
   },
   {
    "d": "2027-01-02",
@@ -10630,7 +10761,8 @@
    "price": "Preis an AK",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/3-klemmbaustein-trodelmarkt-0/",
-   "id": "a4e627613cda"
+   "id": "a4e627613cda",
+   "desc": "Am 3. Januar 2027 von 13 bis 16 Uhr laden wir herzlich zu unserem großen Klemmbaustein-Trödelmarkt ein! Kommt vorbei und entdeckt eine bunte Welt voller Steine, Sets und Figuren von Lego, Cobi und Co.."
   },
   {
    "d": "2027-01-03",
@@ -10708,7 +10840,8 @@
    "price": "26,30 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/barock-jazz-2027-0/",
-   "id": "d56738d71367"
+   "id": "d56738d71367",
+   "desc": "Barock Jazz 2027 am 03.01.2027 in Dresden ► Alle Infos & Tickets auf Rausgegangen!"
   },
   {
    "d": "2027-01-03",
@@ -10722,6 +10855,19 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/tatort-1744/",
    "id": "83e5ceff4b6b"
+  },
+  {
+   "d": "2027-01-04",
+   "t": "19:30",
+   "title": "Karli Comedy - Open Mic | Stand Up Comedy Testbühne",
+   "venue": "Kabarett-Theater Sanftwut",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/karli-comedy-open-mic-stand-up-comedy-testbuhne-961/",
+   "id": "482cee99b483"
   },
   {
    "d": "2027-01-05",
@@ -10801,6 +10947,19 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/druckpause-3/",
    "id": "f8434cacdada"
+  },
+  {
+   "d": "2027-01-06",
+   "t": "17:00",
+   "title": "CELL PHONE MAN MEETS ZEBRA – Performance and Music @ GRASSI",
+   "venue": "GRASSI Museum für Völkerkunde zu Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "5,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/cell-phone-man-meets-zebra-performance-and-music-grassi-0/",
+   "id": "8951939daaa4"
   },
   {
    "d": "2027-01-06",
@@ -11034,7 +11193,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/plagwitzer-naschmarkt-16/",
-   "id": "c2470b2ce8bd"
+   "id": "c2470b2ce8bd",
+   "desc": "Nach dem wunderbaren Auftakt im letzten Jahr, wird auch 2027 der Weihnachtsmarkt im Felsenkeller Biergarten vom Naschmarkt abgelöst. Vom 8.-31. Januar verwandelt sich der Biergarten im Felsenkeller wieder in einen internationalen kulinarischen Wintermarkt, abseits des kulinarischen Mainstreams. Euch erwarten süße und herzhafte moderne Naschereien aus Europa, Korea und Japan, aber auch Klassiker wie Baumstrietzel, Mandelstand und Bratwurst sind zu finden."
   },
   {
    "d": "2027-01-08",
@@ -11178,7 +11338,8 @@
    "price": "35,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/neujahr-mosh-fest-1/",
-   "id": "6a431cce0aae"
+   "id": "6a431cce0aae",
+   "desc": "Zum Start ins neue Jahr gibt es im Rahmen eines mehrtägigen Festivals ordentlich Rock auf die Ohren – das Neujahr Mosh Fest bringt am ersten Tag harte Klänge und energiegeladene Live-Acts in die Chemo. Über den Abend verteilen sich vier Bands unterschiedlicher Couleur, die mit lautstarken Sets für mitreißende Stimmung sorgen. Von intensiven Auftritten von HEATWAVE über MINUS YOUTH bis hin zu Split und DEFIANCE wird abwechslungsreiche Musik geboten."
   },
   {
    "d": "2027-01-08",
@@ -11309,7 +11470,8 @@
    "price": "15,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/drachenlichter-0/",
-   "id": "1701c128446c"
+   "id": "1701c128446c",
+   "desc": "Wenn die Dunkelheit über den egapark hereinbricht, erwachen die Drachen zum Leben. Bei Drachenlichter taucht ihr ein in eine fantastische Welt aus Licht, Farben und Musik. Eindrucksvolle Drachen bewegen sich, schnauben und speien Rauch. Effektvolle Beleuchtung und spannende Inszenierungen sorgen entlang des Rundgangs für eine ganz besondere Atmosphäre."
   },
   {
    "d": "2027-01-09",
@@ -11400,7 +11562,8 @@
    "price": "19,70 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/bootcat-0/",
-   "id": "44e8845df900"
+   "id": "44e8845df900",
+   "desc": "bootcat am 09.01.2027 in Dresden ► Alle Infos & Tickets auf Rausgegangen!"
   },
   {
    "d": "2027-01-09",
@@ -11517,7 +11680,8 @@
    "price": "15,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/drachenlichter-1/",
-   "id": "600cbb7ecdbe"
+   "id": "600cbb7ecdbe",
+   "desc": "Wenn die Dunkelheit über den egapark hereinbricht, erwachen die Drachen zum Leben. Bei Drachenlichter taucht ihr ein in eine fantastische Welt aus Licht, Farben und Musik. Eindrucksvolle Drachen bewegen sich, schnauben und speien Rauch. Effektvolle Beleuchtung und spannende Inszenierungen sorgen entlang des Rundgangs für eine ganz besondere Atmosphäre."
   },
   {
    "d": "2027-01-10",
@@ -11882,6 +12046,19 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/european-outdoor-film-tour-2026-eoft-181/",
    "id": "6528e3a1f531"
+  },
+  {
+   "d": "2027-01-14",
+   "t": "14:00",
+   "title": "The Fans Strike Back Exhibition",
+   "venue": "Markthalle",
+   "city": "Chemnitz",
+   "km": 68,
+   "cat": "Ausstellung",
+   "price": "25,00–28,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/the-fans-strike-back-exhibition-126/",
+   "id": "46d3f1798ab0"
   },
   {
    "d": "2027-01-14",
@@ -12308,7 +12485,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/offenes-zentrum-kostenlose-meditation-3/",
-   "id": "84f4964d3bc8"
+   "id": "84f4964d3bc8",
+   "desc": "Hier ist die Tür des Kadampa Meditationszentrums Dresden offen für alle, die sich das einfach mal anschauen wollen, Infos mitnehmen oder Fragen stellen wollen - zum Programm, zu Meditation & Buddhismus, und wie das im Leben helfen soll, auch wenn wir glauben nicht meditieren zu können. Jeder ist herzlich willkommen, unverbindlich vorbei zu schauen. Im Anschluss kann, wer mag, an einer kostenlosen 15-Min.-Meditation teilnehmen. Aktuelle Termine siehe Kalender, an ca."
   },
   {
    "d": "2027-01-16",
@@ -13993,6 +14171,19 @@
   {
    "d": "2027-02-13",
    "t": "20:00",
+   "title": "something rotten",
+   "venue": "Theatervorplatz Jena",
+   "city": "Jena",
+   "km": 74,
+   "cat": "Bühne",
+   "price": "20,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/something-rotten-1/",
+   "id": "1926529c1f3e"
+  },
+  {
+   "d": "2027-02-13",
+   "t": "20:00",
    "title": "ENGERLING",
    "venue": "Dixiebahnhof Dresden",
    "city": "Dresden",
@@ -14824,7 +15015,8 @@
    "cat": "Markt",
    "src": "marktcom",
    "url": "https://www.marktcom.de/veranstaltung/stadthalle-03253-doberlug-kirchhain",
-   "id": "03c829aeb4af"
+   "id": "03c829aeb4af",
+   "desc": "Unser schöner Antik+Trödelmarkt in Eisenberg (Thüringen) in der attraktiven Stadthalle im Zentrum Aufbau ab 07:00 Uhr / Verkauf 09:00-16:00 Uhr (Einlass für Besucher ab 08:30 Uhr) nur Altware (Antik, Trödel, Sammlerware, Gebrauchtwaren, Kleidung u.ä.), keine Neuware Anmeldung möglich (erwünscht) Standmieten für Trödel / Altware: 9 € pro lfdm. (es gelten hier auch unsere Pauschalen für 4 lfdm. (27 €) und 10 lfdm. (60 €) Eintritt 2,00 € im Nahbereich ausgeschildert"
   },
   {
    "d": "2027-03-07",
@@ -15857,7 +16049,8 @@
    "cat": "Markt",
    "src": "marktcom",
    "url": "https://www.marktcom.de/veranstaltung/nachtflohmarkt-leipzig-agra-messepark-in-04279-leipzig-sued?term_id=1177769",
-   "id": "13d0844b499f"
+   "id": "13d0844b499f",
+   "desc": "In Leipzig ist der beliebte Nachtflohmarkt schon Tradition. Von der Zeitschrift BUNTE wurde der Leipziger Nachtflohmarkt sogar unter die TOP 10 der schönsten Trödelmärkte Deutschlands ausgezeichnet. HÄNDLERINFORMATIONEN - Auf- und Abbau ab 12:00 Uhr und nicht vor 22:00 Uhr - Tische sind mitzubringen - Kassierung vor Ort gegen Quittung - Halle ist befahrbar - kostenfreie Parkplätze direkt hinter der Halle - Neuware und Restpostenware verboten - Textilien unerwünscht …"
   },
   {
    "d": "2027-04-10",

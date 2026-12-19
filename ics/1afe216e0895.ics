@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1afe216e0895@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T130000
 SUMMARY:Kader Attia: Le Sacre du Printemps – Am Vorabend des Krieges
 LOCATION:Archiv der Avantgarden - Egidio Marzona\, Dresden
-DESCRIPTION:5\,00 €\n\nhttps://rausgegangen.de/events/kader-attia-le-sa
- cre-du-printemps-am-vorabend-des-krieges-32/
+DESCRIPTION:Die Ausstellung “Kader Attia: Le Sacre du Printemps – Am 
+ Vorabend des Krieges” ist in Zusammenarbeit mit dem Künstler Kader Att
+ ia (*1970) entstanden. Ausgehend von Igor Strawinskys berühmten Ballett 
+ “Le Sacre du Printemps”\, das 1913 in Paris uraufgeführt wurde\, wir
+ ft die Präsentation einen kritischen Blick auf die Verbindungen zwischen
+  den historischen Avantgarden – wie Kubismus\, Futurismus und Expressio
+ nismus – und der Wirkungsgeschichte des Ersten Weltkrieges.\n\n5\,00 
+ €\n\nhttps://rausgegangen.de/events/kader-attia-le-sacre-du-printemps-a
+ m-vorabend-des-krieges-32/
 URL:https://rausgegangen.de/events/kader-attia-le-sacre-du-printemps-am-v
  orabend-des-krieges-32/
 BEGIN:VALARM

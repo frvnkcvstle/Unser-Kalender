@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e7dff98be1b3@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261227T140000
 DTEND;TZID=Europe/Berlin:20261227T160000
 SUMMARY:WINTER [MODUS] | OPEN AIR 27.12.2026
 LOCATION:Parkschloss Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/winter-modus-open-air-
- 27122026-0/
+DESCRIPTION:Wir schalten in den WINTER [MODUS] und laden euch zu einem ga
+ nz besonderen Open Air ins winterliche Parkschloss ein. Nach Weihnachten 
+ ist vor Silvester\, lasst uns gemeinsam das Jahr ausklingen. Packt euch w
+ arm ein\, bringt eure Lieblingsmenschen mit und lasst uns gemeinsam noch 
+ einmal tanzen\, bevor das Jahr zu Ende geht. Euch erwartet Heißer Glühw
+ ein\, feinste Leckereien\, gute Menschen und ein bisschen Open Air mitten
+  im Winter.\n\nfrei\n\nhttps://rausgegangen.de/events/winter-modus-open-a
+ ir-27122026-0/
 URL:https://rausgegangen.de/events/winter-modus-open-air-27122026-0/
 BEGIN:VALARM
 ACTION:DISPLAY

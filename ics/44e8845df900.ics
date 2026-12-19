@@ -21,12 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:44e8845df900@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20270109T200000
 DTEND;TZID=Europe/Berlin:20270109T220000
 SUMMARY:bootcat
 LOCATION:Dixiebahnhof Dresden\, Dresden
-DESCRIPTION:19\,70 €\n\nhttps://rausgegangen.de/events/bootcat-0/
+DESCRIPTION:bootcat am 09.01.2027 in Dresden ► Alle Infos & Tickets auf
+  Rausgegangen!\n\n19\,70 €\n\nhttps://rausgegangen.de/events/bootcat-0/
 URL:https://rausgegangen.de/events/bootcat-0/
 BEGIN:VALARM
 ACTION:DISPLAY

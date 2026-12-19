@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:930ddf27845a@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Sogno Numero Sette
 LOCATION:Theaterhaus - Probebühne\, Jena
-DESCRIPTION:20\,00 €\n\nhttps://rausgegangen.de/events/sogno-numero-set
- te-4/
+DESCRIPTION:Ein Roadtrip durch reale und imaginierte Landschaften: schmel
+ -zende Gletscher\, der Amazonas\, mediterrane Inseln\, verlassene Dörfe
+ r. Räume\, die sich im Wandel befinden und zugleich als Pro-jektionsfla
+ ̈chen dienen.\n\n20\,00 €\n\nhttps://rausgegangen.de/events/sogno-nume
+ ro-sette-4/
 URL:https://rausgegangen.de/events/sogno-numero-sette-4/
 BEGIN:VALARM
 ACTION:DISPLAY

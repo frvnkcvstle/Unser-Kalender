@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:138cb74c6cb3@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T090000
 DTEND;TZID=Europe/Berlin:20261220T110000
 SUMMARY:Winterleuchten
 LOCATION:egapark\, Erfurt
-DESCRIPTION:10\,00 €\n\nhttps://rausgegangen.de/events/winterleuchten-4
- 5/
+DESCRIPTION:In den dunklen Wintertagen erstrahlt der egapark in leuchtend
+ en Farben. Zauberhafte Lichtskulpturen und stimmungsvolle Leuchtelemente 
+ warten darauf\, auf einem 3 km langen Rundgang entdeckt zu werden. Flanie
+ ren Sie vom Haupteingang\, entlang der großen Wiese\, über Danakil bis 
+ hin zum Rosengarten und dem Deutschen Gartenbaumuseum.\n\n10\,00 €\n\nh
+ ttps://rausgegangen.de/events/winterleuchten-45/
 URL:https://rausgegangen.de/events/winterleuchten-45/
 BEGIN:VALARM
 ACTION:DISPLAY

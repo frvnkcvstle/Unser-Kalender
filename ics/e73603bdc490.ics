@@ -21,14 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e73603bdc490@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
 SUMMARY:Balkan Strings & Winter Tunes | Weltmusik-Weihnacht mit The Strin
  g Company
 LOCATION:Bibliothek Berliner Platz\, Erfurt
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/balkan-strings-winter-
- tunes-weltmusik-weihnacht-mit-the-stri-1/
+DESCRIPTION:Wenn der erste Frost die Fensterscheiben ziert und die Dunkel
+ heit früher einkehrt\, beginnt eine Zeit\, die nach Einkehr und Wärme r
+ uft. Wir laden Sie ein zu einer besonderen Konzertreihe in der Adventszei
+ t – ein musikalisches Innehalten zwischen Kerzenschein\, Klang und dem 
+ Duft von Glühwein. Freuen Sie sich auf traditionelle Weihnachtslieder au
+ s Deutschland\, England\, Russland\, Amerika und dem Libanon – zart\, g
+ eheimnisvoll und leuchtend wie Schneekristalle im Winterlicht.\n\nfrei\n\
+ nhttps://rausgegangen.de/events/balkan-strings-winter-tunes-weltmusik-wei
+ hnacht-mit-the-stri-1/
 URL:https://rausgegangen.de/events/balkan-strings-winter-tunes-weltmusik-
  weihnacht-mit-the-stri-1/
 BEGIN:VALARM

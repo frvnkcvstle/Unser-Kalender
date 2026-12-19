@@ -21,12 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b6651f027c33@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T200000
 SUMMARY:Neustädter Advent
 LOCATION:Scheunenvorplatz\, Dresden
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/neustadter-advent-19/
+DESCRIPTION:Ein romantisch illuminiertes Gründer- und Szeneviertel\, sin
+ nlicher Kerzenschein auf den Weihnachtsmärkten und an den herausgeputzte
+ n Ständen Kunsthandwerkliches\, klassische und historische Geschenkideen
+ : Das ist der Neustädter Advent in der Dresdner Neustadt. Die Erzgebirge
+ -Pyramide zeigt ihr kunstfertiges Gesicht\, und gemütliche Sitzgruppen l
+ aden ein\, in besinnlicher Atmosphäre den festlichen Klängen von Chöre
+ n und Bläsergruppen zu lauschen.\n\nfrei\n\nhttps://rausgegangen.de/even
+ ts/neustadter-advent-19/
 URL:https://rausgegangen.de/events/neustadter-advent-19/
 BEGIN:VALARM
 ACTION:DISPLAY

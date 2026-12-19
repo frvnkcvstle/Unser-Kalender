@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9529d495837d@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T150000
 DTEND;TZID=Europe/Berlin:20261219T170000
 SUMMARY:Der Prinz und die Erbse
 LOCATION:Freizeitzentrum Petersberg\, Erfurt
-DESCRIPTION:12\,00 €\n\nhttps://rausgegangen.de/events/der-prinz-und-di
- e-erbse-0/
+DESCRIPTION:Der Prinz und die Erbse am 19.12.2026 in Erfurt ► Alle Info
+ s & Tickets auf Rausgegangen!\n\n12\,00 €\n\nhttps://rausgegangen.de/ev
+ ents/der-prinz-und-die-erbse-0/
 URL:https://rausgegangen.de/events/der-prinz-und-die-erbse-0/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:17d6d362ac55@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T213000
 SUMMARY:Die Kammerspiele Magdeburg zu Gast im Literaturhaus
 LOCATION:Literaturhaus Magdeburg\, Magdeburg
-DESCRIPTION:18\,00–20\,00 €\n\nhttps://rausgegangen.de/events/die-kam
- merspiele-magdeburg-zu-gast-im-literaturhaus-1/
+DESCRIPTION:Die Kammerspiele Magdeburg zu Gast im Literaturhaus am 19.12.
+ 2026 in Magdeburg ► Alle Infos & Tickets auf Rausgegangen!\n\n18\,00–
+ 20\,00 €\n\nhttps://rausgegangen.de/events/die-kammerspiele-magdeburg-z
+ u-gast-im-literaturhaus-1/
 URL:https://rausgegangen.de/events/die-kammerspiele-magdeburg-zu-gast-im-
  literaturhaus-1/
 BEGIN:VALARM

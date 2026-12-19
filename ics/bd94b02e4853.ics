@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bd94b02e4853@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T120000
 DTEND;TZID=Europe/Berlin:20261220T140000
 SUMMARY:Wintermarkt Garage Ost
 LOCATION:Garage Ost Leipzig\, Leipzig
-DESCRIPTION:21\,80–90\,70 €\n\nhttps://rausgegangen.de/events/winterm
- arkt-garage-ost-7/
+DESCRIPTION:✨ WINTERMARKT IN DER GARAGE OST ✨ Draußen wird es kalt\,
+  drinnen machen wir es uns gemeinsam warm. Ab dem 29. November verwandelt
+  sich die Garage Ost jeden Sonntag in einen liebevoll gestalteten Winterm
+ arkt voller Kunst\, Kreativität und besonderer Begegnungen. Bis Weihnach
+ ten möchten wir einen Ort schaffen\, an dem Menschen stöbern\, entdecke
+ n\, ins Gespräch kommen und handgemachte Geschenke finden können. 🗓 
+ Jeden Sonntag ab dem 29.11.\n\n21\,80–90\,70 €\n\nhttps://rausgegange
+ n.de/events/wintermarkt-garage-ost-7/
 URL:https://rausgegangen.de/events/wintermarkt-garage-ost-7/
 BEGIN:VALARM
 ACTION:DISPLAY

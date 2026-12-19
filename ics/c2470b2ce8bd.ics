@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c2470b2ce8bd@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20270108T150000
 DTEND;TZID=Europe/Berlin:20270108T170000
 SUMMARY:Plagwitzer Naschmarkt
 LOCATION:Felsenkeller Biergarten\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/plagwitzer-naschmarkt-
- 16/
+DESCRIPTION:Nach dem wunderbaren Auftakt im letzten Jahr\, wird auch 2027
+  der Weihnachtsmarkt im Felsenkeller Biergarten vom Naschmarkt abgelöst.
+  Vom 8.-31. Januar verwandelt sich der Biergarten im Felsenkeller wieder 
+ in einen internationalen kulinarischen Wintermarkt\, abseits des kulinari
+ schen Mainstreams. Euch erwarten süße und herzhafte moderne Naschereien
+  aus Europa\, Korea und Japan\, aber auch Klassiker wie Baumstrietzel\, M
+ andelstand und Bratwurst sind zu finden.\n\nfrei\n\nhttps://rausgegangen.
+ de/events/plagwitzer-naschmarkt-16/
 URL:https://rausgegangen.de/events/plagwitzer-naschmarkt-16/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,12 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:600cbb7ecdbe@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20270110T170000
 DTEND;TZID=Europe/Berlin:20270110T190000
 SUMMARY:Drachenlichter
 LOCATION:egapark\, Erfurt
-DESCRIPTION:15\,00 €\n\nhttps://rausgegangen.de/events/drachenlichter-1/
+DESCRIPTION:Wenn die Dunkelheit über den egapark hereinbricht\, erwachen
+  die Drachen zum Leben. Bei Drachenlichter taucht ihr ein in eine fantast
+ ische Welt aus Licht\, Farben und Musik. Eindrucksvolle Drachen bewegen s
+ ich\, schnauben und speien Rauch. Effektvolle Beleuchtung und spannende I
+ nszenierungen sorgen entlang des Rundgangs für eine ganz besondere Atmos
+ phäre.\n\n15\,00 €\n\nhttps://rausgegangen.de/events/drachenlichter-1/
 URL:https://rausgegangen.de/events/drachenlichter-1/
 BEGIN:VALARM
 ACTION:DISPLAY

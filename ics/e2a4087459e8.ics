@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e2a4087459e8@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T160000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:Drei kleine Schweinchen (UA)
 LOCATION:tjg. theater junge generation\, Dresden
-DESCRIPTION:8\,00–16\,00 €\n\nhttps://rausgegangen.de/events/drei-kle
- ine-schweinchen-ua-7/
+DESCRIPTION:Sie bauen ein Haus aus Stroh\, eins aus Holz und eins aus Ste
+ in. Dann kommt der Wolf und pustet die Häuser weg. – Das ist die Gesch
+ ichte der drei kleinen Schweine. Aber war das wirklich so? Stimmt nicht\,
+  sagt der Wolf\, und er erzählt die Geschichte\, wie er sie erlebt hat. 
+ In seinem schönen Garten sitzt der junge Wolf ganz allein. Die anderen W
+ ölfe sind viel schneller als er. Aber vielleicht gehen kleine Schweinche
+ n die Dinge viel langsamer an\, denkt der Wolf.\n\n8\,00–16\,00 €\n\n
+ https://rausgegangen.de/events/drei-kleine-schweinchen-ua-7/
 URL:https://rausgegangen.de/events/drei-kleine-schweinchen-ua-7/
 BEGIN:VALARM
 ACTION:DISPLAY

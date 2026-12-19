@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5ca6455e3bd6@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T180000
 DTEND;TZID=Europe/Berlin:20261219T200000
 SUMMARY:Comedy Happy Hour | Eine Stunde Comedy
 LOCATION:Moritzbastei\, Leipzig
-DESCRIPTION:10\,00–12\,00 €\n\nhttps://rausgegangen.de/events/comedy-
- happy-hour-eine-stunde-comedy-74/
+DESCRIPTION:Im Karli Comedy Club Leipzig bringt die Comedy Happy Hour reg
+ elmäßig frische Newcomer:innen auf die Bühne\, die mit ihrem modernen 
+ Stand-up Lustige Impulse setzen. Hier erlebst du knackige 60 Minuten voll
+ er Witz und Vielfalt mitten in einer entspannten Lounge-Atmosphäre. Scha
+ u gern auf Instagram vorbei\, um die Acts des Abends zu entdecken 🎤
+ 🍻\n\nAbgesagt\n\nhttps://rausgegangen.de/events/comedy-happy-hour-eine
+ -stunde-comedy-74/
 URL:https://rausgegangen.de/events/comedy-happy-hour-eine-stunde-comedy-7
  4/
 BEGIN:VALARM

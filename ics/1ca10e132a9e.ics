@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1ca10e132a9e@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T210000
 SUMMARY:"Magische Weihnachten" - Die Dinnershow
 LOCATION:Carte Blanche Theater\, Dresden
-DESCRIPTION:95\,00 €\n\nhttps://rausgegangen.de/events/magische-weihnac
- hten-die-dinnershow-15/
+DESCRIPTION:Magische Weihnachten Der charmante Franzose "Kylian" verschmi
+ lzt mit scheinbar unmöglichen Vorhersagen\, Körper erzählen Geschichte
+ n\, die der Verstand kaum greifen kann\, und jeder einzelne Moment forder
+ t die Wahrnehmung Ihres Publikums heraus. Mit einem entschieden modernen 
+ und immersiven Ansatz erfinden Kylian & Mkos die klassischen Codes der Ma
+ gie völlig neu.\n\n95\,00 €\n\nhttps://rausgegangen.de/events/magische
+ -weihnachten-die-dinnershow-15/
 URL:https://rausgegangen.de/events/magische-weihnachten-die-dinnershow-15/
 BEGIN:VALARM
 ACTION:DISPLAY

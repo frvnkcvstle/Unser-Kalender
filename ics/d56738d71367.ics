@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d56738d71367@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20270103T190000
 DTEND;TZID=Europe/Berlin:20270103T210000
 SUMMARY:Barock Jazz 2027
 LOCATION:Dixiebahnhof Dresden\, Dresden
-DESCRIPTION:26\,30 €\n\nhttps://rausgegangen.de/events/barock-jazz-2027
- -0/
+DESCRIPTION:Barock Jazz 2027 am 03.01.2027 in Dresden ► Alle Infos & Ti
+ ckets auf Rausgegangen!\n\n26\,30 €\n\nhttps://rausgegangen.de/events/b
+ arock-jazz-2027-0/
 URL:https://rausgegangen.de/events/barock-jazz-2027-0/
 BEGIN:VALARM
 ACTION:DISPLAY

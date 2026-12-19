@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9dc8bf07c5c3@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20270102T120000
 DTEND;TZID=Europe/Berlin:20270102T140000
 SUMMARY:Felsenkeller Neujahrsflohmarkt
 LOCATION:Felsenkeller\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/felsenkeller-neujahrsf
- lohmarkt-0/
+DESCRIPTION:Der Felsenkeller Flohmarkt startet ins neue Jahr. Auch in den
+  kalten Monaten laden wir euch zum Flohmarkt\, mit Streetfood\, Musik und
+  mehr ein und begrüßen euch im historischen Ballsaal. Genießt die ents
+ pannte Atmosphäre mit Livemusik\, erfrischenden Getränken und Streetfoo
+ d! Der perfekte Rahmen\, um das neue Jahr mit Freunden und Familie einzul
+ äuten und das eine oder andere Schnäppchen zu ergattern.\n\nfrei\n\nhtt
+ ps://rausgegangen.de/events/felsenkeller-neujahrsflohmarkt-0/
 URL:https://rausgegangen.de/events/felsenkeller-neujahrsflohmarkt-0/
 BEGIN:VALARM
 ACTION:DISPLAY

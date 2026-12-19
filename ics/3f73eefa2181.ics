@@ -21,12 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3f73eefa2181@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T220000
 DTEND;TZID=Europe/Berlin:20261220T000000
 SUMMARY:KARAOKE & SEKT
 LOCATION:Klubhaus Kickerkeller\, Erfurt
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/karaoke-sekt-22/
+DESCRIPTION:KARAOKE & SEKT SAMSTAG\, 19.12. • 22 UHR EINTRITT FREI Mikr
+ o an\, Hemmungen aus. Karaoke & Sekt – sing\, was du fühlst (oder was 
+ du vergessen hast zu üben). Lip Sync mit Drama\, Acapella mit Mut\, Chor
+  mit Chaos – alles erlaubt\, alles geil. Sekttag: prickelnder Secco & S
+ ecco Mische zum Sonderpreis bis die Stimmbänder lächeln. Wer nicht sing
+ en will\, spielt vorn den Helden am Kicker oder philosophiert beim Schach
+ .\n\nfrei\n\nhttps://rausgegangen.de/events/karaoke-sekt-22/
 URL:https://rausgegangen.de/events/karaoke-sekt-22/
 BEGIN:VALARM
 ACTION:DISPLAY

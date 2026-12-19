@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:83223b06b864@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261220T140000
 DTEND;TZID=Europe/Berlin:20261220T160000
 SUMMARY:Der Tannenbaum
 LOCATION:Insel Theater\, Magdeburg
-DESCRIPTION:12\,50–27\,50 €\n\nhttps://rausgegangen.de/events/der-tan
- nenbaum-11/
+DESCRIPTION:Ein Weihnachtsmärchen aus Papier nach H. C. Andersen – fü
+ r alle ab 4 Jahren. Ein kleiner Tannenbaum wuchs draußen im Walde an ein
+ em sonnigen Platz auf\, und die Welt könnte nicht schöner sein. Die fri
+ sche Luft tat ihm gut\, die Vögel sangen\, und ein Hase sprang über ihn
+  hinweg. Aber der kleine Baum träumte so sehr davon\, größer und älte
+ r zu werden.\n\n12\,50–27\,50 €\n\nhttps://rausgegangen.de/events/der
+ -tannenbaum-11/
 URL:https://rausgegangen.de/events/der-tannenbaum-11/
 BEGIN:VALARM
 ACTION:DISPLAY

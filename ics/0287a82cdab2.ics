@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0287a82cdab2@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T180000
 SUMMARY:Winter-Markt @ Sektor Evolution
 LOCATION:Sektor Evolution\, Dresden
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/winter-markt-sektor-ev
- oltuion-0/
+DESCRIPTION:Was hilft besser gegen die anstehende Kälte als ein Zwiebell
+ ook? Am 19.12.2026 von 16:00 bis 20:00 Uhr könnt ihr im Sektor Evolution
+  auf unserem Flohmarkt shoppen\, bis euer Geldbeutel glüht. Von Socken 
+ über Jacken und Taschen bis hin zu Vinyls wird alles dabei sein.\n\nfrei
+ \n\nhttps://rausgegangen.de/events/winter-markt-sektor-evoltuion-0/
 URL:https://rausgegangen.de/events/winter-markt-sektor-evoltuion-0/
 BEGIN:VALARM
 ACTION:DISPLAY

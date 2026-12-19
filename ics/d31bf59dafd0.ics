@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d31bf59dafd0@unsere-unternehmungen
-DTSTAMP:20261219T040157Z
+DTSTAMP:20261219T225556Z
 DTSTART;TZID=Europe/Berlin:20261219T150000
 DTEND;TZID=Europe/Berlin:20261219T170000
 SUMMARY:Jenaer Bläserweihnacht
 LOCATION:Volksbad Jena\, Jena
-DESCRIPTION:25\,40 €\n\nhttps://rausgegangen.de/events/jenaer-blaserwei
- hnacht-0/
+DESCRIPTION:Festliche Einstimmung auf die schönsten Tage des Jahres mit
+  der Brass Band BlechKLANG Wenn die ersten Lichter leuchten\, der Duft vo
+ n Weihnachten in der Luft liegt und die Vorfreude auf die Feiertage wäc
+ hst\, ist es Zeit für die Jenaer Bläserweihnacht. Am 19. Dezember la
+ ̈dt die Brass Band BlechKLANG zu einem festlichen Konzerterlebnis ins Vo
+ lksbad Jena ein.\n\n25\,40 €\n\nhttps://rausgegangen.de/events/jenaer-b
+ laserweihnacht-0/
 URL:https://rausgegangen.de/events/jenaer-blaserweihnacht-0/
 BEGIN:VALARM
 ACTION:DISPLAY
