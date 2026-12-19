@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:95e917e4dcd9@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261227T200000
 DTEND;TZID=Europe/Berlin:20261227T220000
 SUMMARY:White Passing (UA)
@@ -32,8 +32,8 @@ DESCRIPTION:White Passing (UA) von Sarah Kilter Regie: Thirza Bruncken Vi
  de diejenigen nicht\, die sich als besonders reflektiert verstehen. Stüc
  kewettbewerb der Autor:innentheatertage am Deutschen Theater Berlin 2021.
   Eingeladen zu den Mülheimer Theatertagen — Stücke 2022 und zum Heide
- lberger Stückemarkt 2022.\n\nhttps://www.leipzig.de/kultur-und-freizeit/
- veranstaltungen/eventsingle/event/white-passing-ua-3
+ lberger Stückemarkt 2022.\n\n17\,00 €\n\nhttps://www.leipzig.de/kultur
+ -und-freizeit/veranstaltungen/eventsingle/event/white-passing-ua-3
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/white-passing-ua-3
 BEGIN:VALARM

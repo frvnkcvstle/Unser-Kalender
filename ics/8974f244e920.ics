@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8974f244e920@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261226T160000
 DTEND;TZID=Europe/Berlin:20261226T180000
 SUMMARY:Orgelkonzert zum Weihnachtsfest
 LOCATION:Gewandhaus zu Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/orgelkonzert-zum-weihnachtsfest-1
+DESCRIPTION:in Beschreibung\n\nhttps://www.leipzig.de/kultur-und-freizeit
+ /veranstaltungen/eventsingle/event/orgelkonzert-zum-weihnachtsfest-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/orgelkonzert-zum-weihnachtsfest-1
 BEGIN:VALARM

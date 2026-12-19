@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8ba68c6eadca@unsere-unternehmungen
+DTSTAMP:20261219T040157Z
+DTSTART;TZID=Europe/Berlin:20270116T200000
+DTEND;TZID=Europe/Berlin:20270116T220000
+SUMMARY:Prime Cats - Comedy Show
+LOCATION:SHOWBOXX\, Dresden
+DESCRIPTION:Phat Cat Comedy Club - LIVE Stand-Up Comedy im Herzen Leipzig
+ s! Schnappt euch euer Lieblingsgetränk und erlebt einen tollen Abend mit
+  einer bunten Mischung aus bekannten Comedians und Newcomer*innen! Euch e
+ rwartet ein intensives Lachmuskeltraining\, bei dem ihr garantiert einen 
+ Muskelkater davon tragt - mit bester Live-Unterhaltung durch die heißest
+ en Comedians aus ganz Deutschland und der Leipziger Szene.\n\n10\,00–85
+ \,40 €\n\nhttps://rausgegangen.de/events/stand-up-comedy-show-standup-c
+ omedy-mit-4-6-comedians-15/
+URL:https://rausgegangen.de/events/stand-up-comedy-show-standup-comedy-mi
+ t-4-6-comedians-15/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

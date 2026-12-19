@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:55d597c9faf9@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261227T203000
 DTEND;TZID=Europe/Berlin:20261227T223000
 SUMMARY:Peter Wassiljewski & Das Leschenko-Orchester: Winterball
@@ -32,9 +32,9 @@ DESCRIPTION:Aus dem sibirischen Wassiljewskoje sind sie nach einer abente
  ines Dorforchester aus Sibirien schreibt Musikgeschichte\, lässt die Lei
  denschaft entflammen: Berüchtigt für Tanzextase zu leidenschaftlichem T
  ango\, Balkanfolk\, russischen und ukrainischen Hits der 30er-Jahre und R
- ussian & Ukrainian Roll.\n\nhttps://www.leipzig.de/kultur-und-freizeit/ve
- ranstaltungen/eventsingle/event/peter-wassiljewski-das-leschenko-orcheste
- r-winterball
+ ussian & Ukrainian Roll.\n\n28 € / 25 € erm.\n\nhttps://www.leipzig.d
+ e/kultur-und-freizeit/veranstaltungen/eventsingle/event/peter-wassiljewsk
+ i-das-leschenko-orchester-winterball
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/peter-wassiljewski-das-leschenko-orchester-winterball
 BEGIN:VALARM

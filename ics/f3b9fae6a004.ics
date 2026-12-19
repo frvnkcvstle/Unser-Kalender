@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f3b9fae6a004@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261224T200000
 DTEND;TZID=Europe/Berlin:20261224T220000
 SUMMARY:BluesWeihnacht mit Mama Basuto
 LOCATION:JOLYS Live-Music-Bar\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/bluesweihnacht-mit-mama-basuto-1
+DESCRIPTION:15\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/vera
+ nstaltungen/eventsingle/event/bluesweihnacht-mit-mama-basuto-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/bluesweihnacht-mit-mama-basuto-1
 BEGIN:VALARM

@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5d2b8a1b873f@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:agra Antikmarkt Leipzig - Das Original
 LOCATION:ABUHA Seifert GmbH (teilweise überdacht)\, Leipzig
-DESCRIPTION:https://www.marktcom.de/veranstaltung/agra-antikmarkt-leipzig
- -das-original-in-04279-leipzig-sued?term_id=1177804
+DESCRIPTION:Bummeln auf Deutschlands größtem mobilen Kultmarkt für Ant
+ iquitäten- & Nostalgie-Liebhaber\, Sammler\, Kunstfreunde & Retrofans Ei
+ nmal monatlich immer am letzten Wochenende werden 500 -1000 Händler*inne
+ n aus ganz Deutschland und International mit frischer Ware und Raritäten
+  aus anno dazumal erwartet. In zwei großen Messehallen mit je 5000 m² F
+ läche und auf der riesigen Freifläche von nahezu 2 Hektar Größe entst
+ eht 2 Tage lang bei jedem Wetter ein Paradies für Sammlerherzen.\n\nhttp
+ s://www.marktcom.de/veranstaltung/agra-antikmarkt-leipzig-das-original-in
+ -04279-leipzig-sued?term_id=1177804
 URL:https://www.marktcom.de/veranstaltung/agra-antikmarkt-leipzig-das-ori
  ginal-in-04279-leipzig-sued?term_id=1177804
 BEGIN:VALARM

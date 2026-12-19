@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3d4668ce7362@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261226T170000
 DTEND;TZID=Europe/Berlin:20261226T190000
 SUMMARY:Eugen Onegin
@@ -33,8 +33,8 @@ DESCRIPTION:„Wie war einst das Glück so nahe!« Wir kennen alle diese
  ten und steht so auch für die Leidenschaft und Zerrissenheit des Komponi
  sten Tschaikowski: einerseits große Choroper\, andererseits beklemmendes
   Kammerspiel von zerbrochener Freundschaft und jugendlichem Leichtsinn.\n
- \nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/
- event/eugen-onegin-4
+ \n19\,00–106\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/vera
+ nstaltungen/eventsingle/event/eugen-onegin-4
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/eugen-onegin-4
 BEGIN:VALARM

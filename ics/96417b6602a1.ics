@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:96417b6602a1@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Nachtflohmarkt Leipzig / agra Messepark
 LOCATION:Projektzentrum 2.0 (überdacht)\, Leipzig
-DESCRIPTION:https://www.marktcom.de/veranstaltung/nachtflohmarkt-leipzig-
- agra-messepark-in-04279-leipzig-sued
+DESCRIPTION:In Leipzig ist der beliebte Nachtflohmarkt schon Tradition. V
+ on der Zeitschrift BUNTE wurde der Leipziger Nachtflohmarkt sogar unter d
+ ie TOP 10 der schönsten Trödelmärkte Deutschlands ausgezeichnet. HÄND
+ LERINFORMATIONEN - Auf- und Abbau ab 12:00 Uhr und nicht vor 22:00 Uhr - 
+ Tische sind mitzubringen - Kassierung vor Ort gegen Quittung - Halle ist 
+ befahrbar - kostenfreie Parkplätze direkt hinter der Halle - Neuware und
+  Restpostenware verboten - Textilien unerwünscht …\n\nhttps://www.mark
+ tcom.de/veranstaltung/nachtflohmarkt-leipzig-agra-messepark-in-04279-leip
+ zig-sued
 URL:https://www.marktcom.de/veranstaltung/nachtflohmarkt-leipzig-agra-mes
  separk-in-04279-leipzig-sued
 BEGIN:VALARM

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d89d5199b5bd@unsere-unternehmungen
+DTSTAMP:20261219T040157Z
+DTSTART;TZID=Europe/Berlin:20261229T103000
+DTEND;TZID=Europe/Berlin:20261229T123000
+SUMMARY:Familienführung „Schmecken\, Riechen\, Staunen – Mit allen S
+ innen durch die Antarktis“ (45 Minuten)
+LOCATION:Panometer Leipzig\, Leipzig
+DESCRIPTION:Wie riechen Pinguine? Wie schmecken Wolken in der Antarktis? 
+ Und wie fühlt sich die Haut eines Hais wohl an? In diesem interaktiven R
+ undgang durch die Panoramaausstellung ANTARKTIS ist Riechen\, Schmecken\,
+  Tasten und Staunen ausdrücklich erlaubt. Dabei werden Euch spannende Fa
+ kten über die Natur und das Klima dieser außergewöhnlichen Landschaft 
+ auf dem eisigen Kontinent nähergebracht. Eine vorherige Anmeldung über 
+ service(at)panometer.de wird empfohlen.\n\nhttps://www.leipzig.de/kultur-
+ und-freizeit/veranstaltungen/eventsingle/event/familienfuehrung-schmecken
+ -riechen-staunen-mit-allen-sinnen-durch-die-antarktis-45-minuten-20261229
+ -3
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/familienfuehrung-schmecken-riechen-staunen-mit-allen-sinnen-durch
+ -die-antarktis-45-minuten-20261229-3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

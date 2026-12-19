@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4c573ad7beee@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Remontehalle 3
 LOCATION:Schwarzmaerkte (überdacht)\, Großenhain
-DESCRIPTION:https://www.marktcom.de/veranstaltung/remontehalle-3-01558-gr
- ossenhain
+DESCRIPTION:20 Jahre Nachtflohmarkt in Großenhain! Da\, wo einst alles b
+ egann\, Großenhain die kleine Stadt\, die sehr wohl Trödeln kann!! Die 
+ Remontehalle liegt unweit vom Zentrum entfernt\, direkt am Arbeitsamt der
+  Stadt (Husarenstr. 1-3). Jeder kennt die ehemalige Veranstaltungshalle d
+ er Volksarmee. Kostenlose Händlerparkplätze direkt vor der Halle! In Gr
+ oßenhain kommt jeder auf seine Kosten\, der ein Herz hat für Altes\, Sk
+ urilles und für Kunst.\n\nhttps://www.marktcom.de/veranstaltung/remonteh
+ alle-3-01558-grossenhain
 URL:https://www.marktcom.de/veranstaltung/remontehalle-3-01558-grossenhain
 BEGIN:VALARM
 ACTION:DISPLAY

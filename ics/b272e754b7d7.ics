@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b272e754b7d7@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261222T190000
 DTEND;TZID=Europe/Berlin:20261222T210000
 SUMMARY:Bodecker & Neander
@@ -32,8 +32,8 @@ DESCRIPTION:Nichts Geringeres als die Rettung der Menschheit haben sich d
  r Pantomime mit Magie\, Slapstick\, Maskenspiel\, Musik und feinem Humor.
   Ob surreal\, komisch oder poetisch – jede Szene erzählt wortlos eine 
  Geschichte. Mit ihrem Regisseur Lionel Ménard erwecken sie sieben neue E
- pisoden zum Leben.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veransta
- ltungen/eventsingle/event/bodecker-neander-20261222
+ pisoden zum Leben.\n\n29\,90/24\,90 erm.\n\nhttps://www.leipzig.de/kultur
+ -und-freizeit/veranstaltungen/eventsingle/event/bodecker-neander-20261222
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/bodecker-neander-20261222
 BEGIN:VALARM

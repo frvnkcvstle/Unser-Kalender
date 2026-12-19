@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:84231c329b85@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:Liebe / Eine argumentative Übung
@@ -29,9 +29,8 @@ LOCATION:Schauspiel Leipzig\, Leipzig
 DESCRIPTION:LIEBE / Eine argumentative Übung von Sivan Ben Yishai Deutsc
  h von Maren Kames Studioinszenierung 2026 Regie: Katrin Plötner Olivia 
  Öl reflektiert in dieser argumentativen Übung ihre Beziehung mit Popeye
- \, einem muskulösen Seemann.\n\n17\,00 €\n\nhttps://www.leipzig.de/kul
- tur-und-freizeit/veranstaltungen/eventsingle/event/liebe-eine-argumentati
- ve-uebung-12
+ \, einem muskulösen Seemann.\n\nhttps://www.leipzig.de/kultur-und-freize
+ it/veranstaltungen/eventsingle/event/liebe-eine-argumentative-uebung-12
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/liebe-eine-argumentative-uebung-12
 BEGIN:VALARM

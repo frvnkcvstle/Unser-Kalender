@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c5e0cf6aa508@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261227T180000
 DTEND;TZID=Europe/Berlin:20261227T200000
 SUMMARY:Was ihr wollt - (A Tortured Lover’s Version)
@@ -32,8 +32,9 @@ DESCRIPTION:Was ihr wollt (A Tortured Lover’s Version) von William Shak
  , doch die liebt Cesario und der hat wiederum ein Auge auf Orsino geworfe
  n. Das allein wäre kompliziert genug\, doch noch dazu ist Cesario gar ni
  cht Cesario\, sondern die verkleidete Viola. Und so beginnt die große Ve
- rwechslung.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen
- /eventsingle/event/was-ihr-wollt-a-tortured-lovers-version-3
+ rwechslung.\n\n16\,00–35\,00 €\n\nhttps://www.leipzig.de/kultur-und-f
+ reizeit/veranstaltungen/eventsingle/event/was-ihr-wollt-a-tortured-lovers
+ -version-3
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/was-ihr-wollt-a-tortured-lovers-version-3
 BEGIN:VALARM

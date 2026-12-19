@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2180befbad71@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261226T170000
 DTEND;TZID=Europe/Berlin:20261226T190000
 SUMMARY:Weihnachtsliedersingen mit den Nikolaiposaunen
@@ -32,9 +32,9 @@ DESCRIPTION:Jedes Jahr wieder laden die Nikolaiposaunen zum gemeinsamen W
  nnern und genießen erklingen am zweiten Weihnachtsfeiertag in der Philip
  puskirche. Der Posaunenchor der Nikolaikirche Leipzig spielt in guter Tra
  dition gemeinsam mit und für Groß und Klein eine festliche Weihnachtsst
- unde. Herzlich willkommen!\n\nhttps://www.leipzig.de/kultur-und-freizeit/
- veranstaltungen/eventsingle/event/weihnachtsliedersingen-mit-den-nikolaip
- osaunen-1
+ unde. Herzlich willkommen!\n\nfrei\n\nhttps://www.leipzig.de/kultur-und-f
+ reizeit/veranstaltungen/eventsingle/event/weihnachtsliedersingen-mit-den-
+ nikolaiposaunen-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/weihnachtsliedersingen-mit-den-nikolaiposaunen-1
 BEGIN:VALARM

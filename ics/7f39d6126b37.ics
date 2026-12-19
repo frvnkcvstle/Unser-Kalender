@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f39d6126b37@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261219T180000
 DTEND;TZID=Europe/Berlin:20261219T200000
 SUMMARY:Spieglein\, Spieglein\, halt's Maul\, wir müssen nachdenken
@@ -29,8 +29,8 @@ LOCATION:Schauspiel Leipzig\, Leipzig
 DESCRIPTION:mit Texten von Ada Berger und Liv StrömquistÜbersetzung: 
  Ellen Neuser und Leonard Merkes Künstlerische Leitung: Ellen NeuserFrau
   muss keine böse Stiefmutter sein\, um einen Horror vor dem zu bekommen
- \, was der Spiegel ihr täglich mitteilt.\n\n5\,00 €\n\nhttps://rausge
- gangen.de/events/spieglein-spieglein-halts-maul-wir-mussen-nachdenken-50/
+ \, was der Spiegel ihr täglich mitteilt.\n\nhttps://rausgegangen.de/eve
+ nts/spieglein-spieglein-halts-maul-wir-mussen-nachdenken-50/
 URL:https://rausgegangen.de/events/spieglein-spieglein-halts-maul-wir-mus
  sen-nachdenken-50/
 BEGIN:VALARM

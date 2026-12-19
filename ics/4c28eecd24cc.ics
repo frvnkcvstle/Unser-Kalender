@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4c28eecd24cc@unsere-unternehmungen
+DTSTAMP:20261219T040157Z
+DTSTART;TZID=Europe/Berlin:20261225T080000
+DTEND;TZID=Europe/Berlin:20261225T100000
+SUMMARY:„Jetzt erst recht“ – Die Wiedergründung der Jüdischen Gem
+ einde Chemnitz –
+LOCATION:Neues Rathaus\, Chemnitz
+DESCRIPTION:Die Ausstellung erinnert an die Wiedergründung der Jüdische
+ n Gemeinde Chemnitz nach der Shoah. Am 7. September 1945 kamen 18 jüdisc
+ he Überlebende zusammen\, um einen Neuanfang jüdischen Lebens in Chemni
+ tz zu ermöglichen. Historische Fotografien und Dokumente zeigen\, wie di
+ e Überlebenden trotz Verfolgung\, Verlust und Zerstörung mit Mut\, Zusa
+ mmenhalt und Glauben eine neue Gemeinschaft aufbauten. Die Ausstellung ba
+ siert auf der langjährigen Forschung des Historikers Dr.\n\nfrei\n\nhttp
+ s://rausgegangen.de/events/jetzt-erst-recht-die-wiedergrundung-der-judisc
+ hen-gemeinde-c-22/
+URL:https://rausgegangen.de/events/jetzt-erst-recht-die-wiedergrundung-de
+ r-judischen-gemeinde-c-22/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

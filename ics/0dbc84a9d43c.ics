@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0dbc84a9d43c@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T200000
 SUMMARY:Viel Lärm um Nichts
@@ -32,9 +32,9 @@ DESCRIPTION:„Böse Reden sind nur böse Luft“ … ist es wirklich nur
   eine Abwehr gegen traditionelles Rollenverhalten und Bevormundung? Mit S
  hakespeares Stück aus dem Jahr 1599 finden die Jugendlichen der Theaterg
  ruppe unterStrom eine Textvorlage\, die mit Leichtigkeit und gewandtem Wo
- rt fein gesponnene Bezüge ins heute zieht.\n\nhttps://www.leipzig.de/kul
- tur-und-freizeit/veranstaltungen/eventsingle/event/viel-laerm-um-nichts-2
- 0261220-4
+ rt fein gesponnene Bezüge ins heute zieht.\n\n4\,00–5\,00 €\n\nhttps
+ ://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/v
+ iel-laerm-um-nichts-20261220-4
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/viel-laerm-um-nichts-20261220-4
 BEGIN:VALARM

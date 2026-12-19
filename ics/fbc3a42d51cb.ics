@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fbc3a42d51cb@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261219T120000
 SUMMARY:Anatomische Sammlung Jena - Dauerausstellung
 LOCATION:Institut für Anatomie\, Jena
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/anatomische-sammlung-j
- ena-dauerausstellung-228/
+DESCRIPTION:Die Anatomische Sammlung in Jena ist auf die Anatomie des Men
+ schen ausgerichtet. Seit dem Anfang des 19. Jahrhunderts dient sie der Au
+ sbildung von Studierenden der Human- und Zahnmedizin und steht einer brei
+ ten medizinischen Fachöffentlichkeit zur Verfügung. Die öffentliche Da
+ uerausstellung im Institut für Anatomie befindet sich in den ältesten R
+ äumen der Universität\, dem Collegium Jenense.\n\nfrei\n\nhttps://rausg
+ egangen.de/events/anatomische-sammlung-jena-dauerausstellung-228/
 URL:https://rausgegangen.de/events/anatomische-sammlung-jena-dauerausstel
  lung-228/
 BEGIN:VALARM

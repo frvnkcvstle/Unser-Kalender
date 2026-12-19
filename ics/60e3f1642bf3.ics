@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:60e3f1642bf3@unsere-unternehmungen
+DTSTAMP:20261219T040157Z
+DTSTART;TZID=Europe/Berlin:20261220T120000
+DTEND;TZID=Europe/Berlin:20261220T140000
+SUMMARY:Trödeln für den Tierschutz
+LOCATION:Trödeln für den Tierschutz\, Leipzig
+DESCRIPTION:Wir lösen unsere Trödelhalle 500m2 Lützner Str. 27 Leipzig
+  Lindenau im Hof auf und alles muss bis 20.12. raus. Erlös geht in den T
+ ierschutz. Kommt gern vorbei und helft mit\n\nfrei\n\nhttps://rausgegange
+ n.de/events/trodeln-fur-den-tierschutz-3/
+URL:https://rausgegangen.de/events/trodeln-fur-den-tierschutz-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

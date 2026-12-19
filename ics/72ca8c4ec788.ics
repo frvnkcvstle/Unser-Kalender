@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:72ca8c4ec788@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261227T200000
 DTEND;TZID=Europe/Berlin:20261227T220000
 SUMMARY:Test Cats - Comedy Show
@@ -31,8 +31,8 @@ DESCRIPTION:TEST CATS AM DIENSTAG Die perfekte Mischung aus Comedy und Ba
  d bestes Material. Dazu das Rage-Cats-Special: Gäste schreiben ihren All
  tagsfrust auf einen Zettel – Gemeinsam mit dem Publikum befreien wir di
  ch von deinem Rage und dein schlechter Tag wird zur besten Pointe des Abe
- nds.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/events
- ingle/event/test-cats-comedy-show-25
+ nds.\n\nAbgesagt\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstalt
+ ungen/eventsingle/event/test-cats-comedy-show-25
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/test-cats-comedy-show-25
 BEGIN:VALARM

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5d95c7f28978@unsere-unternehmungen
+DTSTAMP:20261219T040157Z
+DTSTART;TZID=Europe/Berlin:20261219T100000
+DTEND;TZID=Europe/Berlin:20261219T120000
+SUMMARY:Ich bin ein Sender... Die Zeichnungen von Joseph Beuys
+LOCATION:Kupferstich-Kabinett\, Dresden
+DESCRIPTION:Joseph Beuys (1921–1986) zählt zu den bedeutendsten Künst
+ lern der deutschen Nachkriegszeit. Als Zeichner\, Bildhauer\, Aktions- un
+ d Installationskünstler sowie als Lehrer und Denker entwickelte er einen
+  erweiterten Kunstbegriff\, der Kunst auch als gesellschaftliche Gestaltu
+ ngskraft verstand.\n\n18\,00 €\n\nhttps://rausgegangen.de/events/ich-bi
+ n-ein-sender-die-zeichnungen-von-joseph-beuys-49/
+URL:https://rausgegangen.de/events/ich-bin-ein-sender-die-zeichnungen-von
+ -joseph-beuys-49/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

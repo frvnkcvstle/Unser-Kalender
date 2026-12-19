@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:10a7b59897c9@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261222T110000
 DTEND;TZID=Europe/Berlin:20261222T130000
 SUMMARY:Alice im Wunderland
 LOCATION:Musikalische Komödie\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/alice-im-wunderland-1
+DESCRIPTION:12\,00–61\,00 €\n\nhttps://www.leipzig.de/kultur-und-frei
+ zeit/veranstaltungen/eventsingle/event/alice-im-wunderland-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/alice-im-wunderland-1
 BEGIN:VALARM

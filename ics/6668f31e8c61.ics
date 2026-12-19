@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6668f31e8c61@unsere-unternehmungen
-DTSTAMP:20261218T142708Z
+DTSTAMP:20261219T040157Z
 DTSTART;TZID=Europe/Berlin:20261225T170000
 DTEND;TZID=Europe/Berlin:20261225T190000
 SUMMARY:Der Nussknacker
@@ -31,9 +31,9 @@ DESCRIPTION:Ein geheimnisvoller Weihnachtsabend\, ein funkelnder Tannenba
  ur im Märchen vorkommt. Der Nussknacker\, den sie zu Weihnachten bekommt
  \, wird zum Tor in eine magische Welt\, in der Spielzeuge erwachen\, Mäu
  se kämpfen\, Schneeflocken tanzen und Träume wahr werden. Kaloyan Boyad
- jiev haucht dem geliebten Klassiker neues Leben ein.\n\nhttps://www.leipz
- ig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-nussknack
- er-15
+ jiev haucht dem geliebten Klassiker neues Leben ein.\n\n19\,00–106\,00 
+ €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsi
+ ngle/event/der-nussknacker-15
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/der-nussknacker-15
 BEGIN:VALARM
