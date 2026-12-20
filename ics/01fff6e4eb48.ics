@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:01fff6e4eb48@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20261222T200000
 DTEND;TZID=Europe/Berlin:20261222T220000
 SUMMARY:Wüste
@@ -32,8 +32,9 @@ DESCRIPTION:Wüste von Sam Max Deutsch von Maria Milisavljevic Regie: Wil
  ährend ihr Partner Tom bereits am Filmset glänzen darf\, geht Chloe mit
   ihrer Assistentin Hannah immer wieder den Text durch. Alle drei versuche
  n ihre Rollen so intensiv wie möglich auszufüllen. Dabei entgehen ihnen
-  Dinge\, die sich vor ihren eigenen Augen abspielen.\n\nhttps://www.leipz
- ig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/wueste-4
+  Dinge\, die sich vor ihren eigenen Augen abspielen.\n\n17\,00 €\n\nhtt
+ ps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event
+ /wueste-4
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/wueste-4
 BEGIN:VALARM

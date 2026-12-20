@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0e19198e0dd2@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T130000
 SUMMARY:Die Weihnachtsgeschichte
 LOCATION:Galli Theater & Training Center\, Erfurt
-DESCRIPTION:10\,60–13\,10 €\n\nhttps://rausgegangen.de/events/die-wei
- hnachtsgeschichte-75/
+DESCRIPTION:Märchentheater für die ganze FamilieIn diesem Theaterstu
+ ̈ck wird die biblische Geschichte der Geburt Jesu mit sehr viel Humor da
+ rgestellt: Die Verkündigung des Engels\, daß Maria einen Sohn gebäre
+ n wird\, dessen Namen Jesum sein wird\, die Herbergssuche von Maria und J
+ osef\, das Aufbäumen des Herodes gegen das heilige Kind\, die Huldigung
+  der Hirten und Dreikönige\, die kommen\, um dem Kind in der Krippe zu 
+ huldigen.Erleben Sie mit Ihren Kindern die Weihnachtsgeschichte in …\n\
+ n10\,60–13\,10 €\n\nhttps://rausgegangen.de/events/die-weihnachtsgesc
+ hichte-75/
 URL:https://rausgegangen.de/events/die-weihnachtsgeschichte-75/
 BEGIN:VALARM
 ACTION:DISPLAY

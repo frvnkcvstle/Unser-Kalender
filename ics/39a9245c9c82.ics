@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:39a9245c9c82@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20261221T140000
 DTEND;TZID=Europe/Berlin:20261221T160000
 SUMMARY:Art 'n' Design – The X-mas-Procrastination-Masters
 LOCATION:Kunstraum connewitz\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/art-n-design-the-x-mas
- -procrastination-masters-0/
+DESCRIPTION:Kurz vor Heiligabend noch keinen Plan\, was unter den Baum so
+ ll? Keine Panik – das Art ’n’ Design – The X-mas-Procrastination-
+ Masters im Leipziger Süden rettet alle\, die das Geschenke-Shopping erfo
+ lgreich bis auf die letzten Meter aufgeschoben haben. Vom 21. bis 23. Dez
+ ember verwandelt sich der KNSTRM Connewitz (Kochstraße 96a) jeweils von 
+ 14 bis 19 Uhr in den perfekten Zufluchtsort für Last-Minute-Suchende.\n\
+ nfrei\n\nhttps://rausgegangen.de/events/art-n-design-the-x-mas-procrastin
+ ation-masters-0/
 URL:https://rausgegangen.de/events/art-n-design-the-x-mas-procrastination
  -masters-0/
 BEGIN:VALARM

@@ -21,12 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dfaea1d96d37@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20270110T150000
 DTEND;TZID=Europe/Berlin:20270110T170000
 SUMMARY:Neujahrsfeuer
 LOCATION:Stiftsgut Liebertwolkwitz\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/neujahrsfeuer-0/
+DESCRIPTION:Gemeinsam mit der Freiwilligen Feuerwehr Liebertwolkwitz vera
+ nstalten wir unser traditionelles Neujahrsfeuer. Bei einem großen Feuer\
+ , heißen Getränken und leckerem Essen wollen wir gemeinsam mit Euch das
+  neue Jahr begrüßen. Eine gute Gelegenheit\, Freunde und Nachbarn zu tr
+ effen\, miteinander ins Gespräch zu kommen und ein paar gemütliche Stun
+ den zu verbringen.\n\nfrei\n\nhttps://rausgegangen.de/events/neujahrsfeue
+ r-0/
 URL:https://rausgegangen.de/events/neujahrsfeuer-0/
 BEGIN:VALARM
 ACTION:DISPLAY

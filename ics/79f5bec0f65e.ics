@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:79f5bec0f65e@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20261221T190000
 DTEND;TZID=Europe/Berlin:20261221T210000
 SUMMARY:Letzte Station Torgau. Eine kalte Umarmung (UA)
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:17\,00 €\n\nhttps://rausgegangen.de/events/letzte-station-t
- orgau-eine-kalte-umarmung-ua-9/
+DESCRIPTION:https://rausgegangen.de/events/letzte-station-torgau-eine-kal
+ te-umarmung-ua-9/
 URL:https://rausgegangen.de/events/letzte-station-torgau-eine-kalte-umarm
  ung-ua-9/
 BEGIN:VALARM

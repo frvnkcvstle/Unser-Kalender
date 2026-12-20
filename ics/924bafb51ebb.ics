@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:924bafb51ebb@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20261226T200000
 DTEND;TZID=Europe/Berlin:20261226T220000
 SUMMARY:Ost (UA)
@@ -32,9 +32,9 @@ DESCRIPTION:Auftragswerk des Schauspiel Leipzig OST (UA) von Wolfram Höl
  t stattfindet\, damals und heute? Über einen Bogen von fast hundert Jahr
  en porträtiert dieses Stück beispielhafte Schicksale der Kategorie OST.
   Verortet zwischen der Ukraine\, Russland\, Polen und den Gebieten der eh
- emaligen DDR erweist sich dieses Label als äußert wandelbar ….\n\n19\
- ,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eve
- ntsingle/event/ost-ua-1
+ emaligen DDR erweist sich dieses Label als äußert wandelbar ….\n\nhtt
+ ps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event
+ /ost-ua-1
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/ost-ua-1
 BEGIN:VALARM

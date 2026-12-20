@@ -21,14 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8cbabb602f3e@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20261227T140000
 DTEND;TZID=Europe/Berlin:20261227T160000
 SUMMARY:xMas EDITION - Weihnachts-Café und Pop-Up-Shop Teil 2 @Schärdsc
  hher
 LOCATION:Schärdschher\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/xmas-edition-weihnacht
- s-cafe-und-pop-up-shop-teil-2-schardsc-0/
+DESCRIPTION:Die Weihnachtsstimmung stellt sich nach allem AdventsTrubel e
+ rst nach den Feiertagen ein? Besuchen Sie unser Weihnachts-Café und geni
+ eßen Sie hausgemachten Punsch und allerlei selbbstgebackene Leckereien n
+ ach altem Familienrezept. Oder möchten Sie sich selbst beschenken? Im Po
+ p-Up-Shop und den Schaufenstern des Felgentreff Hofes präsentieren sich 
+ 12 Kreative aus Leipzig und zeigen ihre Kunst bis ins neue Jahr hinein.\n
+ \nfrei\n\nhttps://rausgegangen.de/events/xmas-edition-weihnachts-cafe-und
+ -pop-up-shop-teil-2-schardsc-0/
 URL:https://rausgegangen.de/events/xmas-edition-weihnachts-cafe-und-pop-u
  p-shop-teil-2-schardsc-0/
 BEGIN:VALARM

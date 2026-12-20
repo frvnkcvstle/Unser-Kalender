@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c574dcf99eb3@unsere-unternehmungen
+DTSTAMP:20261220T040337Z
+DTSTART;TZID=Europe/Berlin:20261230T200000
+DTEND;TZID=Europe/Berlin:20261230T220000
+SUMMARY:Harakiri To Go - Sabine Kühne-Londa\, Bernd Herold\, Sven Reese\
+ , Hartmut Schwarze
+LOCATION:Leipziger Pfeffermühle\, Leipzig
+DESCRIPTION:Wir sitzen in Haft. In Lachhaft. Die Welt hält sich den Bauc
+ h vor Lachen - Deutschland macht mal wieder Spaß. Wir sind der Vorreiter
+  auf dem Schlachtross. Der Staat geht voran\, aber der Bürger kommt nich
+ t mehr mit. Jeder hat eine Meinung\, aber keine Ahnung. Wir lassen uns je
+ de Menge einfallen – auch unsere Brücken. Früher wurde die Bahn gesch
+ ätzt\, heute schätzt man die Fahrzeiten. E-Mail\, E-Auto\, E-Goisten. W
+ ir machen weiter\, als ob es kein Morgen gäbe.\n\nhttps://www.leipzig.de
+ /kultur-und-freizeit/veranstaltungen/eventsingle/event/harakiri-to-go-sab
+ ine-kuehne-londa-bernd-herold-sven-reese-hartmut-schwarze-19
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/harakiri-to-go-sabine-kuehne-londa-bernd-herold-sven-reese-hartmu
+ t-schwarze-19
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

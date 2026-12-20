@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:18dd6fdfad5d@unsere-unternehmungen
+DTSTAMP:20261220T040337Z
+DTSTART;TZID=Europe/Berlin:20261222T170000
+DTEND;TZID=Europe/Berlin:20261222T190000
+SUMMARY:Reise ins Herz der deutschen Justiz: Erleben Sie das Bundesverwal
+ tungsgericht
+LOCATION:Leipziger Stadtevents\, Leipzig
+DESCRIPTION:Es wahrt die Rechtseinheit in der Bundesrepublik Deutschland 
+ und ist damit ein Herzstück unserer Demokratie: das Bundesverwaltungsger
+ icht. Die Tour ermöglicht eine spannende Reise mitten hinein in dieses H
+ erz der deutschen Justiz. Entdecken Sie mit uns hautnah die deutsche Rech
+ tsgeschichte in dem faszinierenden Gebäudekomplex. Das Bundesverwaltungs
+ gericht ist das höchste Verwaltungsgericht Deutschlands.\n\nhttps://www.
+ leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/reise-in
+ s-herz-der-deutschen-justiz-erleben-sie-das-bundesverwaltungsgericht-2026
+ 1222-2
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/reise-ins-herz-der-deutschen-justiz-erleben-sie-das-bundesverwalt
+ ungsgericht-20261222-2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

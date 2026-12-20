@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fe768c3eac83@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20261220T170000
 DTEND;TZID=Europe/Berlin:20261220T190000
 SUMMARY:Sind die Lichter angezündet
 LOCATION:Lindenauer Markt\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/sind-die-lichter-angez
- undet-5/
+DESCRIPTION:Traditionelles TDJW-Weihnachtssingen in Lindenau mit Punsch u
+ nd Glühwein an jedem Adventssonntag im Dezember.\n\nfrei\n\nhttps://raus
+ gegangen.de/events/sind-die-lichter-angezundet-5/
 URL:https://rausgegangen.de/events/sind-die-lichter-angezundet-5/
 BEGIN:VALARM
 ACTION:DISPLAY

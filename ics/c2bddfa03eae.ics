@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c2bddfa03eae@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20270109T200000
 DTEND;TZID=Europe/Berlin:20270109T220000
 SUMMARY:Neujahr Mosh Fest - Tag 2
 LOCATION:Chemiefabrik\, Dresden
-DESCRIPTION:35\,00 €\n\nhttps://rausgegangen.de/events/neujahr-mosh-fes
- t-tag-2-0/
+DESCRIPTION:Das Neujahr Mosh Fest ist zurück – und bringt die Energie 
+ der ersten Januarwoche auf zwei Tage voller Live-Musik und Gemeinschaft. 
+ Statt nur eines einzelnen Abends verwandelt sich das traditionelle Neujah
+ rs-Mosh jetzt in ein richtiges Festival\, bei dem das neue Jahr mit Freun
+ den und guter Musik eingeläutet wird. An den beiden Tagen\, dem 8. und 9
+ . Januar\, stehen insgesamt acht Bands auf der Bühne\, die mit ihren Sou
+ nds das Publikum kräftig in Bewegung bringen.\n\n35\,00 €\n\nhttps://r
+ ausgegangen.de/events/neujahr-mosh-fest-tag-2-0/
 URL:https://rausgegangen.de/events/neujahr-mosh-fest-tag-2-0/
 BEGIN:VALARM
 ACTION:DISPLAY

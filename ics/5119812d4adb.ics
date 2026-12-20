@@ -21,13 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5119812d4adb@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20261225T160000
 DTEND;TZID=Europe/Berlin:20261225T180000
 SUMMARY:Weihnachtskonzert
 LOCATION:Grüne Zitadelle Magdeburg\, Magdeburg
-DESCRIPTION:33\,30 €\n\nhttps://rausgegangen.de/events/weihnachtskonzer
- t-109/
+DESCRIPTION:Wenn Weihnachten ist - stimmt Sie der Polizeichor Magdeburg w
+ ieder ein auf besinnliche Tage zum Jahresende 2026.https://polizeichor-ma
+ gdeburg.jimdoweb.com/Einlass: 14:15 Uhr\n\n33\,30 €\n\nhttps://rausgega
+ ngen.de/events/weihnachtskonzert-109/
 URL:https://rausgegangen.de/events/weihnachtskonzert-109/
 BEGIN:VALARM
 ACTION:DISPLAY

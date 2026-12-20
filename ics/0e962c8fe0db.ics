@@ -21,12 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0e962c8fe0db@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20261220T150000
 DTEND;TZID=Europe/Berlin:20261220T170000
 SUMMARY:Winterfest Leipzig Ost
 LOCATION:NavKurd\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/winterfest-215/
+DESCRIPTION:WINTERFEST Punsch\, Kunst\, Kultur & Solidarität im Viertel!
+  Am Sonntag\, den 20. Dezember\, möchten wir von 15 bis 22 Uhr als Viert
+ el zusammenkommen. In gemütlicher Atmosphäre wollen wir gemeinsam Punsc
+ h trinken\, Gebäck essen und miteinander ins Gespräch kommen. Begleitet
+  wird dasTreffen von einem kleinen kulturellen Programm\, und vor Ort hab
+ t ihr außerdem die Möglichkeit\, kreative Drucke\, Basteleien\, Kerzen 
+ und andere kleine Dinge gegen eine Spende mitzunehmen.\n\nfrei\n\nhttps:/
+ /rausgegangen.de/events/winterfest-215/
 URL:https://rausgegangen.de/events/winterfest-215/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6ddd2efe8d5c@unsere-unternehmungen
-DTSTAMP:20261219T225556Z
+DTSTAMP:20261220T040337Z
 DTSTART;TZID=Europe/Berlin:20261221T110000
 DTEND;TZID=Europe/Berlin:20261221T130000
 SUMMARY:Weihnachtskunstmarkt „Letzter Tag für Geschenke“
 LOCATION:20blue.arts - Raum für Kunst und Gesellschaft\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/weihnachtskunstmarkt-letzter-tag-fuer-geschenke-20261221
+DESCRIPTION:frei\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstalt
+ ungen/eventsingle/event/weihnachtskunstmarkt-letzter-tag-fuer-geschenke-2
+ 0261221
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/weihnachtskunstmarkt-letzter-tag-fuer-geschenke-20261221
 BEGIN:VALARM
