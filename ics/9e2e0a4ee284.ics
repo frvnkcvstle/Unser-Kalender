@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9e2e0a4ee284@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T190000
+DTEND;TZID=Europe/Berlin:20261231T210000
+SUMMARY:BALLROOM BOHEME – Silvester im Felsenkeller Leipzig
+LOCATION:Felsenkeller\, Leipzig
+DESCRIPTION:BALLROOM BOHEME Silvester im Felsenkeller ? 31.12.2026 • Fe
+ lsenkeller Leipzig ? ?? The Great New Year’s Eve ?? ——————
+ ———————– ? LIVE BANDs • DJs • ENTERTAINMENT ? 20\, 30
+ \, 40er JAHRE MUSIK • SWING • ROCK’N’ROLL • ALL TIME CLASSICS H
+ erzlich willkommen im BALLROOM BOHEME. Die Silvesterparty im historischen
+  Ballsaal des Felsenkellers Leipzig. Zum Jahreswechsel entführen wir sie
+  wieder und auf eine wilde Reise in die goldenen 1920er Jahre.\n\n40\,00 
+ €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsi
+ ngle/event/ballroom-boheme-silvester-im-felsenkeller-leipzig
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/ballroom-boheme-silvester-im-felsenkeller-leipzig
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

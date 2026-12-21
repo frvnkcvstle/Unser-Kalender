@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:52c9a32811ea@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T150000
+DTEND;TZID=Europe/Berlin:20261231T170000
+SUMMARY:da capo - D. Richter\, B. Damrau\, P. Percy\, B. Korward\, H. Sch
+ warze
+LOCATION:Leipziger Pfeffermühle\, Leipzig
+DESCRIPTION:da capo …Wiedersehen macht Freude. Besonders dort\, wo sowi
+ eso Freude angesagt ist – im Kabarett. In der Pfeffermühle gibt es ein
+  Wiedersehen der besonderen Art: unvergessene Klassiker aus älteren und 
+ gnadenlos gute Highlights aus aktuellen Programmen\, bunt gemixt und mit 
+ Pfeffer serviert von Burkhard Damrau\, Dieter Richter\, Peter Percy\, Bob
+  Korward (dr.) & Hartmut Schwarze (p). Eine satirische Partie mit da capo
+  – Effekt.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltunge
+ n/eventsingle/event/da-capo-d-richter-b-damrau-p-percy-b-korward-h-schwar
+ ze-9
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/da-capo-d-richter-b-damrau-p-percy-b-korward-h-schwarze-9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

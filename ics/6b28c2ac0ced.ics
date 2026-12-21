@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6b28c2ac0ced@unsere-unternehmungen
-DTSTAMP:20261220T040337Z
+DTSTAMP:20261221T042205Z
 DTSTART;TZID=Europe/Berlin:20261221T100000
 DTEND;TZID=Europe/Berlin:20261221T120000
 SUMMARY:Der Mann\, der eine Blume sein wollte (ab 4 J.)
 LOCATION:Theater Waidspeicher\, Erfurt
-DESCRIPTION:4\,50–19\,00 €\n\nhttps://rausgegangen.de/events/der-mann
- -der-eine-blume-sein-wollte-ab-4-j-12/
+DESCRIPTION:Der Mann\, der eine Blume sein wolltevon Anja Tuckermann | Pu
+ ppentheater ab 4 JahreEin Mann lebt allein in einem grauen Haus und geht 
+ einem grauen Alltag nach. Eines Tages reicht es ihm nicht mehr\, einfach 
+ nur ein Mann zu sein. Und langsam wächst der Wunsch in ihm\, eine Blume
+  zu werden. In seiner Fantasie steht er auf einer Wiese und öffnet sein
+ en Blütenkelch zur Sonne. Der Wind wiegt ihn und Hummeln und Schmetterl
+ inge umschwärmen seine hellen Blütenblätter.\n\n4\,50–19\,00 €\
+ n\nhttps://rausgegangen.de/events/der-mann-der-eine-blume-sein-wollte-ab-
+ 4-j-12/
 URL:https://rausgegangen.de/events/der-mann-der-eine-blume-sein-wollte-ab
  -4-j-12/
 BEGIN:VALARM

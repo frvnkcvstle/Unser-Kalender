@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3354500222ce@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T133000
+DTEND;TZID=Europe/Berlin:20261231T153000
+SUMMARY:Motetten mit dem Thomanerchor Leipzig in 2026
+LOCATION:Thomaskirche\, Leipzig
+DESCRIPTION:Wir laden Sie herzlich ein\, den Thomanerchor in den regelmä
+ ßig stattfindenden Freitags- und Samstagsmotetten zu hören. In den Mote
+ tten\, einer musikalischen Gottesdienstform\, wird der Thomanerchor von M
+ usiker/-innen des Gewandhausorchesters begleitet. In der Motette am Samst
+ ag erklingt regelmäßig eine Bach-Kantate mit Gesangssolisten/-innen. Al
+ le Veranstaltungen des Thomanerchores sind unter www.thomanerchor.de/vera
+ nstaltungen/ zu finden.\n\nhttps://www.leipzig.de/kultur-und-freizeit/ver
+ anstaltungen/eventsingle/event/motetten-mit-dem-thomanerchor-leipzig-in-2
+ 026-20261231-16
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/motetten-mit-dem-thomanerchor-leipzig-in-2026-20261231-16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:76fce0a438e7@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T183000
+DTEND;TZID=Europe/Berlin:20261231T203000
+SUMMARY:Silvester am See 2026 – MS Frieda
+LOCATION:amSee Leipzig (MS Frieda)\, Leipzig
+DESCRIPTION:Silvester am Kulkwitzer See auf dem Oberdeck der MS Frieda (a
+ m See Leipzig): All-you-can-eat-Sushi-Buffet von Tokoro\, Live-Filetier-S
+ how\, Begrüßungsdrink & Mitternachtssekt/-champagner\, Getränke inklus
+ ive (Wein\, Bier\, Sekt & Softdrinks\; Longdrinks & Spirituosen auf Selbs
+ tzahlerbasis) DJ mit 80er/90er/2000er und eigenes Feuerwerk am See. 96 Pl
+ ätze an 12 runden 8er-Tischen\, (8er-Tisch-Special: Bei Buchung eines ko
+ mpletten 8er-Tisches gibt es 1 Flasche Champagner aufs Haus).\n\nhttps://
+ www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silv
+ ester-am-see-2026-ms-frieda
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/silvester-am-see-2026-ms-frieda
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

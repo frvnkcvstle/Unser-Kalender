@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:07906a9c9cd9@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T200000
+DTEND;TZID=Europe/Berlin:20261231T220000
+SUMMARY:Silvesterkonzert „Sternensuche“
+LOCATION:Kirche Baalsdorf\, Leipzig
+DESCRIPTION:Sternensuche – Programm zum Dreikönigsfest Das Programm er
+ innert an die biblischen Sternsucher und ihre Ankunft an der Weihnachtskr
+ ippe. Ausgehend von den Inhalten alter Weihnachts- und Wintermusik der br
+ itischen Inseln werden die Besucher:innen eingeladen\, der Suche nach dem
+  Stern zu folgen. In abwechslungsreicher Vokal- und Instrumentalmusik geh
+ t das Konzert der Frage nach\, was im Leben wirklich wichtig ist.\n\nhttp
+ s://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/
+ silvesterkonzert-sternensuche
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/silvesterkonzert-sternensuche
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

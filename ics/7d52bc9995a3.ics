@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7d52bc9995a3@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T200000
+DTEND;TZID=Europe/Berlin:20261231T220000
+SUMMARY:Silvester-Dinnershow: Herz an Herz
+LOCATION:Blauer Salon\, Leipzig
+DESCRIPTION:Ein Glitzer-Feuerwerk zu Silvester Henriette Fee Grützner & 
+ Peter Schmidt Aufbruch\, Liebe\, Loveparade... der erste Kuss\, eine Welt
+  voller Abenteuer - Alles scheint möglich in dieser Zeit von Neonfarben\
+ , VIVA und Boygroups.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veran
+ staltungen/eventsingle/event/silvester-dinnershow-herz-an-herz
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/silvester-dinnershow-herz-an-herz
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

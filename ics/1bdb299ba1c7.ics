@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1bdb299ba1c7@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T213000
+DTEND;TZID=Europe/Berlin:20261231T233000
+SUMMARY:Silvesterkonzert in Wahren
+LOCATION:Gnadenkirche Leipzig-Wahren\, Leipzig
+DESCRIPTION:An der Jehmlich-Orgel: Mirjam Laetitia Haag\, Assistenzorgani
+ stin an der weltberühmten Hildebrandt-Orgel (1746) in der Stadtkirche St
+ . Wenzel\, Naumburg/Saale.\n\nhttps://www.leipzig.de/kultur-und-freizeit/
+ veranstaltungen/eventsingle/event/silvesterkonzert-in-wahren
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/silvesterkonzert-in-wahren
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

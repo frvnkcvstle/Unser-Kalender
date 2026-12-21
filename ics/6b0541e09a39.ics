@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6b0541e09a39@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T200000
+DTEND;TZID=Europe/Berlin:20261231T220000
+SUMMARY:Silvester-Musical-Gala im Riverboat
+LOCATION:Kulturhafen Riverboat\, Leipzig
+DESCRIPTION:Musicalzauber am Silvester-Abend Das beliebte Veranstaltungsf
+ ormat kommt erneut auf die Bühne: Verena Everding und Uwe Oberthür entf
+ ühren Sie weit weg vom Trubel der lauten Großstadt auf eine faszinieren
+ de Zeitreise durch die Welt der Musicals. Lehnen Sie sich entspannt zurü
+ ck und genießen Sie einen stimmungsvollen Abend voller musikalischer Hig
+ hlights.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
+ entsingle/event/silvester-musical-gala-im-riverboat
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/silvester-musical-gala-im-riverboat
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

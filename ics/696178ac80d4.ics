@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:696178ac80d4@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T180000
+DTEND;TZID=Europe/Berlin:20261231T200000
+SUMMARY:Die Fledermaus
+LOCATION:Musikalische Komödie\, Leipzig
+DESCRIPTION:Operette in drei Akten Libretto von Richard Genée\, nach der
+  Komödie „Le Réveillon“ von Henri Meilhac und Ludovic Halévy in de
+ r deutschen Bearbeitung von Karl Haffner Dauer: 2 3/4 Stunden ab 14 Jahre
+ n "Die Fledermaus“ gilt als die Operette überhaupt\, voll von Walzer\,
+  Polka\, Wer-mit-Wem\, Champagner\, von Verwechslung\, Verkleidung und Ve
+ rbrüderung.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltunge
+ n/eventsingle/event/die-fledermaus-6
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/die-fledermaus-6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

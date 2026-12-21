@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6e6def13c23f@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T180000
+DTEND;TZID=Europe/Berlin:20261231T200000
+SUMMARY:Warten auf Niveau - Lilly Peuker\, Peter Percy\, Silas Neubauer
+LOCATION:Leipziger Pfeffermühle\, Leipzig
+DESCRIPTION:„Warten auf Niveau“ Die Regierung kopflos\, die Bundesweh
+ r zahnlos und das Essen geschmacklos. Hurra\, bei uns ist das Niveau los!
+  Beim neuen Programm der „Mühle“ dürfen Sie noch lachen\, auch wenn
+  Ihnen die Witze komisch vorkommen. Hier bekommen die Politiker auch ohne
+  Diät ihr Fett weg und der Zeitgeist sein Geistreich. Bei uns hat der Hu
+ mor eine Vollzeitstelle und das Denken sturmfrei. Unser Ensemble spielt 
+ über Bande – mal heiter\, mal wolkig\, aber immer mit Niveau.\n\nhttps
+ ://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/w
+ arten-auf-niveau-lilly-peuker-peter-percy-silas-neubauer-21
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/warten-auf-niveau-lilly-peuker-peter-percy-silas-neubauer-21
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

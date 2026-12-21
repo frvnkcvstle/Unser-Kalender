@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:be54955fd062@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T190000
+DTEND;TZID=Europe/Berlin:20261231T210000
+SUMMARY:Große Silvesterfeier
+LOCATION:Mückenschlösschen\, Leipzig
+DESCRIPTION:Feiern Sie den Jahreswechsel im Mückenschlösschen mit einem
+  festlichen Gala-Buffet\, Tanzmusik und Mitternachtsbuffet. Sie erwartet 
+ ein Abend mit einem Gala-Buffet auf allen Ebenen des Hauses\, das Ihnen n
+ och lange in Erinnerung bleiben wird. Köstliche kalte und warme Delikate
+ ssen und verlockende Süßspeisen werden Ihren Gaumen tanzen lassen. Wir 
+ empfangen Sie ab 19 Uhr mit einem Willkommenstrunk auf unserer Terrasse m
+ it Sekt und Bowle.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veransta
+ ltungen/eventsingle/event/grosse-silvesterfeier
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/grosse-silvesterfeier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

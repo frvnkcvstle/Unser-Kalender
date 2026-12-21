@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f12072bfe10e@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261231T190000
+DTEND;TZID=Europe/Berlin:20261231T210000
+SUMMARY:Silvester im Haus Leipzig
+LOCATION:Haus Leipzig\, Leipzig
+DESCRIPTION:Leipzig tanzt ins neue Jahr Die Silvester-Nacht verspricht au
+ ch in diesem Jahr wieder zu einem magischen Abend zu werden. Freuen Sie s
+ ich auf eine ausgelassene Silvester-Party im Haus Leipzig. Freuen Sie sic
+ h auf: • Live-Musik der Band Cosmic Light • Dance-Sounds von DJ Dunde
+ e (UEFA EURO DJ 2024) • Moderation und Entertainment von Marcus Bräuer
+  • ein breitgefächertes Buffet • ein Inklusiv-Getränkepaket bis 1:0
+ 0 Uhr* • ein festlisches Ambiente mit stimmungsvoller Dekoration • 
+ …\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsi
+ ngle/event/silvester-im-haus-leipzig
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/silvester-im-haus-leipzig
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

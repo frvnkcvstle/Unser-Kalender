@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3467cd6e07f8@unsere-unternehmungen
+DTSTAMP:20261221T042205Z
+DTSTART;TZID=Europe/Berlin:20261222T100000
+DTEND;TZID=Europe/Berlin:20261222T120000
+SUMMARY:Vier Wände voller Kunst. Jüdische Familien und ihre Sammlungen 
+ in Leipzig
+LOCATION:Museum der bildenden Künste Leipzig\, Leipzig
+DESCRIPTION:Vier Wände voller Kunst präsentiert Gemälde\, Skulpturen u
+ nd Arbeiten auf Papier aus den Privatsammlungen von elf jüdischen Famili
+ en aus Leipzig: Erna und Wilhelm Breslauer\, Antonie (Toni) und Hermann H
+ alberstam\, Franziska und Max Heilpern\, Margarete und Max Hermann Heine\
+ , Martha und Henri Hinrichsen\, Clara (Cläre) und Gustav Kirstein\, Mori
+ tz Kraemer\, Karl Lilienfeld\, Marie und Friedrich Nachod\, Laura (Lore) 
+ und Carl Sonntag sowie die Brüder Moritz und Julius Ury.\n\n6\,00–12\,
+ 00 €\n\nhttps://rausgegangen.de/events/vier-wande-voller-kunst-judische
+ -familien-und-ihre-sammlunge-71/
+URL:https://rausgegangen.de/events/vier-wande-voller-kunst-judische-famil
+ ien-und-ihre-sammlunge-71/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
