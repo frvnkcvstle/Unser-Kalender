@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cea6a43bc381@unsere-unternehmungen
-DTSTAMP:20261221T042205Z
+DTSTAMP:20261222T041043Z
 DTSTART;TZID=Europe/Berlin:20261225T170000
 DTEND;TZID=Europe/Berlin:20261225T190000
 SUMMARY:Weihnachtskonzert für die ganze Familie »A Christmas Carol«
 LOCATION:Volkshaus Jena\, Jena
-DESCRIPTION:8\,00–18\,00 €\n\nhttps://rausgegangen.de/events/weihnach
- tskonzert-fur-die-ganze-familie-a-christmas-carol-0/
+DESCRIPTION:https://rausgegangen.de/events/weihnachtskonzert-fur-die-ganz
+ e-familie-a-christmas-carol-0/
 URL:https://rausgegangen.de/events/weihnachtskonzert-fur-die-ganze-famili
  e-a-christmas-carol-0/
 BEGIN:VALARM

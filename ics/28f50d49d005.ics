@@ -21,14 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:28f50d49d005@unsere-unternehmungen
-DTSTAMP:20261221T042205Z
+DTSTAMP:20261222T041043Z
 DTSTART;TZID=Europe/Berlin:20261222T110000
 DTEND;TZID=Europe/Berlin:20261222T130000
 SUMMARY:Wie es sich findet. Malerei von Rosa Loy und Skulpturen von Reinh
  ard Fischer
 LOCATION:Weißes Haus\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/wie-es-sich-findet-mal
- erei-von-rosa-loy-und-skulpturen-von-r-25/
+DESCRIPTION:Es gibt Umstände und Ereignisse im Leben\, die wir nicht suc
+ hen – sie finden sich. Die Biografien der beiden Markkleeberger Künstl
+ er Rosa Loy und dem 2023 verstorbenen Reinhard Fischer sind davon nicht a
+ usgenommen. Beide arbeiteten zuerst in nicht-künstlerischen Berufen\, Ro
+ sa Loy als Gartenbauingenieurin\, Reinhard Fischer leitete in beider Heim
+ atstadt Markkleeberg erfolgreich ein IT-Unternehmen.\n\nfrei\n\nhttps://r
+ ausgegangen.de/events/wie-es-sich-findet-malerei-von-rosa-loy-und-skulptu
+ ren-von-r-25/
 URL:https://rausgegangen.de/events/wie-es-sich-findet-malerei-von-rosa-lo
  y-und-skulpturen-von-r-25/
 BEGIN:VALARM

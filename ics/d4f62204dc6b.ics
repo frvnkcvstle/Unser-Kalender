@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d4f62204dc6b@unsere-unternehmungen
-DTSTAMP:20261221T042205Z
+DTSTAMP:20261222T041043Z
 DTSTART;TZID=Europe/Berlin:20261222T100000
 DTEND;TZID=Europe/Berlin:20261222T120000
 SUMMARY:Die Schneekönigin (ab 7 J.)
 LOCATION:Theater Waidspeicher\, Erfurt
-DESCRIPTION:6\,50–19\,00 €\n\nhttps://rausgegangen.de/events/die-schn
- eekonigin-ab-7-j-8/
+DESCRIPTION:Die Schneekönigin von Hans Christian Andersen | Puppentheate
+ r ab 7 Jahre Vom Vergessen und Wiederfinden Kay und Gerda sind wie Bruder
+  und Schwester und lieben sich innig. Abends erzählt ihnen die Großmutt
+ er von der Schneekönigin\, die die Herzen der Menschen zu Eis gefrieren 
+ lässt. Eines Tages fliegt Kay eine magische Spiegelscherbe ins Auge und 
+ willenlos folgt er der Schneekönigin in ihr Reich. Gerda macht sich auf 
+ die Suche nach dem Freund.\n\n6\,50–19\,00 €\n\nhttps://rausgegangen.
+ de/events/die-schneekonigin-ab-7-j-8/
 URL:https://rausgegangen.de/events/die-schneekonigin-ab-7-j-8/
 BEGIN:VALARM
 ACTION:DISPLAY

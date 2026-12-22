@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aaae2d3bf064@unsere-unternehmungen
+DTSTAMP:20261222T041043Z
+DTSTART;TZID=Europe/Berlin:20261227T170000
+DTEND;TZID=Europe/Berlin:20261227T190000
+SUMMARY:Frohes Lachen - Die Weihnachtsshow mit Roy Reinker & Adrian Laza
+LOCATION:Stuck-Bühne\, Leipzig
+DESCRIPTION:In dieser einzigartigen Show verschmelzen weihnachtliche Stim
+ mung und humorvolle Unterhaltung zu einem spritzigen Cocktail aus witzige
+ n Sketchen\, zum Staunen bringendem Bauchreden und stimmungsvollen Lieder
+ n. Lassen Sie sich von Roy Reinker und seinen charmanten Bauchredner-Part
+ nern verzaubern und genießen Sie die festliche Musik von Adrian Laza\, d
+ er die schönsten Weihnachtslieder in einem ganz neuen Licht erstrahlen l
+ ässt.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/even
+ tsingle/event/frohes-lachen-die-weihnachtsshow-mit-roy-reinker-adrian-laz
+ a
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/frohes-lachen-die-weihnachtsshow-mit-roy-reinker-adrian-laza
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

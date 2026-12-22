@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6dcfa051b083@unsere-unternehmungen
+DTSTAMP:20261222T041043Z
+DTSTART;TZID=Europe/Berlin:20261223T170000
+DTEND;TZID=Europe/Berlin:20261223T190000
+SUMMARY:Winterleuchten
+LOCATION:egapark\, Erfurt
+DESCRIPTION:In den dunklen Wintertagen erstrahlt der egapark in leuchtend
+ en Farben. Zauberhafte Lichtskulpturen und stimmungsvolle Leuchtelemente 
+ warten darauf\, auf einem 3 km langen Rundgang entdeckt zu werden. Flanie
+ ren Sie vom Haupteingang\, entlang der großen Wiese\, über Danakil bis 
+ hin zum Rosengarten und dem Deutschen Gartenbaumuseum.\n\n10\,00 €\n\nh
+ ttps://rausgegangen.de/events/winterleuchten-55/
+URL:https://rausgegangen.de/events/winterleuchten-55/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

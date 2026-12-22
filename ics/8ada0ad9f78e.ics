@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8ada0ad9f78e@unsere-unternehmungen
+DTSTAMP:20261222T041043Z
+DTSTART;TZID=Europe/Berlin:20261223T120000
+DTEND;TZID=Europe/Berlin:20261223T140000
+SUMMARY:Bilderkosmos #3. Leipzig im Dialog
+LOCATION:Museum der bildenden Künste Leipzig\, Leipzig
+DESCRIPTION:Die Ausstellung Bilderkosmos #3. Leipzig im Dialog zeigt mit 
+ einer medienübergreifenden Auswahl an Gemälden\, Skulpturen\, Papierarb
+ eiten und Fotografien die Vielfalt der Kunst aus Leipzig und setzt sie in
+  Dialog zu anderen Positionen. Der Rundgang beginnt mit den herausragende
+ n Werken Max Beckmanns\, zeigt die Kunst der Moderne\, setzt den Schwerpu
+ nkt bei der Kunst aus der DDR und reicht bis in die unmittelbare Gegenwar
+ t.\n\n5\,00–10\,00 €\n\nhttps://rausgegangen.de/events/bilderkosmos-3
+ -leipzig-im-dialog-209/
+URL:https://rausgegangen.de/events/bilderkosmos-3-leipzig-im-dialog-209/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

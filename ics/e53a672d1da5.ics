@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e53a672d1da5@unsere-unternehmungen
+DTSTAMP:20261222T041043Z
+DTSTART;TZID=Europe/Berlin:20270104T170000
+DTEND;TZID=Europe/Berlin:20270104T190000
+SUMMARY:Leipziger Familienchor
+LOCATION:Stadtbibliothek\, Leipzig
+DESCRIPTION:Gemeinsam singen – gemeinsam erleben! Kinder ab 8 Jahren un
+ d Erwachsene\, Eltern\, Großeltern und Geschwister: Im „Leipziger Fami
+ lienchor“ wollen wir gemeinsam singen\, Freude an Musik erleben und mit
+ einander wachsen - von ersten gemeinsamen Liedern bis hin zu eigenen Konz
+ erten.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/even
+ tsingle/event/leipziger-familienchor-20270104
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/leipziger-familienchor-20270104
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

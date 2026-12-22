@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a5875911a4b7@unsere-unternehmungen
+DTSTAMP:20261222T041043Z
+DTSTART;TZID=Europe/Berlin:20261222T100000
+DTEND;TZID=Europe/Berlin:20261222T120000
+SUMMARY:Ausstellung „Nur Mut! Eva Bruszis. Wege und Welten einer Künst
+ lerin“ im Angermuseum
+LOCATION:Angermuseum Erfurt\, Erfurt
+DESCRIPTION:Vom 28. August 2026 bis 10. Januar 2027 zeigt das Angermuseum
+  Erfurt die Ausstellung „Nur Mut! Eva Bruszis. Wege und Welten einer K
+ ünstlerin“. Das Angermuseum Erfurt widmet der Künstlerin Eva Bruszis 
+ (*1944) anlässlich ihres 80. Geburtstags eine erste umfassende Retrospek
+ tive. Sie zeigt das facettenreiche Schaffen der in Erfurt lebenden und ar
+ beitenden Künstlerin und verortet es in der ostdeutschen Kunstgeschichte
+  seit den 1960er Jahren über die Wendezeit bis heute.\n\nKasse vor Ort\n
+ \nhttps://rausgegangen.de/events/nur-mut-eva-bruszis-wege-und-welten-eine
+ r-kunstlerin-64/
+URL:https://rausgegangen.de/events/nur-mut-eva-bruszis-wege-und-welten-ei
+ ner-kunstlerin-64/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

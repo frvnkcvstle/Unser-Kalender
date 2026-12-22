@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3850d08cf344@unsere-unternehmungen
+DTSTAMP:20261222T041043Z
+DTSTART;TZID=Europe/Berlin:20261228T140000
+DTEND;TZID=Europe/Berlin:20261228T160000
+SUMMARY:Offene Kreativwerkstatt
+LOCATION:The Emotionfactory\, Leipzig
+DESCRIPTION:Kreativ-WorkshopTauche ein in die Welt des kreativen Selberma
+ chens und gestalte Dein eigenes Unikat aus Glas\, Porzellan oder Raysin. 
+ In 2\,5 Stunden wählst Du aus verschiedenen Rohlingen und bemalst Dein L
+ ieblingsstück. Freue Dich auf eine kreative Zeit voller Inspiration und 
+ persönlicher Gestaltung.\n\nhttps://www.leipzig.de/kultur-und-freizeit/v
+ eranstaltungen/eventsingle/event/offene-kreativwerkstatt-6
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/offene-kreativwerkstatt-6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
