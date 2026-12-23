@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ab3bf732893f@unsere-unternehmungen
+DTSTAMP:20261223T041600Z
+DTSTART;TZID=Europe/Berlin:20270102T193000
+DTEND;TZID=Europe/Berlin:20270102T213000
+SUMMARY:HAPPY NEW YEAR - Die große Musicalgala
+LOCATION:Kammertheater\, Leipzig
+DESCRIPTION:Happy New Year – Die große Musicalgala Feiern Sie den Jahr
+ eswechsel mit einem unvergesslichen Abend voller Musik\, Emotionen und gr
+ oßer Bühnenmomente! Bei unserer Silvester-Musicalgala erwartet Sie ein 
+ mitreißendes Best-of der beliebtesten Musicals – live\, intensiv und v
+ oller Leidenschaft. Freuen Sie sich auf die größten Hits aus bekannten 
+ Klassikern und modernen Musical-Erfolgen – von gefühlvollen Balladen b
+ is hin zu energiegeladenen Showstoppern.\n\nhttps://www.leipzig.de/kultur
+ -und-freizeit/veranstaltungen/eventsingle/event/happy-new-year-die-grosse
+ -musicalgala-20270102-1
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/happy-new-year-die-grosse-musicalgala-20270102-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

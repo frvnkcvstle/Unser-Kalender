@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9e636828ad61@unsere-unternehmungen
+DTSTAMP:20261223T041600Z
+DTSTART;TZID=Europe/Berlin:20261223T140000
+DTEND;TZID=Europe/Berlin:20261223T160000
+SUMMARY:Stadtspaziergang Leipzig
+LOCATION:Leipzig Erleben\, Leipzig
+DESCRIPTION:Leipzig erleben – Vielfalt\, Geschichte & sächsische Leben
+ sart Leipzig zählt zu den dynamischsten Städten Europas und begeistert 
+ Besucher mit einer einzigartigen Mischung aus Kultur\, Geschichte und Leb
+ ensfreude.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/
+ eventsingle/event/stadtspaziergang-leipzig-20261223-1
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/stadtspaziergang-leipzig-20261223-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

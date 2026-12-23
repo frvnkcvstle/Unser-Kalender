@@ -21,16 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5b8e83d0f4f3@unsere-unternehmungen
-DTSTAMP:20261222T041043Z
+DTSTAMP:20261223T041600Z
 DTSTART;TZID=Europe/Berlin:20261230T200000
 DTEND;TZID=Europe/Berlin:20261230T220000
 SUMMARY:Ich habe eine Ahnung vom Ende
 LOCATION:Schaubühne Lindenfels\, Leipzig
 DESCRIPTION:Wir wissen alle\, dass wir sterben werden. Aber wie oft denke
  n wir ernsthaft darüber nach? Wohin verschwindet der Tod in einer Gesell
- schaft\, die uns zu Leist...\n\nhttps://www.leipzig.de/kultur-und-freizei
- t/veranstaltungen/eventsingle/event/ich-habe-eine-ahnung-vom-ende-2026123
- 0
+ schaft\, die uns zu Leist...\n\n18 / 12 erm.\n\nhttps://www.leipzig.de/ku
+ ltur-und-freizeit/veranstaltungen/eventsingle/event/ich-habe-eine-ahnung-
+ vom-ende-20261230
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/ich-habe-eine-ahnung-vom-ende-20261230
 BEGIN:VALARM

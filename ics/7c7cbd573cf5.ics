@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7c7cbd573cf5@unsere-unternehmungen
-DTSTAMP:20261222T041043Z
+DTSTAMP:20261223T041600Z
 DTSTART;TZID=Europe/Berlin:20261230T193000
 DTEND;TZID=Europe/Berlin:20261230T213000
 SUMMARY:Arsen und Spitzenhäubchen
@@ -32,8 +32,9 @@ DESCRIPTION:Arsen und Spitzenhäubchen von Joseph Kesselring Regie: Tina
  zlich so einen Aufstand macht\, als er in der Truhe im Wohnzimmer eine fa
  st noch warme Leiche findet. Schließlich ist das doch Privatangelegenhei
  t und muss auch die Polizisten\, die zum Tee eingeladen sind\, gar nicht 
- weiter interessieren.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veran
- staltungen/eventsingle/event/arsen-und-spitzenhaeubchen
+ weiter interessieren.\n\n16\,00–35\,00 €\n\nhttps://www.leipzig.de/ku
+ ltur-und-freizeit/veranstaltungen/eventsingle/event/arsen-und-spitzenhaeu
+ bchen
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/arsen-und-spitzenhaeubchen
 BEGIN:VALARM

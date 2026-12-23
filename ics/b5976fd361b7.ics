@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b5976fd361b7@unsere-unternehmungen
+DTSTAMP:20261223T041600Z
+DTSTART;TZID=Europe/Berlin:20261223T110000
+DTEND;TZID=Europe/Berlin:20261223T130000
+SUMMARY:Dresdner Winterlichter
+LOCATION:Prager Straße\, Dresden
+DESCRIPTION:Der Weihnachtsmarkt auf der Prager Straße stellt das südlic
+ he Entrée zur Weihnachtsstadt Dresden dar und lädt zum Bummeln auf Dres
+ dens bekanntester Shopping-Meile ein. Der Markt\, der seit 2012 den Namen
+  "Dresdner Winterlichter" trägt\, bietet neben zahlreichen Verkaufsstän
+ den mit regionalen Spezialitäten aus Dresden und Umgebung auch einen Lic
+ hterglanzpunkt. Jeden Abend wird der 15 Meter hohe Weihnachtsbaum fantast
+ isch beleuchtet\, das ganze Spektakel noch musikalisch umrahmt.\n\nfrei\n
+ \nhttps://rausgegangen.de/events/dresdner-winterlichter-28/
+URL:https://rausgegangen.de/events/dresdner-winterlichter-28/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

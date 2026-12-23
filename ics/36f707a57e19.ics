@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:36f707a57e19@unsere-unternehmungen
+DTSTAMP:20261223T041600Z
+DTSTART;TZID=Europe/Berlin:20261224T100000
+DTEND;TZID=Europe/Berlin:20261224T120000
+SUMMARY:The Only Material - – a different kind of live journalism about
+  the war?
+LOCATION:Deutsches Buch- und Schriftmuseum\, Leipzig
+DESCRIPTION:Kabinettausstellung im Deutschen Buch- und Schriftmuseum der 
+ Deutschen Nationalbibliothek in Leipzig 23. Oktober 2026 bis 3. Januar 20
+ 27 In Kooperation mit dem Europäischen Zentrum für Presse- und Medienfr
+ eiheit (ECPMF) zeigt das Deutsche Buch- und Schriftmuseum in Leipzig mit 
+ der Ausstellung „The Only Material“ ein Projekt über ukrainische Jou
+ rnalist*innen\, die unfreiwillig zu Kriegsreporter*innen geworden sind.\n
+ \nfrei\n\nhttps://rausgegangen.de/events/the-only-material-a-different-ki
+ nd-of-live-journalism-about--54/
+URL:https://rausgegangen.de/events/the-only-material-a-different-kind-of-
+ live-journalism-about--54/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

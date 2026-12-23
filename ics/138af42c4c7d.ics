@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:138af42c4c7d@unsere-unternehmungen
-DTSTAMP:20261222T041043Z
+DTSTAMP:20261223T041600Z
 DTSTART;TZID=Europe/Berlin:20261230T193000
 DTEND;TZID=Europe/Berlin:20261230T213000
 SUMMARY:Die Fledermaus
@@ -31,8 +31,8 @@ DESCRIPTION:Operette in drei Akten Libretto von Richard Genée\, nach der
  r deutschen Bearbeitung von Karl Haffner Dauer: 2 3/4 Stunden ab 14 Jahre
  n "Die Fledermaus“ gilt als die Operette überhaupt\, voll von Walzer\,
   Polka\, Wer-mit-Wem\, Champagner\, von Verwechslung\, Verkleidung und Ve
- rbrüderung.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltunge
- n/eventsingle/event/die-fledermaus-5
+ rbrüderung.\n\n12\,00–69\,00 €\n\nhttps://www.leipzig.de/kultur-und-
+ freizeit/veranstaltungen/eventsingle/event/die-fledermaus-5
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/die-fledermaus-5
 BEGIN:VALARM
