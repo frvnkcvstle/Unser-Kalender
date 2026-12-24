@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0df9d0396e6b@unsere-unternehmungen
-DTSTAMP:20261223T041600Z
+DTSTAMP:20261224T041710Z
 DTSTART;TZID=Europe/Berlin:20270107T200000
 DTEND;TZID=Europe/Berlin:20270107T220000
 SUMMARY:Punch Cats - Comedy Show
 LOCATION:Phat Cat Comedy Club\, Leipzig
-DESCRIPTION:9\,95–37\,70 €\n\nhttps://rausgegangen.de/events/punch-ca
- ts-comedy-show-5/
+DESCRIPTION:Mittwochs wird zurückgeschlagen: Bei Punch Cats treten 4 Com
+ edians an\, die sich jeweils bis zu 15 Minuten Zeit nehmen\, um dir einen
+  Mix aus frischem Stoff und ihren bewährtesten Nummern zu zeigen. Mehr Z
+ eit auf der Bühne bedeutet mehr Tempo\, mehr Pointen und mehr Punch pro 
+ Minute – ein Abend für alle\, die Comedy auf einem soliden Level liebe
+ n.\n\n9\,95–37\,70 €\n\nhttps://rausgegangen.de/events/punch-cats-com
+ edy-show-5/
 URL:https://rausgegangen.de/events/punch-cats-comedy-show-5/
 BEGIN:VALARM
 ACTION:DISPLAY

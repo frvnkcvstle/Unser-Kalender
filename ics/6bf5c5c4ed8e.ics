@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6bf5c5c4ed8e@unsere-unternehmungen
+DTSTAMP:20261224T041710Z
+DTSTART;TZID=Europe/Berlin:20270103T180000
+DTEND;TZID=Europe/Berlin:20270103T200000
+SUMMARY:Lesung Andreas Knapp und Frank Liebscher am Saxophon
+LOCATION:Philippuskirche\, Leipzig
+DESCRIPTION:Einem Stern folgen | Der Weg der drei Könige nach Bethlehem 
+ Ein uraltes Symbol für Sehnsucht und Aufbruch ist der Stern. Die Bibel e
+ rzählt von drei Magiern aus dem Orient\, die sich von einem Stern nach B
+ etlehem führen lassen. Verehrt als die „Drei Heiligen Könige“ sind 
+ sie vielen Menschen zu Wegbegleitern geworden. Andreas Knapp wirft in Ged
+ ichten und Geschichten ein neues Licht auf diese abenteuerliche Reise zum
+  Kind in der Krippe.\n\nfrei\n\nhttps://www.leipzig.de/kultur-und-freizei
+ t/veranstaltungen/eventsingle/event/lesung-andreas-knapp-und-frank-liebsc
+ her-am-saxophon
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/lesung-andreas-knapp-und-frank-liebscher-am-saxophon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

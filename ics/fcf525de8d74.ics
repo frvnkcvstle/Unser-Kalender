@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fcf525de8d74@unsere-unternehmungen
+DTSTAMP:20261224T041710Z
+DTSTART;TZID=Europe/Berlin:20270102T100000
+DTEND;TZID=Europe/Berlin:20270102T120000
+SUMMARY:„Die Partei hat immer recht“. Die SED im Alltag der DDR
+LOCATION:Bundesarchiv – Stasi-Unterlagen-Archiv Leipzig\, Leipzig
+DESCRIPTION:Die von der Bundestiftung Aufarbeitung herausgegebene Ausstel
+ lung entstand anlässlich des 80. Jahrestages der Zwangsvereinigung von S
+ PD und KPD im April 1946\, ihr Autor ist der Historiker Stefan Wolle\n\nh
+ ttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/eve
+ nt/die-partei-hat-immer-recht-die-sed-im-alltag-der-ddr-2
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/die-partei-hat-immer-recht-die-sed-im-alltag-der-ddr-2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

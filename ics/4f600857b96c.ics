@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4f600857b96c@unsere-unternehmungen
-DTSTAMP:20261223T041600Z
+DTSTAMP:20261224T041710Z
 DTSTART;TZID=Europe/Berlin:20261231T180000
 DTEND;TZID=Europe/Berlin:20261231T200000
 SUMMARY:Silvester-Gala
 LOCATION:Oper Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/silvester-gala
+DESCRIPTION:67\,00–144\,00 €\n\nhttps://www.leipzig.de/kultur-und-fre
+ izeit/veranstaltungen/eventsingle/event/silvester-gala
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/silvester-gala
 BEGIN:VALARM

@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f1ccdd4c90ca@unsere-unternehmungen
-DTSTAMP:20261223T041600Z
+DTSTAMP:20261224T041710Z
 DTSTART;TZID=Europe/Berlin:20261230T200000
 DTEND;TZID=Europe/Berlin:20261230T220000
 SUMMARY:Punch Cats - Comedy Show
 LOCATION:Phat Cat Comedy Club\, Leipzig
-DESCRIPTION:9\,95–37\,70 €\n\nhttps://www.leipzig.de/kultur-und-freiz
- eit/veranstaltungen/eventsingle/event/punch-cats-comedy-show-13
+DESCRIPTION:Mittwochs wird zurückgeschlagen: Bei Punch Cats treten 4 Com
+ edians an\, die sich jeweils bis zu 15 Minuten Zeit nehmen\, um dir einen
+  Mix aus frischem Stoff und ihren bewährtesten Nummern zu zeigen. Mehr Z
+ eit auf der Bühne bedeutet mehr Tempo\, mehr Pointen und mehr Punch pro 
+ Minute – ein Abend für alle\, die Comedy auf einem soliden Level liebe
+ n.\n\n9\,95–37\,70 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/ve
+ ranstaltungen/eventsingle/event/punch-cats-comedy-show-13
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/punch-cats-comedy-show-13
 BEGIN:VALARM

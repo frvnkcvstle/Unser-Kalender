@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:437e5956de33@unsere-unternehmungen
+DTSTAMP:20261224T041710Z
+DTSTART;TZID=Europe/Berlin:20270103T170000
+DTEND;TZID=Europe/Berlin:20270103T190000
+SUMMARY:Eugen Onegin
+LOCATION:Oper Leipzig\, Leipzig
+DESCRIPTION:„Wie war einst das Glück so nahe!« Wir kennen alle diese 
+ „Ach\, hätte ich doch …«-Momente. Hier nehmen sich Puschkin und Tsc
+ haikowski dieser Gefühle an und fassen sie in lyrische Szenen\; mitreiß
+ end\, tragisch und auch humorvoll. „Eugen Onegin“ vereint viele Facet
+ ten und steht so auch für die Leidenschaft und Zerrissenheit des Komponi
+ sten Tschaikowski: einerseits große Choroper\, andererseits beklemmendes
+  Kammerspiel von zerbrochener Freundschaft und jugendlichem Leichtsinn.\n
+ \nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/
+ event/eugen-onegin-5
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/eugen-onegin-5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

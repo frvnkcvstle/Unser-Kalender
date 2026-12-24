@@ -21,15 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2bb647566fbb@unsere-unternehmungen
-DTSTAMP:20261223T041600Z
+DTSTAMP:20261224T041710Z
 DTSTART;TZID=Europe/Berlin:20270114T190000
 DTEND;TZID=Europe/Berlin:20270114T210000
 SUMMARY:Ausstellungseröffnung: Werner Tübke bis Neo Rauch. Die Leipzige
  r Kunst und ihr Hang zur Literatur.
 LOCATION:Weißes Haus Markkleeberg\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/ausstellungseroeffnung-werner-tuebke-bis-neo-rauch-die-le
- ipziger-kunst-und-ihr-hang-zur-literatur
+DESCRIPTION:Grafik: Werner Tübke\, Neo Rauch\, Michael Triegel\, Heinz Z
+ ander\, Alexandra Müller-Jontschewa\, Lee D. Böhm u.a.\, zu sehen vom 1
+ 4.01. bis 08.04.2027\n\nhttps://www.leipzig.de/kultur-und-freizeit/verans
+ taltungen/eventsingle/event/ausstellungseroeffnung-werner-tuebke-bis-neo-
+ rauch-die-leipziger-kunst-und-ihr-hang-zur-literatur
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/ausstellungseroeffnung-werner-tuebke-bis-neo-rauch-die-leipziger-
  kunst-und-ihr-hang-zur-literatur
