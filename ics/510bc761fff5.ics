@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:510bc761fff5@unsere-unternehmungen
-DTSTAMP:20261224T041710Z
+DTSTAMP:20261225T041901Z
 DTSTART;TZID=Europe/Berlin:20261225T110000
 DTEND;TZID=Europe/Berlin:20261225T130000
 SUMMARY:Zusammen können wir fliegen (ab 3 J.)
 LOCATION:Theater Waidspeicher\, Erfurt
-DESCRIPTION:6\,00–11\,00 €\n\nhttps://rausgegangen.de/events/zusammen
- -konnen-wir-fliegen-ab-3-j-7/
+DESCRIPTION:Bruchpilot und Fliegerass Schaf schaut in den Himmel und trä
+ umt. „Was für ein Glück diese Vögel doch haben“\, denkt sie und l
+ äuft zu ihrem Freund Wolf\, um mit ihm eine Flugmaschine zu bauen. Wolf 
+ ist zunächst skeptisch\, lässt sich dann aber auf das gemeinsame Abente
+ uer ein. Emsig planen und basteln sie und wagen schließlich ihren ersten
+  Start in einem selbst gebauten Apparat.\n\n6\,00–11\,00 €\n\nhttps:/
+ /rausgegangen.de/events/zusammen-konnen-wir-fliegen-ab-3-j-7/
 URL:https://rausgegangen.de/events/zusammen-konnen-wir-fliegen-ab-3-j-7/
 BEGIN:VALARM
 ACTION:DISPLAY

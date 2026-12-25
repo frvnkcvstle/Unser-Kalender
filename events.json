@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-24T05:05+01:00",
- "note": "marktcom: 236 neu, 0 behalten; rausgegangen: 378 neu, 374 behalten; leipzig.de: 388 neu, 43 behalten",
+ "updated": "2026-12-25T05:06+01:00",
+ "note": "marktcom: 236 neu, 0 behalten; rausgegangen: 381 neu, 323 behalten; leipzig.de: 379 neu, 27 behalten",
  "desc_stats": {
-  "leipzig.de 200 ohne Text": 34,
+  "leipzig.de 200 ohne Text": 29,
+  "rausgegangen 200 mit Text": 3,
+  "leipzig.de 200 mit Text": 3,
+  "rausgegangen 404 ohne Text": 1,
   "rausgegangen 403 ohne Text": 4,
-  "leipzig.de 404 ohne Text": 2,
-  "leipzig.de 200 mit Text": 6
+  "leipzig.de 404 ohne Text": 2
  },
  "events": [
   {
@@ -35,671 +37,6 @@
    "e": "2027-01-03",
    "id": "acefc0cf1c71",
    "desc": "Der Leipziger Weihnachtscircus gastiert in diesem Winter unter dem Titel „Infinity – Grenzenlose Artistik“ auf dem Kleinmesseplatz am Cottaweg in Leipzig und bietet eine Show voller Höhepunkte, Emotionen und internationaler Spitzenartistik. Für die neue Showproduktion kommen exklusive Künstlerinnen und Künstler aus der ganzen Welt nach Leipzig."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "08:00",
-   "title": "„Jetzt erst recht“ – Die Wiedergründung der Jüdischen Gemeinde Chemnitz –",
-   "venue": "Neues Rathaus",
-   "city": "Chemnitz",
-   "km": 68,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/jetzt-erst-recht-die-wiedergrundung-der-judischen-gemeinde-c-21/",
-   "id": "0d91e966a965",
-   "desc": "Die Ausstellung erinnert an die Wiedergründung der Jüdischen Gemeinde Chemnitz nach der Shoah. Am 7. September 1945 kamen 18 jüdische Überlebende zusammen, um einen Neuanfang jüdischen Lebens in Chemnitz zu ermöglichen. Historische Fotografien und Dokumente zeigen, wie die Überlebenden trotz Verfolgung, Verlust und Zerstörung mit Mut, Zusammenhalt und Glauben eine neue Gemeinschaft aufbauten. Die Ausstellung basiert auf der langjährigen Forschung des Historikers Dr."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "09:00",
-   "title": "Leipzig im Winterzauber – Deine Weihnachtsschatzsuche",
-   "venue": "Kurt-Masur-Platz",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipzig-im-winterzauber-deine-weihnachtsschatzsuche-9",
-   "id": "b2375fd2abb5",
-   "desc": "Entdeckt Leipzig bei einer Weihnachtsschatzsuche. Löst Rätsel und erkundet gemeinsam die Stadt. 25 € pro Team für 1–4 Personen. Täglich flexibel von 09:00 bis 23:00 Uhr bis zum 12.01.2027 buchbar."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "09:00",
-   "title": "DAS HAUS MIT DER SPINNE - Teil 4: Archäologie",
-   "venue": "Naturkundemuseum Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/das-haus-mit-der-spinne-teil-4-archaologie-42/",
-   "id": "20c20e7dfcf3",
-   "desc": "Brandspuren – Ein archäologischer Krimi 06.11.2026 - 04.04.2027 Werden Sie selbst zur Archäologin oder zum Archäologen und versuchen Sie das Geheimnis hinter den verbrannten Grabfunden zu lüften! Die Abteilung Archäologie verabschiedet sich mit der Darstellung eines erst kürzlich abgeschlossenen Forschungsprojektes."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "09:00",
-   "title": "„Stadtraum - Beat“ / Farbholzschnitte von Sebastian Harwardt",
-   "venue": "Globus Galerie / Dependance im M.F.G.",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "keine Preisangabe",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/stadtraum-beat-farbholzschnitte-von-sebastian-harwardt-39/",
-   "id": "8ad0ad16ae5d",
-   "desc": "Zur Ausstellung STADTRAUM - BEAT: Sebastian Harwardt konnte in den letzten Jahren ringsum viel Aufmerksamkeit und Anerkennung erfahren – mit Würdigungen, Ausstellungen, Stipendien und Ankäufen. Nicht zuletzt erschien in der 35. Jahresschrift für Künstlerbücher und Handpressendrucke 2026 ein Beitrag zu seinen Arbeiten, haptisch ergänzt mit einem unikaten Farbholzschnitt Harwardts in jedem Heft. Nach der erfolgreichen Sonderschau auf der 35."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:00",
-   "title": "Offene Kirche",
-   "venue": "Fahrradkirche Zöbigker",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/offene-kirche-4",
-   "id": "e74bafbab5a0",
-   "desc": "mit dem Team der Fahrradkirche Zöbigker."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:00",
-   "title": "Sonderausstellung AL DENTE. Pasta & Design",
-   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/sonderausstellung-al-dente-past-design-40/",
-   "id": "4bc1050ebe97",
-   "desc": "Was hat Pasta mit Design zu tun? Pasta ist ein Produkt, das nur in großen Mengen Sinn macht, denn von einer Nudel allein ist noch niemand satt, geschweige denn glücklich geworden. Pasta ist ein Paradebeispiel für ein Erzeugnis aus der seriellen Massenfertigung. Design als schöpferische Tätigkeit macht aus dem undefinierten Teig ein formschönes, kulinarisch adäquates Lebensmittel, das heute weltweit auf die Teller kommt."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:00",
-   "title": "Sonderausstellung \"Liebe auf den ersten Blick\"",
-   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "Preis an AK",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/sonderausstellung-liebe-auf-den-ersten-blick-24/",
-   "id": "a521cfc7265a",
-   "desc": "Das Museum zeigt Kunst, Design und Fotografien des Sammlers Prof. Jochen Voigt. Im Zentrum der Ausstellung stehen frühe Fotografieverfahren, Handzeichnungen, Aquarellen und Radierungen des 19. Jahrhunderts sowie Industriedesign der 1920er und 30er Jahre."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:00",
-   "title": "Ausstellung: GOLD. MACHT. PAPIER. Blick in die Sammlung",
-   "venue": "Deutsches Buch- und Schriftmuseum",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/ausstellung-gold-macht-papier-blick-in-die-sammlung-21/",
-   "id": "35eebdbb3a14",
-   "desc": "Ausstellung im Deutschen Buch- und Schriftmuseum der Deutschen Nationalbibliothek in Leipzig 29. November 2026 bis 14. März 2027 Seit Jahrtausenden fasziniert das glänzende Gold: als Symbol von Schönheit und Macht, von Transzendenz und Wissen, aber auch von Hybris und Habgier. Die Ausstellung „ GOLD. MACHT."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:00",
-   "title": "„Ich bin in der Werkstatt“. Seit 25 Jahren gestalten wir Zukunft. Buchkinder e.V. Leipzig",
-   "venue": "Haus Böttchergäßchen - Stadtgeschichtliches Museum",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "0,00–3,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/ich-bin-in-der-werkstatt-seit-25-jahren-gestalten-wir-zukunf-28/",
-   "id": "3b3ae64f22dd",
-   "desc": "Ihr wollt wissen, was es mit der hölzernen Unterhose auf sich hat, wie die Stromleute leben oder warum ein sperriger Teppich mit eigenem Kopf ganz schön für Furore sorgt? In den Buch- und Schreibwerkstätten des Buchkinder Leipzig e.V. entwickeln Kinder und Jugendliche im Alter von 4 bis 18 Jahren seit 2001 ihre Geschichten zu eigenen Büchern."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:00",
-   "title": "MOMENTAUFNAHME Das Fotoarchiv Mittelmann",
-   "venue": "Haus Böttchergäßchen - Stadtgeschichtliches Museum",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "0,00–3,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/momentaufnahme-das-fotoarchiv-mittelmann-175/",
-   "id": "bd08e70e1e64",
-   "desc": "Mehr als 2.000 Glasnegative wurden 1988 auf dem Dachboden des Wohnhauses Peterssteinweg 15 in der Leipziger Südvorstadt entdeckt, darunter etwa 1.800 Porträts von Frauen, Männern und Kindern um 1930, viele von ihnen Jüdinnen und Juden. Es handelt sich um das Archiv des jüdischen Fotografen Abram Mittelmann, der von 1909 bis 1938 in dem Haus mit seiner Familie lebte und arbeitete."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:00",
-   "title": "Sylvie Fleury. First Spaceship on Venus",
-   "venue": "Museum der bildenden Künste Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/sylvie-fleury-first-spaceship-on-venus-97/",
-   "id": "318b0c85c318",
-   "desc": "First Spaceship on Venus , so lautet der Titel einer Serie von Raketen, welche die Schweizer Objekt- und Installationskünstlerin Sylvie Fleury (*1961) seit den 1990er-Jahren schafft. Damals begann sie, monumentale Raumschiffe in unterschiedlichen Materialien, mal Eisblau oder in strahlendem Pink schimmernd, mal mit weißem Fell ummantelt, zu bauen. Eine Auswahl aus dieser Serie präsentiert das MdbK auf einer der großen Terrassen im 2. OG."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:00",
-   "title": "The Only Material - – a different kind of live journalism about the war?",
-   "venue": "Deutsches Buch- und Schriftmuseum",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/the-only-material-a-different-kind-of-live-journalism-about--54/",
-   "id": "36f707a57e19",
-   "desc": "Kabinettausstellung im Deutschen Buch- und Schriftmuseum der Deutschen Nationalbibliothek in Leipzig 23. Oktober 2026 bis 3. Januar 2027 In Kooperation mit dem Europäischen Zentrum für Presse- und Medienfreiheit (ECPMF) zeigt das Deutsche Buch- und Schriftmuseum in Leipzig mit der Ausstellung „The Only Material“ ein Projekt über ukrainische Journalist*innen, die unfreiwillig zu Kriegsreporter*innen geworden sind."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:00",
-   "title": "Vier Wände voller Kunst. Jüdische Familien und ihre Sammlungen in Leipzig",
-   "venue": "Museum der bildenden Künste Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "6,00–12,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/vier-wande-voller-kunst-judische-familien-und-ihre-sammlunge-73/",
-   "id": "3a8cb0a54865",
-   "desc": "Vier Wände voller Kunst präsentiert Gemälde, Skulpturen und Arbeiten auf Papier aus den Privatsammlungen von elf jüdischen Familien aus Leipzig: Erna und Wilhelm Breslauer, Antonie (Toni) und Hermann Halberstam, Franziska und Max Heilpern, Margarete und Max Hermann Heine, Martha und Henri Hinrichsen, Clara (Cläre) und Gustav Kirstein, Moritz Kraemer, Karl Lilienfeld, Marie und Friedrich Nachod, Laura (Lore) und Carl Sonntag sowie die Brüder Moritz und Julius Ury."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "11:00",
-   "title": "Eine Weihnachtsgeschichte",
-   "venue": "Gewandhaus zu Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/eine-weihnachtsgeschichte-2",
-   "id": "d91a61a2f209"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "11:00",
-   "title": "Schöne Bescherung mit Anke Geißler",
-   "venue": "academixer",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/schoene-bescherung-mit-anke-geissler",
-   "id": "10f3f605fb2f",
-   "desc": "Weihnachten ist toll, die geschmückte Wohnstube gemütlich und das Fernsehprogramm festlich. Wir sitzen mit der Familie, essen wunderbare Sachen – und müssen mal an die frische Luft. Ein bisschen raus, ein bisschen was erleben, um dann beseelt zurückzukehren und weiter zu feiern."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "11:00",
-   "title": "Über Bethlehem ein Stern",
-   "venue": "Theater der Jungen Welt",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/ueber-bethlehem-ein-stern-10",
-   "id": "d3c84f3f5e5c"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "11:00",
-   "title": "Rundgang Geschichten und Geschichte",
-   "venue": "Leipzig Erleben",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261224-1",
-   "id": "15df810a2774",
-   "desc": "Die Route des beliebten Rundganges führt entlang der wichtigsten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charmanten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist er nicht nur informativ, sondern auch eine Reise in die Welt der Leipziger Eigenheiten."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "11:00",
-   "title": "Der Klassiker – die Innenstadt kulinarisch erleben",
-   "venue": "Leipzig Food Tours",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-klassiker-die-innenstadt-kulinarisch-erleben-20261224",
-   "id": "b9dcd85a6dd8",
-   "desc": "Diese kulinarische Stadtführung ist ideal für alle, die Leipzig kennen und lieben lernen möchten: Eine Prise Kultur, Kaffeeduft einatmen, eine raffinierte Kleinigkeit auf dem Teller genießen und dabei der allgegenwärtigen Straßenmusik lauschen – in der Leipziger Innenstadt kommt alles zusammen. Fixpunkte im vielfältigen Angebot? Natürlich die Thomas- und Nikolaikirche und der mit wunderschönen Fassaden umschmeichelte Marktplatz."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "11:00",
-   "title": "Hänsel und Gretel",
-   "venue": "Puppentheater Sterntaler",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/haensel-und-gretel-20261224-1",
-   "id": "71ac6f363f17",
-   "desc": "Vor einem großen Walde wohnte einmal ein armer Holzfäller mit seiner Frau und seinen beiden Kindern. Das Bübchen hieß Hänsel und das Mädchen Gretel... So beginnt eines der bekanntesten Märchen der Brüder Grimm und erzählt, wie die Kinder aus Hungersnot in den Wald gebracht werden, der Knusperhexe begegnen und wie sie sich beide gegenseitig helfend zur Seite stehen, um gemeinsam Gefahren zu bestehen und die Hexe zu besiegen. Ein Märchen über den Mut und die Stärke von Kindern."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "11:00",
-   "title": "Schöne Weihnachten",
-   "venue": "Kabarett academixer",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "21,00–27,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/schone-weihnachten-0/",
-   "id": "e2d89379e530"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "11:00",
-   "title": "Eine Weihnachtsgeschichte: Weihnachtsmatinee des GewandhausKinderchores",
-   "venue": "Gewandhaus zu Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "price": "in Beschreibung",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/eine-weihnachtsgeschichte-weihnachtsmatinee-des-gewandhauski-1/",
-   "id": "c3250ad252bc"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "11:00",
-   "title": "Puppentheater «Красавица и Чудовище»",
-   "venue": "Puppentheater Buratino",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "18,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/puppentheater-151/",
-   "id": "3ee4bea72de8",
-   "desc": "„Die Schöne und das Biest“ mit Kinderweihnachtsfeier Рождественский спектакль «Красавица и Чудовище» bei uns im Puppentheater „Buratino“ in russischer Sprache stattfinden. Anschließend findet bei uns eine kleine Kinderweihnachtsfeier statt."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "11:00",
-   "title": "Dresdner Weihnachts-Circus - Vormittags-Show 11:00 Uhr",
-   "venue": "Dresdner Weihnachts-Circus",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Bühne",
-   "price": "keine Preisangabe",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-vormittags-show-1100-uhr-1/",
-   "id": "47114547c1b2"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "13:30",
-   "title": "Motetten mit dem Thomanerchor Leipzig in 2026",
-   "venue": "Thomaskirche",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/motetten-mit-dem-thomanerchor-leipzig-in-2026-20261224-15",
-   "id": "29f0b7f12472",
-   "desc": "Wir laden Sie herzlich ein, den Thomanerchor in den regelmäßig stattfindenden Freitags- und Samstagsmotetten zu hören. In den Motetten, einer musikalischen Gottesdienstform, wird der Thomanerchor von Musiker/-innen des Gewandhausorchesters begleitet. In der Motette am Samstag erklingt regelmäßig eine Bach-Kantate mit Gesangssolisten/-innen. Alle Veranstaltungen des Thomanerchores sind unter www.thomanerchor.de/veranstaltungen/ zu finden."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "14:00",
-   "title": "Die Schönsten Deutschen Bücher 2026",
-   "venue": "Galerie für Zeitgenössische Kunst Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/die-schonsten-deutschen-bucher-2026-72/",
-   "id": "06ded5a70d65",
-   "desc": "Die Stiftung Buchkunst kürt jährlich die bestgestalteten Bücher des Jahres – schon seit 60 Jahren. Die 25 ausgewählten Publikationen sind vorbildlich in Gestaltung, Konzeption und Verarbeitung. Sie zeigen eine große Bandbreite gestalterischer und herstellerischer Möglichkeiten sowie wichtige Trends und Strömungen der deutschen Buchproduktion."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "14:00",
-   "title": "Heidi Specker: DAMENZIMMER HERRENSCHNITT. Eine Hommage an Aenne Biermann",
-   "venue": "Galerie für Zeitgenössische Kunst Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "5,00–10,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/heidi-specker-damenzimmer-herrenschnitt-eine-hommage-an-aenn-94/",
-   "id": "7f0b924897f4",
-   "desc": "Heidi Speckers Ausstellung ist die jüngste Station ihrer mehrjährigen künstlerischen Auseinandersetzung mit dem Leben und dem Werk der jüdischen Fotografin Aenne Biermann (1898–1933). Ausgehend von öffentlichen und privaten Sammlungen, von Erinnerungen der Nachfahr*innen sowie historischen Recherchen zur Fluchtgeschichte der Familie Biermann zeichnet Heidi Specker eine durch die politischen Umbrüche des 20. Jahrhunderts geprägte Geschichte nach."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "14:00",
-   "title": "It's not about nothing",
-   "venue": "Galerie für Zeitgenössische Kunst Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "5,00–10,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/its-not-about-nothing-186/",
-   "id": "2338630557e4",
-   "desc": "Wie machen Bilder soziale und politische Realitäten erfahrbar? Welches Wissen vermitteln sie? Und wie sind sie selbst in die Produktion von Wirklichkeit verstrickt? Die Ausstellung It’s not about nothing präsentiert filmische und fotografische Arbeiten, die mit dokumentarischen Mitteln das Sichtbare befragen."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "14:00",
-   "title": "Sara Sejin Chang (Sara van der Heide): Dismemberment – eine Überblicksausstellung",
-   "venue": "Galerie für Zeitgenössische Kunst Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "5,00–7,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/sara-sejin-chang-sara-van-der-heide-dismemberment-eine-uberb-34/",
-   "id": "c81772bee92a",
-   "desc": "Die GfZK zeigt die erste Überblicksausstellung der koreanisch-niederländischen Künstlerin Sara Sejin Chang (Sara van der Heide) in Deutschland. In poetischen Arbeiten legt sie Aspekte des eurozentrischen Denkens und koloniale Strukturen offen, die bis heute in der Welt fortwirken."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "14:00",
-   "title": "SOUTH AFRICA UND LEIPZIG -  Begegnungen im Experimentierfeld",
-   "venue": "MÄDLER ART FORUM",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/south-africa-und-leipzig-begegnungen-im-experimentierfeld-65/",
-   "id": "7d833091e6e7"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "14:00",
-   "title": "Froschkönig",
-   "venue": "Kulturzentrum Engelsburg",
-   "city": "Erfurt",
-   "km": 100,
-   "cat": "Bühne",
-   "price": "15,30 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/froschkonig-12/",
-   "id": "98cc59d40bb8"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "15:00",
-   "title": "Öffentliche Führung zum Panorama „Antarktis“",
-   "venue": "Panometer Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261224-7",
-   "id": "f2092f35240b"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "15:00",
-   "title": "Plagwitz: Vom Westen in die Welt",
-   "venue": "Leipzig Food Tours",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/plagwitz-vom-westen-in-die-welt-20261224",
-   "id": "f3474129d87c",
-   "desc": "Der Leipziger Westen steht für den Aufbruch! Hier treffen historische Bauten auf moderne Architektur, Gewerbe auf Kunst und platzt das Leben aus allen Nähten. Kaum eine Ecke Leipzigs ist so spannend wie der Westen. So rasant sich derzeit der Stadtteils ändert, so gut erhalten ist noch das alte Erscheinungsbild des Stadtteils, der die ganze Welt beliefert hat. Werfen wir einen Blick auf den Wandel in Plagwitz."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "16:00",
-   "title": "Weihnachten im Kaffeesatz",
-   "venue": "KaffeeSatz",
-   "city": "Chemnitz",
-   "km": 68,
-   "cat": "Fest",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/weihnachten-im-kaffeesatz-0/",
-   "id": "106a4768dec1",
-   "desc": "Weihnachten allein Zuhaus? Das muss nicht sein! Komm zu uns ins Kaffeesatz. Hier erwarten dich nette Menschen, warme Getränke und ein leckeres, veganes Weihnachtsmenü auf Spendenbasis. Geöffnet ist ab 16 Uhr. Wir freuen uns auf dich. Eintritt frei"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "16:19",
-   "title": "Gottesdienste mit dem Thomanerchor Leipzig in 2026",
-   "venue": "Thomaskirche",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gottesdienste-mit-dem-thomanerchor-leipzig-in-2026-20261224-8",
-   "id": "82854c8748f2",
-   "desc": "Der Thomanerchor Leipzig begleitet die Gottesdienste in der Thomaskirche an Sonn- und Feiertagen um 9:30 Uhr regelmäßig musikalisch. Alle Veranstaltungen des Thomanerchores sind unter www.thomanerchor.de/veranstaltungen/ zu finden."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "16:30",
-   "title": "Die Eisenbahnstraße – gefährlich lecker",
-   "venue": "Leipzig Food Tours",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-eisenbahnstrasse-gefaehrlich-lecker-20261224",
-   "id": "4f6d4497b81f",
-   "desc": "Im Osten Leipzig sind – wie sonst nirgendwo in Leipzig – ein paar echte kulinarische Schätze zu heben. Man muss sie nur erkennen und den Blick über das bunte Treiben in der Eisenbahnstraße schweifen lassen. Der Ruf des lebhaften Kiezes ist deutlich besser, als ihn manch Leipziger macht. Es war 2013, als ein Privat-TV-Sender die Eisenbahnstraße zur „gefährlichsten Straße Deutschlands“ machte."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "17:00",
-   "title": "Reise ins Herz der deutschen Justiz: Erleben Sie das Bundesverwaltungsgericht",
-   "venue": "Leipziger Stadtevents",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/reise-ins-herz-der-deutschen-justiz-erleben-sie-das-bundesverwaltungsgericht-20261224",
-   "id": "cf0fa4384e7c",
-   "desc": "Es wahrt die Rechtseinheit in der Bundesrepublik Deutschland und ist damit ein Herzstück unserer Demokratie: das Bundesverwaltungsgericht. Die Tour ermöglicht eine spannende Reise mitten hinein in dieses Herz der deutschen Justiz. Entdecken Sie mit uns hautnah die deutsche Rechtsgeschichte in dem faszinierenden Gebäudekomplex. Das Bundesverwaltungsgericht ist das höchste Verwaltungsgericht Deutschlands."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "17:00",
-   "title": "MUSIKALISCHE CHRISTVESPER mit dem Kirchenchor",
-   "venue": "Kirche Sommerfeld",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/musikalische-christvesper-mit-dem-kirchenchor",
-   "id": "dd50ead5953d"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "17:00",
-   "title": "Reise ins Herz der deutschen Justiz: Führung durch das Bundesverwaltungsgericht",
-   "venue": "Bundesverwaltungsgericht",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "13,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/reise-ins-herz-der-deutschen-justiz-fuhrung-durch-das-bundes-82/",
-   "id": "4ffe94149ff2",
-   "desc": "Reise ins Herz der deutschen Justiz: Führung durch das Bundesverwaltungsgericht am 18.12.2026 in Leipzig ► Alle Infos & Tickets auf Rausgegangen!"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "18:30",
-   "title": "Du bist willkommen - Angebote zu Heiligabend in Leipziger Kirchen",
-   "venue": "Pavillion der Hoffnung",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/du-bist-willkommen-angebote-zu-heiligabend-in-leipziger-kirchen",
-   "id": "fd3d5d71088a",
-   "desc": "Weihnachten fürs Volk, gemeinsam feiern, schenken, Hoffnung teilen"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "18:30",
-   "title": "Improtheater Kurs Leipzig Connewitz | Donnerstags 18:30 Uhr",
-   "venue": "raum hoch drei",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "Solidarisch",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/improtheater-kurs-leipzig-connewitz-donnerstags-1830-uhr-11/",
-   "id": "6fee599bc292"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "19:00",
-   "title": "Kirche geöffnet zum Heiligen Abend",
-   "venue": "Nathanaelkirche",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/kirche-geoeffnet-zum-heiligen-abend",
-   "id": "9e1d29ee8bad",
-   "desc": "Stille, Gebet, weihnachtliche Musik, Lesung der Weihnachtsgeschichte"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "19:00",
-   "title": "Improtheater Kurs Leipzig Zentrum | Donnerstags 19:00 Uhr",
-   "venue": "Lortzingstraße 15",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "Solidarisch",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/improtheater-kurs-leipzig-zentrum-donnerstags-1900-uhr-41/",
-   "id": "ca3dcfdf9d49"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "19:00",
-   "title": "\"Magische Weihnachten\" - Die Dinnershow",
-   "venue": "Carte Blanche Theater",
-   "city": "Dresden",
-   "km": 100,
-   "cat": "Bühne",
-   "price": "95,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/magische-weihnachten-die-dinnershow-17/",
-   "id": "472bc848bef9"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "19:30",
-   "title": "Comedy Open Mic | Stand-Up Comedy Testbühne Karli Comedy",
-   "venue": "Karli Comedy Club Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "Abgesagt",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/comedy-open-mic-stand-up-comedy-testbuhne-karli-comedy-14/",
-   "id": "2c037fc5eb29"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "20:00",
-   "title": "BluesWeihnacht mit Mama Basuto",
-   "venue": "JOLYS Live-Music-Bar",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "price": "15,00 €",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/bluesweihnacht-mit-mama-basuto-1",
-   "id": "f3b9fae6a004"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "20:30",
-   "title": "Running City Tours",
-   "venue": "S-Punkt Markt Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/running-city-tours-8e760600c87e595d518343ccc3526242",
-   "id": "75095f18cf69",
-   "desc": "Sightrunning at its best mit vielen lokalen Eindrücken. Wir freuen uns auf dich! Unsere Lauftouren sind ganz auf dich zugeschnitten. Du entscheidest wie schnell wir laufen, wen du mit auf die Lauftour nehmen möchtest über die Routenlänge zwischen 6 und 12 Kilometern wo und wann wir halten für Fotos oder für eine kurze Pause. Dauer: 60 – 120 Minuten (je nach Tempo, Routenlänge, Pausengestaltung)."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "20:30",
-   "title": "Gruseltour Leipzig",
-   "venue": "Augustusplatz",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "14,00–16,00 €",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gruseltour-leipzig-e191b059c26afa86aa4b9d6b7ce3db70",
-   "id": "34043b85225c",
-   "desc": "Erlebe eine außergewöhnliche und besondere Stadtführung in Leipzig bei Nacht! Wenn du dich traust, dann lass dich von uns in eine Welt voller gruseliger Legenden, unheimlicher Geheimnisse aus der Vergangenheit und Furcht einflößender Begebenheiten entführen! Erfahre unter anderem, warum Leipzig ein begehrtes Ziel für Geistergläubige war, emsige Totengräber Menschen bei lebendigen Leibe begraben haben und Leipziger Angst vor Vampiren hatten."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "21:00",
-   "title": "Weihnachtliche Musik mit Trompete und Orgel",
-   "venue": "Kirche Tellschütz",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtliche-musik-mit-trompete-und-orgel",
-   "id": "ee4d8ce3fc0b"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "21:00",
-   "title": "MUSIKALISCHE CHRISTNACHT mit Orgelmusik und Texten",
-   "venue": "Kirche Zuckelhausen",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/musikalische-christnacht-mit-orgelmusik-und-texten",
-   "id": "83180357fed0",
-   "desc": "An der Mende-Orgel: Gabriele Wadewitz. Dietmar Himpel liest weihnachtliche Texte."
-  },
-  {
-   "d": "2026-12-24",
-   "t": "23:30",
-   "title": "Geburtstagsfeier für Jesus",
-   "venue": "Philippuskirche",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/geburtstagsfeier-fur-jesus-0/",
-   "id": "1c0bb421b608",
-   "desc": "Wir feiern die Heilige Nacht - anders, fröhlich, mit guten Worten, Musik und einer Flasche Sekt. In der tiefsten Dunkelheit und Stille der Heiligen Nacht begrüßen wir das Kind in der Krippe mit seinem Licht für diese Welt - mit einer Geburtstagsfeier der anderen Art um kurz vor Mitternacht. Mit Pfarrer Enno Haaks, mit Musik, mit Weihnachtliedern und einem Prosit auf das Geburtstagkind!"
   },
   {
    "d": "2026-12-25",
@@ -813,76 +150,6 @@
   {
    "d": "2026-12-25",
    "t": "10:00",
-   "title": "Bilderkosmos #3. Leipzig im Dialog",
-   "venue": "Museum der bildenden Künste Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "5,00–10,00 €",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/bilderkosmos-3-leipzig-im-dialog-211/",
-   "id": "85c88d96f982",
-   "desc": "Die Ausstellung Bilderkosmos #3. Leipzig im Dialog zeigt mit einer medienübergreifenden Auswahl an Gemälden, Skulpturen, Papierarbeiten und Fotografien die Vielfalt der Kunst aus Leipzig und setzt sie in Dialog zu anderen Positionen. Der Rundgang beginnt mit den herausragenden Werken Max Beckmanns, zeigt die Kunst der Moderne, setzt den Schwerpunkt bei der Kunst aus der DDR und reicht bis in die unmittelbare Gegenwart."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "10:00",
-   "title": "Dauerausstellung kostenfrei für alle",
-   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/dauerausstellung-kostenfrei-fur-alle-871/",
-   "id": "15afe584a465",
-   "desc": "Ab 2024 ist der Eintritt in die Ständige Ausstellung für alle kostenfrei! Die Dauerausstellung des Museums zeigt auf zwei Etagen und insgesamt 3.500 Quadratmetern Kunsthandwerk und Design von der Antike bis zur Gegenwart."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "10:00",
-   "title": "Freier Eintritt im Alten Rathaus",
-   "venue": "Altes Rathaus Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/freier-eintritt-im-alten-rathaus-425/",
-   "id": "3e6c0c123423",
-   "desc": "Das Alte Rathaus ist ein Wahrzeichen der Bürgerstadt Leipzig. Der Renaissancebau mit barock gestaltetem Turm prägt das Bild des Marktplatzes. Vom historischen Keller mit alten Gefängniszellen bis hinauf zur Turmkugel erzählt das Gebäude selbst Leipziger Stadtgeschichte und ist damit zugleich das bedeutendste Exponat des Stadtgeschichtlichen Museums Leipzig. Die Ausstellung im Alten Rathaus präsentiert auf zwei Etagen unter den Titeln »Leipzig Original."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "10:00",
-   "title": "Freier Eintritt Kindermuseum",
-   "venue": "Kindermuseum - Stadtgeschichtliches Museum Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/freier-eintritt-kindermuseum-132/",
-   "id": "7ceab1bf529e",
-   "desc": "In der Erlebnisausstellung »Kinder machen Messe« lernen Kinder von 6 bis 10 Jahren die lebendige Geschichte Leipzigs und ihre Bedeutung als Messestadt aus eigener Perspektive kennen. Interaktive Stationen animieren die Kinder zum Ausprobieren und Mitmachen. So erleben sie eine persönliche Reise in die Vergangenheit."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "10:00",
-   "title": "Kunst vom Spätmittelalter bis zur beginnenden Moderne",
-   "venue": "Museum der bildenden Künste Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/kunst-vom-spatmittelalter-bis-zur-beginnenden-moderne-661/",
-   "id": "4d1e56ec5bf4",
-   "desc": "Seit 2024 ist die Dauerausstellung des MdbK eintrittsfrei zugänglich! Auf zwei Etagen zeigen wir europäische Kunst von der Renaissance bis zur beginnenden Moderne aus der eigenen Sammlung. Dies beinhaltet auch die Präsentationen S oft Utopian City von Klara Meinhardt, Leerstellen sichtbarmachen von Shlomit Lehavi und Under the Canopy von Rosa Barba. Dabei laden die Softie Hills von Alexandra Börner (* 1987) zum Liegen und Verweilen ein."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "10:00",
    "title": "Sonderausstellung AL DENTE. Pasta & Design",
    "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
    "city": "Leipzig",
@@ -911,6 +178,20 @@
   {
    "d": "2026-12-25",
    "t": "10:00",
+   "title": "Freier Eintritt im Alten Rathaus",
+   "venue": "Altes Rathaus Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/freier-eintritt-im-alten-rathaus-425/",
+   "id": "3e6c0c123423",
+   "desc": "Das Alte Rathaus ist ein Wahrzeichen der Bürgerstadt Leipzig. Der Renaissancebau mit barock gestaltetem Turm prägt das Bild des Marktplatzes. Vom historischen Keller mit alten Gefängniszellen bis hinauf zur Turmkugel erzählt das Gebäude selbst Leipziger Stadtgeschichte und ist damit zugleich das bedeutendste Exponat des Stadtgeschichtlichen Museums Leipzig. Die Ausstellung im Alten Rathaus präsentiert auf zwei Etagen unter den Titeln »Leipzig Original."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "10:00",
    "title": "Ausstellung: GOLD. MACHT. PAPIER. Blick in die Sammlung",
    "venue": "Deutsches Buch- und Schriftmuseum",
    "city": "Leipzig",
@@ -925,6 +206,48 @@
   {
    "d": "2026-12-25",
    "t": "10:00",
+   "title": "Bilderkosmos #3. Leipzig im Dialog",
+   "venue": "Museum der bildenden Künste Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "5,00–10,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/bilderkosmos-3-leipzig-im-dialog-211/",
+   "id": "85c88d96f982",
+   "desc": "Die Ausstellung Bilderkosmos #3. Leipzig im Dialog zeigt mit einer medienübergreifenden Auswahl an Gemälden, Skulpturen, Papierarbeiten und Fotografien die Vielfalt der Kunst aus Leipzig und setzt sie in Dialog zu anderen Positionen. Der Rundgang beginnt mit den herausragenden Werken Max Beckmanns, zeigt die Kunst der Moderne, setzt den Schwerpunkt bei der Kunst aus der DDR und reicht bis in die unmittelbare Gegenwart."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "10:00",
+   "title": "Dauerausstellung kostenfrei für alle",
+   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/dauerausstellung-kostenfrei-fur-alle-871/",
+   "id": "15afe584a465",
+   "desc": "Ab 2024 ist der Eintritt in die Ständige Ausstellung für alle kostenfrei! Die Dauerausstellung des Museums zeigt auf zwei Etagen und insgesamt 3.500 Quadratmetern Kunsthandwerk und Design von der Antike bis zur Gegenwart."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "10:00",
+   "title": "Freier Eintritt Kindermuseum",
+   "venue": "Kindermuseum - Stadtgeschichtliches Museum Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/freier-eintritt-kindermuseum-132/",
+   "id": "7ceab1bf529e",
+   "desc": "In der Erlebnisausstellung »Kinder machen Messe« lernen Kinder von 6 bis 10 Jahren die lebendige Geschichte Leipzigs und ihre Bedeutung als Messestadt aus eigener Perspektive kennen. Interaktive Stationen animieren die Kinder zum Ausprobieren und Mitmachen. So erleben sie eine persönliche Reise in die Vergangenheit."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "10:00",
    "title": "„Ich bin in der Werkstatt“. Seit 25 Jahren gestalten wir Zukunft. Buchkinder e.V. Leipzig",
    "venue": "Haus Böttchergäßchen - Stadtgeschichtliches Museum",
    "city": "Leipzig",
@@ -935,6 +258,20 @@
    "url": "https://rausgegangen.de/events/ich-bin-in-der-werkstatt-seit-25-jahren-gestalten-wir-zukunf-29/",
    "id": "a228d31a79da",
    "desc": "Ihr wollt wissen, was es mit der hölzernen Unterhose auf sich hat, wie die Stromleute leben oder warum ein sperriger Teppich mit eigenem Kopf ganz schön für Furore sorgt? In den Buch- und Schreibwerkstätten des Buchkinder Leipzig e.V. entwickeln Kinder und Jugendliche im Alter von 4 bis 18 Jahren seit 2001 ihre Geschichten zu eigenen Büchern."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "10:00",
+   "title": "Kunst vom Spätmittelalter bis zur beginnenden Moderne",
+   "venue": "Museum der bildenden Künste Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/kunst-vom-spatmittelalter-bis-zur-beginnenden-moderne-661/",
+   "id": "4d1e56ec5bf4",
+   "desc": "Seit 2024 ist die Dauerausstellung des MdbK eintrittsfrei zugänglich! Auf zwei Etagen zeigen wir europäische Kunst von der Renaissance bis zur beginnenden Moderne aus der eigenen Sammlung. Dies beinhaltet auch die Präsentationen S oft Utopian City von Klara Meinhardt, Leerstellen sichtbarmachen von Shlomit Lehavi und Under the Canopy von Rosa Barba. Dabei laden die Softie Hills von Alexandra Börner (* 1987) zum Liegen und Verweilen ein."
   },
   {
    "d": "2026-12-25",
@@ -1029,22 +366,9 @@
    "km": 0,
    "cat": "Fest",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261225-2",
-   "id": "89587ec88bb3",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261225-1",
+   "id": "bb550b918652",
    "desc": "Die Route des beliebten Rundganges führt entlang der wichtigsten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charmanten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist er nicht nur informativ, sondern auch eine Reise in die Welt der Leipziger Eigenheiten."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "11:00",
-   "title": "Hänsel und Gretel",
-   "venue": "Puppentheater Sterntaler",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/haensel-und-gretel-20261225",
-   "id": "5faf58554898",
-   "desc": "Vor einem großen Walde wohnte einmal ein armer Holzfäller mit seiner Frau und seinen beiden Kindern. Das Bübchen hieß Hänsel und das Mädchen Gretel... So beginnt eines der bekanntesten Märchen der Brüder Grimm und erzählt, wie die Kinder aus Hungersnot in den Wald gebracht werden, der Knusperhexe begegnen und wie sie sich beide gegenseitig helfend zur Seite stehen, um gemeinsam Gefahren zu bestehen und die Hexe zu besiegen. Ein Märchen über den Mut und die Stärke von Kindern."
   },
   {
    "d": "2026-12-25",
@@ -1058,6 +382,19 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-klassiker-die-innenstadt-kulinarisch-erleben-20261225-1",
    "id": "350f8efe3e6a",
    "desc": "Diese kulinarische Stadtführung ist ideal für alle, die Leipzig kennen und lieben lernen möchten: Eine Prise Kultur, Kaffeeduft einatmen, eine raffinierte Kleinigkeit auf dem Teller genießen und dabei der allgegenwärtigen Straßenmusik lauschen – in der Leipziger Innenstadt kommt alles zusammen. Fixpunkte im vielfältigen Angebot? Natürlich die Thomas- und Nikolaikirche und der mit wunderschönen Fassaden umschmeichelte Marktplatz."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "11:00",
+   "title": "Hänsel und Gretel",
+   "venue": "Puppentheater Sterntaler",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/haensel-und-gretel-20261225",
+   "id": "5faf58554898",
+   "desc": "Vor einem großen Walde wohnte einmal ein armer Holzfäller mit seiner Frau und seinen beiden Kindern. Das Bübchen hieß Hänsel und das Mädchen Gretel... So beginnt eines der bekanntesten Märchen der Brüder Grimm und erzählt, wie die Kinder aus Hungersnot in den Wald gebracht werden, der Knusperhexe begegnen und wie sie sich beide gegenseitig helfend zur Seite stehen, um gemeinsam Gefahren zu bestehen und die Hexe zu besiegen. Ein Märchen über den Mut und die Stärke von Kindern."
   },
   {
    "d": "2026-12-25",
@@ -1112,7 +449,8 @@
    "price": "6,00–11,00 €",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/zusammen-konnen-wir-fliegen-ab-3-j-7/",
-   "id": "510bc761fff5"
+   "id": "510bc761fff5",
+   "desc": "Bruchpilot und Fliegerass Schaf schaut in den Himmel und träumt. „Was für ein Glück diese Vögel doch haben“, denkt sie und läuft zu ihrem Freund Wolf, um mit ihm eine Flugmaschine zu bauen. Wolf ist zunächst skeptisch, lässt sich dann aber auf das gemeinsame Abenteuer ein. Emsig planen und basteln sie und wagen schließlich ihren ersten Start in einem selbst gebauten Apparat."
   },
   {
    "d": "2026-12-25",
@@ -1170,20 +508,6 @@
   {
    "d": "2026-12-25",
    "t": "14:00",
-   "title": "11. Community Ausstellung - Material in Motion",
-   "venue": "SKM-Galerie",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "price": "frei",
-   "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/11-community-ausstellung-material-in-motion-12/",
-   "id": "174334360558",
-   "desc": "Die 11. SKM Community Ausstellung mit dem Titel Material in Motion lädt dich ein, in die vielfältige Welt der Kunst von sieben unserer talentierten Künstler*innen einzutauchen. Manche Kunstwerke beginnen mit einer Idee, für die dann das passende Material gesucht wird. Andere beginnen mit einem vorhandenen Material, aus dem sich erst eine Idee entwickeln muss. Was am Ende daraus wird, entscheidet sich oft erst während des Arbeitens."
-  },
-  {
-   "d": "2026-12-25",
-   "t": "14:00",
    "title": "Die Schönsten Deutschen Bücher 2026",
    "venue": "Galerie für Zeitgenössische Kunst Leipzig",
    "city": "Leipzig",
@@ -1198,16 +522,16 @@
   {
    "d": "2026-12-25",
    "t": "14:00",
-   "title": "It's not about nothing",
-   "venue": "Galerie für Zeitgenössische Kunst Leipzig",
+   "title": "11. Community Ausstellung - Material in Motion",
+   "venue": "SKM-Galerie",
    "city": "Leipzig",
    "km": 0,
    "cat": "Ausstellung",
-   "price": "5,00–10,00 €",
+   "price": "frei",
    "src": "rausgegangen",
-   "url": "https://rausgegangen.de/events/its-not-about-nothing-187/",
-   "id": "7888360bf544",
-   "desc": "Wie machen Bilder soziale und politische Realitäten erfahrbar? Welches Wissen vermitteln sie? Und wie sind sie selbst in die Produktion von Wirklichkeit verstrickt? Die Ausstellung It’s not about nothing präsentiert filmische und fotografische Arbeiten, die mit dokumentarischen Mitteln das Sichtbare befragen."
+   "url": "https://rausgegangen.de/events/11-community-ausstellung-material-in-motion-12/",
+   "id": "174334360558",
+   "desc": "Die 11. SKM Community Ausstellung mit dem Titel Material in Motion lädt dich ein, in die vielfältige Welt der Kunst von sieben unserer talentierten Künstler*innen einzutauchen. Manche Kunstwerke beginnen mit einer Idee, für die dann das passende Material gesucht wird. Andere beginnen mit einem vorhandenen Material, aus dem sich erst eine Idee entwickeln muss. Was am Ende daraus wird, entscheidet sich oft erst während des Arbeitens."
   },
   {
    "d": "2026-12-25",
@@ -1222,6 +546,20 @@
    "url": "https://rausgegangen.de/events/heidi-specker-damenzimmer-herrenschnitt-eine-hommage-an-aenn-95/",
    "id": "e55763daa7c8",
    "desc": "Heidi Speckers Ausstellung ist die jüngste Station ihrer mehrjährigen künstlerischen Auseinandersetzung mit dem Leben und dem Werk der jüdischen Fotografin Aenne Biermann (1898–1933). Ausgehend von öffentlichen und privaten Sammlungen, von Erinnerungen der Nachfahr*innen sowie historischen Recherchen zur Fluchtgeschichte der Familie Biermann zeichnet Heidi Specker eine durch die politischen Umbrüche des 20. Jahrhunderts geprägte Geschichte nach."
+  },
+  {
+   "d": "2026-12-25",
+   "t": "14:00",
+   "title": "It's not about nothing",
+   "venue": "Galerie für Zeitgenössische Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "5,00–10,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/its-not-about-nothing-187/",
+   "id": "7888360bf544",
+   "desc": "Wie machen Bilder soziale und politische Realitäten erfahrbar? Welches Wissen vermitteln sie? Und wie sind sie selbst in die Produktion von Wirklichkeit verstrickt? Die Ausstellung It’s not about nothing präsentiert filmische und fotografische Arbeiten, die mit dokumentarischen Mitteln das Sichtbare befragen."
   },
   {
    "d": "2026-12-25",
@@ -1248,7 +586,8 @@
    "price": "frei",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/south-africa-und-leipzig-begegnungen-im-experimentierfeld-66/",
-   "id": "fed7056e72c4"
+   "id": "fed7056e72c4",
+   "desc": "Don’t forget to play! Oupa Sibekos Leitspruch wurde zu unserem Motto. Geschichte verstehen und Widersprüche erkennen wollen, das Unbequeme annehmen, Mut zum Scheitern haben, die Kraft von Fragmenten schätzen, Archive befragen, unterschiedlich sein, zusammen spinnen. Diese Ausstellung entstand aus den Begegnungen zwischen südafrikanischen und Leipziger Künstler*innen auf unbekanntem Gebiet."
   },
   {
    "d": "2026-12-25",
@@ -1567,7 +906,8 @@
    "price": "Auf Spendenbasis",
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/christmas-get-together-0/",
-   "id": "b3c0a68b5105"
+   "id": "b3c0a68b5105",
+   "desc": "Wir laden euch herzlich zum Christmas Get-Together ein. Wie letztes Jahr öffnen wir die Türen an Weihnachten und wollen einen gemütlichen Abend zu Gesellschaftsspielen, Glühwein auf Spendenbasis und eurer Lieblingsmusik verbringen."
   },
   {
    "d": "2026-12-25",
@@ -1619,8 +959,8 @@
    "cat": "Ausstellung",
    "price": "14,00–16,00 €",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gruseltour-leipzig-50ff6a7120cbd01d6f291c767d819d76",
-   "id": "f6fbf3030e2d",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gruseltour-leipzig-c86379dfe9959276d776ce062acaa946",
+   "id": "3aeede66ea0e",
    "desc": "Erlebe eine außergewöhnliche und besondere Stadtführung in Leipzig bei Nacht! Wenn du dich traust, dann lass dich von uns in eine Welt voller gruseliger Legenden, unheimlicher Geheimnisse aus der Vergangenheit und Furcht einflößender Begebenheiten entführen! Erfahre unter anderem, warum Leipzig ein begehrtes Ziel für Geistergläubige war, emsige Totengräber Menschen bei lebendigen Leibe begraben haben und Leipziger Angst vor Vampiren hatten."
   },
   {
@@ -1635,6 +975,47 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipzig-im-winterzauber-deine-weihnachtsschatzsuche-11",
    "id": "537d5dd4d7f4",
    "desc": "Entdeckt Leipzig bei einer Weihnachtsschatzsuche. Löst Rätsel und erkundet gemeinsam die Stadt. 25 € pro Team für 1–4 Personen. Täglich flexibel von 09:00 bis 23:00 Uhr bis zum 12.01.2027 buchbar."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "09:00",
+   "title": "DAS HAUS MIT DER SPINNE - Teil 4: Archäologie",
+   "venue": "Naturkundemuseum Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/das-haus-mit-der-spinne-teil-4-archaologie-44/",
+   "id": "24f07baaf0db",
+   "desc": "Brandspuren – Ein archäologischer Krimi 06.11.2026 - 04.04.2027 Werden Sie selbst zur Archäologin oder zum Archäologen und versuchen Sie das Geheimnis hinter den verbrannten Grabfunden zu lüften! Die Abteilung Archäologie verabschiedet sich mit der Darstellung eines erst kürzlich abgeschlossenen Forschungsprojektes."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "09:00",
+   "title": "„Stadtraum - Beat“ / Farbholzschnitte von Sebastian Harwardt",
+   "venue": "Globus Galerie / Dependance im M.F.G.",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "keine Preisangabe",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/stadtraum-beat-farbholzschnitte-von-sebastian-harwardt-41/",
+   "id": "a56f8a9e9d16",
+   "desc": "Zur Ausstellung STADTRAUM - BEAT: Sebastian Harwardt konnte in den letzten Jahren ringsum viel Aufmerksamkeit und Anerkennung erfahren – mit Würdigungen, Ausstellungen, Stipendien und Ankäufen. Nicht zuletzt erschien in der 35. Jahresschrift für Künstlerbücher und Handpressendrucke 2026 ein Beitrag zu seinen Arbeiten, haptisch ergänzt mit einem unikaten Farbholzschnitt Harwardts in jedem Heft. Nach der erfolgreichen Sonderschau auf der 35."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Offene Kirche",
+   "venue": "Fahrradkirche Zöbigker",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Musik",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/offene-kirche-6",
+   "id": "2a5bb77f8630",
+   "desc": "mit dem Team der Fahrradkirche Zöbigker."
   },
   {
    "d": "2026-12-26",
@@ -1661,19 +1042,6 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/mendelssohn-rundgang-20261226",
    "id": "140b73c2c767",
    "desc": "auf Mendelssohns Spuren durch die Musikstadt Leipzig, beginnend mit einer Führung durchs Mendelssohn-Museum, anschließend Stadtrundgang"
-  },
-  {
-   "d": "2026-12-26",
-   "t": "10:00",
-   "title": "Offene Kirche",
-   "venue": "Fahrradkirche Zöbigker",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/offene-kirche-6",
-   "id": "2a5bb77f8630",
-   "desc": "mit dem Team der Fahrradkirche Zöbigker."
   },
   {
    "d": "2026-12-26",
@@ -1719,6 +1087,216 @@
   {
    "d": "2026-12-26",
    "t": "10:00",
+   "title": "Yadegar Asisis 360°-Panorama \"ANTARKTIS\"",
+   "venue": "Panometer Leipzig - 360°-Panoramaausstellungen",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "8,00–16,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/yadegar-asisis-360-panorama-antarktis-249/",
+   "id": "29586c711e33",
+   "desc": "Erkundet eine der lebensfeindlichsten und zugleich faszinierendsten Regionen unseres Planeten im neuen 360°-Panorama im Panometer Leipzig - die ANTARKTIS . Im aktuellen Rundbild des Berliner Künstlers Yadegar Asisi reist Ihr zum südlichsten Kontinent. Im Mittelpunkt steht die antarktische Küstenlandschaft – dort, wo Gletscher, Schelfeis und Eisberge aufeinandertreffen und sich in einer reduzierten Farbpalette aus Weiß- und Blautönen entfalten."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Sonderausstellung \"Liebe auf den ersten Blick\"",
+   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "Preis an AK",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/sonderausstellung-liebe-auf-den-ersten-blick-26/",
+   "id": "5ec7c2028001",
+   "desc": "Das Museum zeigt Kunst, Design und Fotografien des Sammlers Prof. Jochen Voigt. Im Zentrum der Ausstellung stehen frühe Fotografieverfahren, Handzeichnungen, Aquarellen und Radierungen des 19. Jahrhunderts sowie Industriedesign der 1920er und 30er Jahre."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Sonderausstellung AL DENTE. Pasta & Design",
+   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/sonderausstellung-al-dente-past-design-42/",
+   "id": "fb9a5cd84d9f",
+   "desc": "Was hat Pasta mit Design zu tun? Pasta ist ein Produkt, das nur in großen Mengen Sinn macht, denn von einer Nudel allein ist noch niemand satt, geschweige denn glücklich geworden. Pasta ist ein Paradebeispiel für ein Erzeugnis aus der seriellen Massenfertigung. Design als schöpferische Tätigkeit macht aus dem undefinierten Teig ein formschönes, kulinarisch adäquates Lebensmittel, das heute weltweit auf die Teller kommt."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Freier Eintritt im Alten Rathaus",
+   "venue": "Altes Rathaus Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/freier-eintritt-im-alten-rathaus-426/",
+   "id": "732060d06982",
+   "desc": "Das Alte Rathaus ist ein Wahrzeichen der Bürgerstadt Leipzig. Der Renaissancebau mit barock gestaltetem Turm prägt das Bild des Marktplatzes. Vom historischen Keller mit alten Gefängniszellen bis hinauf zur Turmkugel erzählt das Gebäude selbst Leipziger Stadtgeschichte und ist damit zugleich das bedeutendste Exponat des Stadtgeschichtlichen Museums Leipzig. Die Ausstellung im Alten Rathaus präsentiert auf zwei Etagen unter den Titeln »Leipzig Original."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Freier Eintritt Kindermuseum",
+   "venue": "Kindermuseum - Stadtgeschichtliches Museum Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/freier-eintritt-kindermuseum-133/",
+   "id": "628039226477",
+   "desc": "In der Erlebnisausstellung »Kinder machen Messe« lernen Kinder von 6 bis 10 Jahren die lebendige Geschichte Leipzigs und ihre Bedeutung als Messestadt aus eigener Perspektive kennen. Interaktive Stationen animieren die Kinder zum Ausprobieren und Mitmachen. So erleben sie eine persönliche Reise in die Vergangenheit."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Bilderkosmos #3. Leipzig im Dialog",
+   "venue": "Museum der bildenden Künste Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "5,00–10,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/bilderkosmos-3-leipzig-im-dialog-212/",
+   "id": "ea1e6c2536c9",
+   "desc": "Die Ausstellung Bilderkosmos #3. Leipzig im Dialog zeigt mit einer medienübergreifenden Auswahl an Gemälden, Skulpturen, Papierarbeiten und Fotografien die Vielfalt der Kunst aus Leipzig und setzt sie in Dialog zu anderen Positionen. Der Rundgang beginnt mit den herausragenden Werken Max Beckmanns, zeigt die Kunst der Moderne, setzt den Schwerpunkt bei der Kunst aus der DDR und reicht bis in die unmittelbare Gegenwart."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Dauerausstellung kostenfrei für alle",
+   "venue": "GRASSI Museum für Angewandte Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/dauerausstellung-kostenfrei-fur-alle-872/",
+   "id": "7967686877d2",
+   "desc": "Ab 2024 ist der Eintritt in die Ständige Ausstellung für alle kostenfrei! Die Dauerausstellung des Museums zeigt auf zwei Etagen und insgesamt 3.500 Quadratmetern Kunsthandwerk und Design von der Antike bis zur Gegenwart."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Ausstellung: GOLD. MACHT. PAPIER. Blick in die Sammlung",
+   "venue": "Deutsches Buch- und Schriftmuseum",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/ausstellung-gold-macht-papier-blick-in-die-sammlung-23/",
+   "id": "a1ccc1bf9f78",
+   "desc": "Ausstellung im Deutschen Buch- und Schriftmuseum der Deutschen Nationalbibliothek in Leipzig 29. November 2026 bis 14. März 2027 Seit Jahrtausenden fasziniert das glänzende Gold: als Symbol von Schönheit und Macht, von Transzendenz und Wissen, aber auch von Hybris und Habgier. Die Ausstellung „ GOLD. MACHT."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "„Ich bin in der Werkstatt“. Seit 25 Jahren gestalten wir Zukunft. Buchkinder e.V. Leipzig",
+   "venue": "Haus Böttchergäßchen - Stadtgeschichtliches Museum",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "0,00–3,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/ich-bin-in-der-werkstatt-seit-25-jahren-gestalten-wir-zukunf-30/",
+   "id": "9ba39dec982c",
+   "desc": "Ihr wollt wissen, was es mit der hölzernen Unterhose auf sich hat, wie die Stromleute leben oder warum ein sperriger Teppich mit eigenem Kopf ganz schön für Furore sorgt? In den Buch- und Schreibwerkstätten des Buchkinder Leipzig e.V. entwickeln Kinder und Jugendliche im Alter von 4 bis 18 Jahren seit 2001 ihre Geschichten zu eigenen Büchern."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Kunst vom Spätmittelalter bis zur beginnenden Moderne",
+   "venue": "Museum der bildenden Künste Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/kunst-vom-spatmittelalter-bis-zur-beginnenden-moderne-662/",
+   "id": "65c154b7a500",
+   "desc": "Seit 2024 ist die Dauerausstellung des MdbK eintrittsfrei zugänglich! Auf zwei Etagen zeigen wir europäische Kunst von der Renaissance bis zur beginnenden Moderne aus der eigenen Sammlung. Dies beinhaltet auch die Präsentationen S oft Utopian City von Klara Meinhardt, Leerstellen sichtbarmachen von Shlomit Lehavi und Under the Canopy von Rosa Barba. Dabei laden die Softie Hills von Alexandra Börner (* 1987) zum Liegen und Verweilen ein."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "MOMENTAUFNAHME Das Fotoarchiv Mittelmann",
+   "venue": "Haus Böttchergäßchen - Stadtgeschichtliches Museum",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "0,00–3,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/momentaufnahme-das-fotoarchiv-mittelmann-177/",
+   "id": "ced770e44e5e",
+   "desc": "Mehr als 2.000 Glasnegative wurden 1988 auf dem Dachboden des Wohnhauses Peterssteinweg 15 in der Leipziger Südvorstadt entdeckt, darunter etwa 1.800 Porträts von Frauen, Männern und Kindern um 1930, viele von ihnen Jüdinnen und Juden. Es handelt sich um das Archiv des jüdischen Fotografen Abram Mittelmann, der von 1909 bis 1938 in dem Haus mit seiner Familie lebte und arbeitete."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Sylvie Fleury. First Spaceship on Venus",
+   "venue": "Museum der bildenden Künste Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/sylvie-fleury-first-spaceship-on-venus-99/",
+   "id": "4be9696eb890",
+   "desc": "First Spaceship on Venus , so lautet der Titel einer Serie von Raketen, welche die Schweizer Objekt- und Installationskünstlerin Sylvie Fleury (*1961) seit den 1990er-Jahren schafft. Damals begann sie, monumentale Raumschiffe in unterschiedlichen Materialien, mal Eisblau oder in strahlendem Pink schimmernd, mal mit weißem Fell ummantelt, zu bauen. Eine Auswahl aus dieser Serie präsentiert das MdbK auf einer der großen Terrassen im 2. OG."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "The Only Material - – a different kind of live journalism about the war?",
+   "venue": "Deutsches Buch- und Schriftmuseum",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/the-only-material-a-different-kind-of-live-journalism-about--56/",
+   "id": "1069ad92ac4f",
+   "desc": "Kabinettausstellung im Deutschen Buch- und Schriftmuseum der Deutschen Nationalbibliothek in Leipzig 23. Oktober 2026 bis 3. Januar 2027 In Kooperation mit dem Europäischen Zentrum für Presse- und Medienfreiheit (ECPMF) zeigt das Deutsche Buch- und Schriftmuseum in Leipzig mit der Ausstellung „The Only Material“ ein Projekt über ukrainische Journalist*innen, die unfreiwillig zu Kriegsreporter*innen geworden sind."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "Vier Wände voller Kunst. Jüdische Familien und ihre Sammlungen in Leipzig",
+   "venue": "Museum der bildenden Künste Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "6,00–12,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/vier-wande-voller-kunst-judische-familien-und-ihre-sammlunge-75/",
+   "id": "0a0967e67f70",
+   "desc": "Vier Wände voller Kunst präsentiert Gemälde, Skulpturen und Arbeiten auf Papier aus den Privatsammlungen von elf jüdischen Familien aus Leipzig: Erna und Wilhelm Breslauer, Antonie (Toni) und Hermann Halberstam, Franziska und Max Heilpern, Margarete und Max Hermann Heine, Martha und Henri Hinrichsen, Clara (Cläre) und Gustav Kirstein, Moritz Kraemer, Karl Lilienfeld, Marie und Friedrich Nachod, Laura (Lore) und Carl Sonntag sowie die Brüder Moritz und Julius Ury."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
+   "title": "KÖRPERWELTEN der Tiere | Chemnitz | Zeitfensterticket",
+   "venue": "Markthalle",
+   "city": "Chemnitz",
+   "km": 68,
+   "cat": "Ausstellung",
+   "price": "14,00–16,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/korperwelten-der-tiere-chemnitz-zeitfensterticket-106/",
+   "id": "6655ca13db92",
+   "desc": "KÖRPERWELTEN der Tiere: Ab 24. Juli 26Die KÖRPERWELTEN der Tiere geben den Blick frei auf das geheimnisvolle Innenleben – ohne Federn, Fell und Haut. Auf einer unvergesslichen Expedition treffen die Besucher auf über 100 Exponate – von der winzigen Maus bis zur 6 Meter hohen Giraffe.So ist die Ausstellung eine abenteuerliche Reise durch das tierische Innere und zeigt im wahrsten Sinne unverhüllt, was Tiere leben und atmen, laufen und schwimmen, fliegen und fühlen …"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:00",
    "title": "Anatomische Sammlung Jena - Dauerausstellung",
    "venue": "Institut für Anatomie",
    "city": "Jena",
@@ -1752,8 +1330,8 @@
    "km": 0,
    "cat": "Fest",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261226-3",
-   "id": "6c92d2b012fc",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261226-2",
+   "id": "51887c3fde6f",
    "desc": "Die Route des beliebten Rundganges führt entlang der wichtigsten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charmanten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist er nicht nur informativ, sondern auch eine Reise in die Welt der Leipziger Eigenheiten."
   },
   {
@@ -1786,6 +1364,34 @@
   {
    "d": "2026-12-26",
    "t": "11:00",
+   "title": "Freier Eintritt im Museum Zum Arabischen Coffe Baum",
+   "venue": "Museum Zum Arabischen Coffe Baum - Stadtgeschichtliches Museum Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/freier-eintritt-im-museum-zum-arabischen-coffe-baum-155/",
+   "id": "a2a943ecf218",
+   "desc": "Im Herzen der Altstadt gelegen, gehört das Haus »Zum Arabischen Coffe Baum« zu den ältesten Kaffeehäusern Europas. Seit 1711 wird hier der Sachsen liebstes Heißgetränk ausgeschenkt. Die eindrucksvolle Portalplastik illustriert ein Stück Kaffeekulturgeschichte und gab dem Haus seinen Namen. In jedem Jahrhundert war der Coffe Baum Anziehungspunkt für berühmte Gäste, wie für den Schriftsteller Johann Christoph Gottsched oder den Komponisten Robert Schumann."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "11:00",
+   "title": "11. Community Ausstellung - Material in Motion",
+   "venue": "SKM-Galerie",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/11-community-ausstellung-material-in-motion-13/",
+   "id": "1116a7ed4a69",
+   "desc": "Die 11. SKM Community Ausstellung mit dem Titel Material in Motion lädt dich ein, in die vielfältige Welt der Kunst von sieben unserer talentierten Künstler*innen einzutauchen. Manche Kunstwerke beginnen mit einer Idee, für die dann das passende Material gesucht wird. Andere beginnen mit einem vorhandenen Material, aus dem sich erst eine Idee entwickeln muss. Was am Ende daraus wird, entscheidet sich oft erst während des Arbeitens."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "11:00",
    "title": "Weihnachtskonzert für die ganze Familie »A Christmas Carol«",
    "venue": "Volkshaus Jena",
    "city": "Jena",
@@ -1812,6 +1418,76 @@
   },
   {
    "d": "2026-12-26",
+   "t": "12:00",
+   "title": "Die Schönsten Deutschen Bücher 2026",
+   "venue": "Galerie für Zeitgenössische Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/die-schonsten-deutschen-bucher-2026-74/",
+   "id": "007daad02efa",
+   "desc": "Die Stiftung Buchkunst kürt jährlich die bestgestalteten Bücher des Jahres – schon seit 60 Jahren. Die 25 ausgewählten Publikationen sind vorbildlich in Gestaltung, Konzeption und Verarbeitung. Sie zeigen eine große Bandbreite gestalterischer und herstellerischer Möglichkeiten sowie wichtige Trends und Strömungen der deutschen Buchproduktion."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "12:00",
+   "title": "David Schnell – VERTIGO",
+   "venue": "G2 Kunsthalle",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "Preisinformation",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/david-schnell-vertigo-41/",
+   "id": "57ab4d6d2abb",
+   "desc": "Mit VERTIGO zeigt die G2 Kunsthalle eine Einzelausstellung des Künstlers David Schnell (*1971). Neben neuen Malereien umfasst sie eine ortsspezifische Arbeit, die an den Fensterscheiben des Glaskubus der G2 Kunsthalle angebracht wird und sowohl von der Kunsthalle als auch von der Stadt aus zu sehen sein wird. David Schnells Malerei ist geprägt von einer intensiven Auseinandersetzung mit Raum, Form, Farbe und Licht sowie deren Konstruktion und Zusammenhalt."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "12:00",
+   "title": "Heidi Specker: DAMENZIMMER HERRENSCHNITT. Eine Hommage an Aenne Biermann",
+   "venue": "Galerie für Zeitgenössische Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "5,00–10,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/heidi-specker-damenzimmer-herrenschnitt-eine-hommage-an-aenn-96/",
+   "id": "8a89a60411e6",
+   "desc": "Heidi Speckers Ausstellung ist die jüngste Station ihrer mehrjährigen künstlerischen Auseinandersetzung mit dem Leben und dem Werk der jüdischen Fotografin Aenne Biermann (1898–1933). Ausgehend von öffentlichen und privaten Sammlungen, von Erinnerungen der Nachfahr*innen sowie historischen Recherchen zur Fluchtgeschichte der Familie Biermann zeichnet Heidi Specker eine durch die politischen Umbrüche des 20. Jahrhunderts geprägte Geschichte nach."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "12:00",
+   "title": "It's not about nothing",
+   "venue": "Galerie für Zeitgenössische Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "5,00–10,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/its-not-about-nothing-188/",
+   "id": "219a044c9056",
+   "desc": "Wie machen Bilder soziale und politische Realitäten erfahrbar? Welches Wissen vermitteln sie? Und wie sind sie selbst in die Produktion von Wirklichkeit verstrickt? Die Ausstellung It’s not about nothing präsentiert filmische und fotografische Arbeiten, die mit dokumentarischen Mitteln das Sichtbare befragen."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "12:00",
+   "title": "Sara Sejin Chang (Sara van der Heide): Dismemberment – eine Überblicksausstellung",
+   "venue": "Galerie für Zeitgenössische Kunst Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "5,00–7,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/sara-sejin-chang-sara-van-der-heide-dismemberment-eine-uberb-36/",
+   "id": "dce87e0fa5f4",
+   "desc": "Die GfZK zeigt die erste Überblicksausstellung der koreanisch-niederländischen Künstlerin Sara Sejin Chang (Sara van der Heide) in Deutschland. In poetischen Arbeiten legt sie Aspekte des eurozentrischen Denkens und koloniale Strukturen offen, die bis heute in der Welt fortwirken."
+  },
+  {
+   "d": "2026-12-26",
    "t": "13:00",
    "title": "Reise ins Herz der deutschen Justiz: Erleben Sie das Bundesverwaltungsgericht",
    "venue": "Leipziger Stadtevents",
@@ -1822,6 +1498,20 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/reise-ins-herz-der-deutschen-justiz-erleben-sie-das-bundesverwaltungsgericht-20261226-2",
    "id": "47c343e58a5a",
    "desc": "Es wahrt die Rechtseinheit in der Bundesrepublik Deutschland und ist damit ein Herzstück unserer Demokratie: das Bundesverwaltungsgericht. Die Tour ermöglicht eine spannende Reise mitten hinein in dieses Herz der deutschen Justiz. Entdecken Sie mit uns hautnah die deutsche Rechtsgeschichte in dem faszinierenden Gebäudekomplex. Das Bundesverwaltungsgericht ist das höchste Verwaltungsgericht Deutschlands."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "13:00",
+   "title": "Reise ins Herz der deutschen Justiz: Führung durch das Bundesverwaltungsgericht",
+   "venue": "Bundesverwaltungsgericht",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "13,00 €",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/reise-ins-herz-der-deutschen-justiz-fuhrung-durch-das-bundes-84/",
+   "id": "b11fdbcea211",
+   "desc": "Reise ins Herz der deutschen Justiz: Führung durch das Bundesverwaltungsgericht am 18.12.2026 in Leipzig ► Alle Infos & Tickets auf Rausgegangen!"
   },
   {
    "d": "2026-12-26",
@@ -1892,6 +1582,20 @@
   {
    "d": "2026-12-26",
    "t": "14:00",
+   "title": "SOUTH AFRICA UND LEIPZIG -  Begegnungen im Experimentierfeld",
+   "venue": "MÄDLER ART FORUM",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "price": "frei",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/south-africa-und-leipzig-begegnungen-im-experimentierfeld-67/",
+   "id": "885c8a32e126",
+   "desc": "Don’t forget to play! Oupa Sibekos Leitspruch wurde zu unserem Motto. Geschichte verstehen und Widersprüche erkennen wollen, das Unbequeme annehmen, Mut zum Scheitern haben, die Kraft von Fragmenten schätzen, Archive befragen, unterschiedlich sein, zusammen spinnen. Diese Ausstellung entstand aus den Begegnungen zwischen südafrikanischen und Leipziger Künstler*innen auf unbekanntem Gebiet."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "14:00",
    "title": "Dresdner Weihnachts-Circus - Nachmittags-Show 14:00 Uhr",
    "venue": "Dresdner Weihnachts-Circus",
    "city": "Dresden",
@@ -1932,6 +1636,19 @@
   {
    "d": "2026-12-26",
    "t": "16:00",
+   "title": "Orgelkonzert zum Weihnachtsfest",
+   "venue": "Gewandhaus zu Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "price": "in Beschreibung",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/orgelkonzert-zum-weihnachtsfest-1",
+   "id": "8974f244e920"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "16:00",
    "title": "Stasi intern",
    "venue": "Museum in der \"Runden Ecke\"",
    "city": "Leipzig",
@@ -1954,19 +1671,6 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/monimanni-lieber-rumkugeln-als-rumeiern-10",
    "id": "d144a30ea595",
    "desc": "Genug geschwafelt! Immer wenn Moni merkt, dass Manni mal wieder um den heißen Brei herumredet, schiebt sie ihm eine Rumkugel in den Mund. Das hilft. Die legendäre Köstlichkeit aus Kuchenresten, Rum und Schokostreuseln schärft Mannis Blick für den Unsinn um uns herum. Da wird nicht rumgeeiert, sondern Klartext geredet. Gewohnt bissig und charmant witzelnd ziehen Moni&Manni Missstände in Politik und Alltag durch den Kakao und streuseln ihre musikalischen Späße drüber."
-  },
-  {
-   "d": "2026-12-26",
-   "t": "16:00",
-   "title": "Orgelkonzert zum Weihnachtsfest",
-   "venue": "Gewandhaus zu Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "price": "in Beschreibung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/orgelkonzert-zum-weihnachtsfest-1",
-   "id": "8974f244e920"
   },
   {
    "d": "2026-12-26",
@@ -2051,6 +1755,20 @@
   {
    "d": "2026-12-26",
    "t": "16:30",
+   "title": "P U L S E Leipzig cinematic",
+   "venue": "Luther Kirche",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "Ticketpreise",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/p-u-l-s-e-leipzig-cinematic-15/",
+   "id": "9e554b717d28",
+   "desc": "Projektil presents PULSE: Mit neuer Lichtinszenierung zurück in Leipzig Premiere am 28. November in der Lutherkirche Nach drei erfolgreichen Shows bringt Projektil auch im Winter 2026 erneut magische Licht und Klangwelten nach Leipzig zurück: Ab dem 28. November 2026 wird erstmals die Lutherkirche im Zentrum der Stadt zum Spielort."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "16:30",
    "title": "Schöne Weihnachten",
    "venue": "Kabarett academixer",
    "city": "Leipzig",
@@ -2117,6 +1835,19 @@
   {
    "d": "2026-12-26",
    "t": "17:00",
+   "title": "PETTICOAT – Das Rockabilly-Varieté",
+   "venue": "Krystallpalast Varieté Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "32,00–69,00€",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/petticoat-das-rockabilly-variete-70/",
+   "id": "868aead02409"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "17:00",
    "title": "GENERATION XY UNGELÖST",
    "venue": "Herkuleskeule",
    "city": "Dresden",
@@ -2176,6 +1907,20 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/the-addams-family-84/",
    "id": "6f488bc443cf"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "18:00",
+   "title": "Eisen, Dampf und roter Plüsch - Die extravagante Dinnershow GANZ GANS ANDERS",
+   "venue": "Wilhelm-Leuschner-Platz",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "94€–154€",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/eisen-dampf-und-roter-plusch-die-extravagante-dinnershow-gan-60/",
+   "id": "48db51279c3f",
+   "desc": "Die extravagante Dinnershow entführt Sie 2026 in die Pionierzeit der Eisenbahn. In eine Zeit, als die Lokomotiven noch Dampfross hießen und roter Samt in holzgetäfelten Abteilen schimmerte. Der Spiegelpalast auf dem Wilhelm-Leuschner-Platz wird zum Salonwagen erster Klasse und unser Sternekoch Lord Stone lädt zum Dinner in den Speisewagen. Erleben Sie eine Reise in die Vergangenheit und um die halbe Welt."
   },
   {
    "d": "2026-12-26",
@@ -2344,7 +2089,7 @@
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
-   "price": "19,00 €",
+   "price": "Abgesagt",
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/ost-ua-1",
    "id": "924bafb51ebb",
@@ -2385,9 +2130,10 @@
    "city": "Leipzig",
    "km": 0,
    "cat": "Ausstellung",
+   "price": "14,00–16,00 €",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gruseltour-leipzig-87abcb30d9e48fe761a485982c39640b",
-   "id": "91e4ac2d73a4",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gruseltour-leipzig-dfeeda8fd8dfd4e4e55bc99c3b62fae7",
+   "id": "f18908d567d8",
    "desc": "Erlebe eine außergewöhnliche und besondere Stadtführung in Leipzig bei Nacht! Wenn du dich traust, dann lass dich von uns in eine Welt voller gruseliger Legenden, unheimlicher Geheimnisse aus der Vergangenheit und Furcht einflößender Begebenheiten entführen! Erfahre unter anderem, warum Leipzig ein begehrtes Ziel für Geistergläubige war, emsige Totengräber Menschen bei lebendigen Leibe begraben haben und Leipziger Angst vor Vampiren hatten."
   },
   {
@@ -2506,8 +2252,8 @@
    "km": 0,
    "cat": "Fest",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261227-4",
-   "id": "d7b6e1fb62b2",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261227-3",
+   "id": "563a295617b7",
    "desc": "Die Route des beliebten Rundganges führt entlang der wichtigsten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charmanten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist er nicht nur informativ, sondern auch eine Reise in die Welt der Leipziger Eigenheiten."
   },
   {
@@ -3067,8 +2813,8 @@
    "km": 0,
    "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gruseltour-leipzig-b393a7e045feb6498344805cd5eced91",
-   "id": "b6dcffbdf4a0",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gruseltour-leipzig-a054c3238a2967365366ba8e70ea021f",
+   "id": "a75aedd656c4",
    "desc": "Erlebe eine außergewöhnliche und besondere Stadtführung in Leipzig bei Nacht! Wenn du dich traust, dann lass dich von uns in eine Welt voller gruseliger Legenden, unheimlicher Geheimnisse aus der Vergangenheit und Furcht einflößender Begebenheiten entführen! Erfahre unter anderem, warum Leipzig ein begehrtes Ziel für Geistergläubige war, emsige Totengräber Menschen bei lebendigen Leibe begraben haben und Leipziger Angst vor Vampiren hatten."
   },
   {
@@ -3160,8 +2906,8 @@
    "km": 0,
    "cat": "Fest",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261228-5",
-   "id": "26621391ef8a",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261228-4",
+   "id": "076a96d1bf75",
    "desc": "Die Route des beliebten Rundganges führt entlang der wichtigsten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charmanten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist er nicht nur informativ, sondern auch eine Reise in die Welt der Leipziger Eigenheiten."
   },
   {
@@ -3189,18 +2935,6 @@
    "url": "https://rausgegangen.de/events/raunachte-im-raum-hoch-drei-offene-winterauszeit-fur-gro-und-0/",
    "id": "3052591dd67d",
    "desc": "Zwischen Weihnachten und Silvester öffnen wir unsere Türen für alle, die Lust auf eine kleine Auszeit vom Feiertagstrubel haben. Am 28. und 29. Dezember laden wir euch zum Spielen, Basteln, Bewegen, Träumen und Zusammensein ein. Euch erwarten eine offene Kreativwerkstatt, Brettspiele für Groß und Klein, ein Bewegungsraum, gemütliche Geschichten und kleine Aktionen rund um Wünsche und das neue Jahr. Dazu gibt es Tee, Obst, Kekse und jede Menge Zeit, einfach da zu sein."
-  },
-  {
-   "d": "2026-12-28",
-   "t": "12:00",
-   "title": "Öffentliche Führung zum Panorama „Antarktis“",
-   "venue": "Panometer Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261228-17",
-   "id": "51d1add2d326"
   },
   {
    "d": "2026-12-28",
@@ -3241,6 +2975,18 @@
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-nachmittags-show-1400-uhr-3/",
    "id": "1d5a0954776d",
    "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
+  },
+  {
+   "d": "2026-12-28",
+   "t": "15:00",
+   "title": "Öffentliche Führung zum Panorama „Antarktis“",
+   "venue": "Panometer Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261228-11",
+   "id": "c2f7824fe250"
   },
   {
    "d": "2026-12-28",
@@ -3349,19 +3095,6 @@
   {
    "d": "2026-12-28",
    "t": "19:00",
-   "title": "Northern Lite - Christmas Show",
-   "venue": "Täubchenthal",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/northern-lite-christmas-show",
-   "id": "b8be6e391c38",
-   "desc": "Die Northern Lite Christmas Show bringt ehrlichen, druckvollen Sound auf die Bühne – direkt, intensiv und mit viel Gefühl. Zwischen treibenden Beats und ruhigen Momenten entsteht eine ganz eigene Atmosphäre. Ein Abend, der hängen bleibt."
-  },
-  {
-   "d": "2026-12-28",
-   "t": "19:00",
    "title": "FROHES LACHEN - Die Weihnachtsshow",
    "venue": "Stuck-Bühne",
    "city": "Leipzig",
@@ -3371,6 +3104,19 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/frohes-lachen-die-weihnachtsshow",
    "id": "b087c2937955",
    "desc": "In dieser einzigartigen Show verschmelzen weihnachtliche Stimmung und humorvolle Unterhaltung zu einem spritzigen Cocktail aus witzigen Sketchen, zum Staunen bringendem Bauchreden und stimmungsvollen Liedern. Lassen Sie sich von Roy Reinker und seinen charmanten Bauchredner-Partnern verzaubern und genießen Sie die festliche Musik von Adrian Laza, der die schönsten Weihnachtslieder in einem ganz neuen Licht erstrahlen lässt."
+  },
+  {
+   "d": "2026-12-28",
+   "t": "19:00",
+   "title": "Northern Lite - Christmas Show",
+   "venue": "Täubchenthal",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/northern-lite-christmas-show",
+   "id": "b8be6e391c38",
+   "desc": "Die Northern Lite Christmas Show bringt ehrlichen, druckvollen Sound auf die Bühne – direkt, intensiv und mit viel Gefühl. Zwischen treibenden Beats und ruhigen Momenten entsteht eine ganz eigene Atmosphäre. Ein Abend, der hängen bleibt."
   },
   {
    "d": "2026-12-28",
@@ -3389,6 +3135,18 @@
   {
    "d": "2026-12-28",
    "t": "19:30",
+   "title": "Orgelkonzert",
+   "venue": "Nikolaikirche",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Musik",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/orgelkonzert",
+   "id": "1bee8bdf8427"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "19:30",
    "title": "DGS - fünf minuten stille",
    "venue": "Schauspiel Leipzig",
    "city": "Leipzig",
@@ -3398,18 +3156,6 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/dgs-fuenf-minuten-stille",
    "id": "8b4c33e7fd6e",
    "desc": "fünf minuten stille — ?in Deutscher Gebärdensprache mit Live-Synchronisierung in die deutsche Lautsprache von Leo Meier Künstlerische Leitung: Emily Huber & Matthias Döpke Drei Personen möchten kurz mit uns die Stille genießen und das Blut in den Adern spüren. Gut, dass hier alle nur 120 fahren und im gleichen Boot sitzen. Und trotzdem: Einfach mal fünf Minuten keine Meinung äußern? Das ist komplizierter als gedacht."
-  },
-  {
-   "d": "2026-12-28",
-   "t": "19:30",
-   "title": "Orgelkonzert",
-   "venue": "Nikolaikirche",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/orgelkonzert",
-   "id": "1bee8bdf8427"
   },
   {
    "d": "2026-12-28",
@@ -3465,6 +3211,19 @@
   {
    "d": "2026-12-28",
    "t": "20:00",
+   "title": "The Original USA Gospel Singers & Band - Weihnachten in Gospel-Art",
+   "venue": "Peterskirche",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Musik",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/the-original-usa-gospel-singers-band-weihnachten-in-gospel-art",
+   "id": "b23cd6e6797e",
+   "desc": "Schwungvoll und atemberaubend! The Original USA Gospel Singers & Band reißen das Publikum mit! Über 25 Jahre Tourneeerfahrung und mehr als eine Million Besucher kann die Gospel-Gruppe bereits vorweisen! Und die Erfolgs-Story geht weiter. Nicht nur in der ehrwürdigen Scala in Mailand erfreuten sie das Publikum, sondern auch den Papst beim Weihnachtskonzert im Vatikan."
+  },
+  {
+   "d": "2026-12-28",
+   "t": "20:00",
    "title": "Warten auf Niveau - Lilly Peuker, Peter Percy, Silas Neubauer",
    "venue": "Leipziger Pfeffermühle",
    "city": "Leipzig",
@@ -3487,19 +3246,6 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/stummfilm-konzert",
    "id": "75037e7c2012",
    "desc": "Erleben Sie zum 99. Kinogeburtstag einen besonderen Stummfilm-Abend, gespielt vom 16-mm Filmprojektor und live begleitet von Tobias Rank am Flügel."
-  },
-  {
-   "d": "2026-12-28",
-   "t": "20:00",
-   "title": "The Original USA Gospel Singers & Band - Weihnachten in Gospel-Art",
-   "venue": "Peterskirche",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/the-original-usa-gospel-singers-band-weihnachten-in-gospel-art",
-   "id": "b23cd6e6797e",
-   "desc": "Schwungvoll und atemberaubend! The Original USA Gospel Singers & Band reißen das Publikum mit! Über 25 Jahre Tourneeerfahrung und mehr als eine Million Besucher kann die Gospel-Gruppe bereits vorweisen! Und die Erfolgs-Story geht weiter. Nicht nur in der ehrwürdigen Scala in Mailand erfreuten sie das Publikum, sondern auch den Papst beim Weihnachtskonzert im Vatikan."
   },
   {
    "d": "2026-12-28",
@@ -3623,6 +3369,19 @@
   {
    "d": "2026-12-29",
    "t": "11:00",
+   "title": "Rundgang Geschichten und Geschichte",
+   "venue": "Leipzig Erleben",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261229-5",
+   "id": "91ae89d64135",
+   "desc": "Die Route des beliebten Rundganges führt entlang der wichtigsten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charmanten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist er nicht nur informativ, sondern auch eine Reise in die Welt der Leipziger Eigenheiten."
+  },
+  {
+   "d": "2026-12-29",
+   "t": "11:00",
    "title": "Hochgestapelt! Etageren Workshop",
    "venue": "Tirod Art Keramik",
    "city": "Leipzig",
@@ -3636,15 +3395,14 @@
   {
    "d": "2026-12-29",
    "t": "11:00",
-   "title": "Rundgang Geschichten und Geschichte",
-   "venue": "Leipzig Erleben",
+   "title": "Öffentliche Führung zum Panorama „Antarktis“",
+   "venue": "Panometer Leipzig",
    "city": "Leipzig",
    "km": 0,
-   "cat": "Fest",
+   "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261229-6",
-   "id": "ad214c7f81f9",
-   "desc": "Die Route des beliebten Rundganges führt entlang der wichtigsten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charmanten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist er nicht nur informativ, sondern auch eine Reise in die Welt der Leipziger Eigenheiten."
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261229-12",
+   "id": "8728210b8cd0"
   },
   {
    "d": "2026-12-29",
@@ -3658,18 +3416,6 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/der-maulwurf-und-die-sterne-ab-3-j-51/",
    "id": "0035ee5c9281"
-  },
-  {
-   "d": "2026-12-29",
-   "t": "12:00",
-   "title": "Öffentliche Führung zum Panorama „Antarktis“",
-   "venue": "Panometer Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261229-25",
-   "id": "55f62f3b2fcf"
   },
   {
    "d": "2026-12-29",
@@ -3727,6 +3473,19 @@
   {
    "d": "2026-12-29",
    "t": "16:00",
+   "title": "J. S. Bach live in concert: Virtual Bach Experience",
+   "venue": "Bach-Museum",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Musik",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/j-s-bach-live-in-concert-virtual-bach-experience-20261229",
+   "id": "be99b525bdd6",
+   "desc": "Eintritt: € 25,00. Der Eintritt in das Bach-Museum ist inbegriffen."
+  },
+  {
+   "d": "2026-12-29",
+   "t": "16:00",
    "title": "Der gestiefelte Kater - Das Musical",
    "venue": "Kulturhafen Riverboat",
    "city": "Leipzig",
@@ -3751,19 +3510,6 @@
   {
    "d": "2026-12-29",
    "t": "16:00",
-   "title": "J. S. Bach live in concert: Virtual Bach Experience",
-   "venue": "Bach-Museum",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/j-s-bach-live-in-concert-virtual-bach-experience-20261229",
-   "id": "be99b525bdd6",
-   "desc": "Eintritt: € 25,00. Der Eintritt in das Bach-Museum ist inbegriffen."
-  },
-  {
-   "d": "2026-12-29",
-   "t": "16:00",
    "title": "Die Paldauer Weihnachtskonzerte",
    "venue": "Carlowitz Congresscenter",
    "city": "Chemnitz",
@@ -3773,19 +3519,6 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/die-paldauer-weihnachtskonzerte-0/",
    "id": "976b2aeb2bed"
-  },
-  {
-   "d": "2026-12-29",
-   "t": "17:00",
-   "title": "Die Schneekönigin",
-   "venue": "Theater der Jungen Welt",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-schneekoenigin-15",
-   "id": "f4d605e992ac",
-   "desc": "Im Auge von Kay hat sich ein Glassplitter festgesetzt und geht nicht mehr weg. Er trübt die Sicht und lässt aus dem Herz des Jungen einen Eisklumpen werden. Brrrr, die Welt wird kalt und Kay zum Kotzbrocken. Bäh, Rosen! Bäh, nette Menschen! Sogar zu seiner allerliebsten Freundin Gerda wird Kay schrecklich fies. Als er eines Tages mit dem Schlitten auszieht und nicht mehr zurückkommt, trauert niemand mehr um ihn. Außer Gerda."
   },
   {
    "d": "2026-12-29",
@@ -3828,15 +3561,16 @@
   },
   {
    "d": "2026-12-29",
-   "t": "18:00",
-   "title": "Addams Family",
-   "venue": "Musikalische Komödie",
+   "t": "17:00",
+   "title": "Die Schneekönigin",
+   "venue": "Theater der Jungen Welt",
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/addams-family-9",
-   "id": "6ff68f969a35"
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-schneekoenigin-15",
+   "id": "f4d605e992ac",
+   "desc": "Im Auge von Kay hat sich ein Glassplitter festgesetzt und geht nicht mehr weg. Er trübt die Sicht und lässt aus dem Herz des Jungen einen Eisklumpen werden. Brrrr, die Welt wird kalt und Kay zum Kotzbrocken. Bäh, Rosen! Bäh, nette Menschen! Sogar zu seiner allerliebsten Freundin Gerda wird Kay schrecklich fies. Als er eines Tages mit dem Schlitten auszieht und nicht mehr zurückkommt, trauert niemand mehr um ihn. Außer Gerda."
   },
   {
    "d": "2026-12-29",
@@ -3849,6 +3583,18 @@
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-dinnershow-28",
    "id": "b59c87f596b9"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "18:00",
+   "title": "Addams Family",
+   "venue": "Musikalische Komödie",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/addams-family-9",
+   "id": "6ff68f969a35"
   },
   {
    "d": "2026-12-29",
@@ -3892,19 +3638,6 @@
   {
    "d": "2026-12-29",
    "t": "19:00",
-   "title": "YAMUNA AQUA. Medicine music - Musik · Cacao · Sananga",
-   "venue": "Studio Katze",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/yamuna-aqua-medicine-music-musik-cacao-sananga",
-   "id": "3ecf293e49f1",
-   "desc": "Im Geiste dieser magischen Zeit des Jahres, laden wir euch herzlich ein, gemeinsam mit uns einen magischen Abend voller Musik, Verbindung und innerer Einkehr zu erleben. Wir werden Medizinlieder teilen, größtenteils auf Spanisch, inspiriert von den Traditionen des Camino Rojo, sowie andere heilige Lieder.Ein Teil des Abends wird einem gemeinsamen Singkreis gewidmet sein, in dem alle, die möchten, eingeladen sind, ihre Stimme zu entfalten und mit uns zu singen."
-  },
-  {
-   "d": "2026-12-29",
-   "t": "19:00",
    "title": "Weihnachten in Familie",
    "venue": "Stadtgeschichtliches Museum / Altes Rathaus",
    "city": "Leipzig",
@@ -3914,6 +3647,19 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachten-in-familie",
    "id": "cc2ba3a10314",
    "desc": "Festliche Weihnachtsmusiken von Johann Sebastian, Johann Christian und Johann Christoph Friedrich Bach,Gellert Ensemble"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "19:00",
+   "title": "YAMUNA AQUA. Medicine music - Musik · Cacao · Sananga",
+   "venue": "Studio Katze",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/yamuna-aqua-medicine-music-musik-cacao-sananga",
+   "id": "3ecf293e49f1",
+   "desc": "Im Geiste dieser magischen Zeit des Jahres, laden wir euch herzlich ein, gemeinsam mit uns einen magischen Abend voller Musik, Verbindung und innerer Einkehr zu erleben. Wir werden Medizinlieder teilen, größtenteils auf Spanisch, inspiriert von den Traditionen des Camino Rojo, sowie andere heilige Lieder.Ein Teil des Abends wird einem gemeinsamen Singkreis gewidmet sein, in dem alle, die möchten, eingeladen sind, ihre Stimme zu entfalten und mit uns zu singen."
   },
   {
    "d": "2026-12-29",
@@ -4050,15 +3796,15 @@
   {
    "d": "2026-12-29",
    "t": "20:00",
-   "title": "Harakiri To Go - Sabine Kühne-Londa, Bernd Herold, Sven Reese, Hartmut Schwarze",
-   "venue": "Leipziger Pfeffermühle",
+   "title": "Asta und Ringel: Wie man einen Schneck behaucht",
+   "venue": "Puppentheater Sterntaler",
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/harakiri-to-go-sabine-kuehne-londa-bernd-herold-sven-reese-hartmut-schwarze-18",
-   "id": "9aa146448e0f",
-   "desc": "Wir sitzen in Haft. In Lachhaft. Die Welt hält sich den Bauch vor Lachen - Deutschland macht mal wieder Spaß. Wir sind der Vorreiter auf dem Schlachtross. Der Staat geht voran, aber der Bürger kommt nicht mehr mit. Jeder hat eine Meinung, aber keine Ahnung. Wir lassen uns jede Menge einfallen – auch unsere Brücken. Früher wurde die Bahn geschätzt, heute schätzt man die Fahrzeiten. E-Mail, E-Auto, E-Goisten. Wir machen weiter, als ob es kein Morgen gäbe."
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/asta-und-ringel-wie-man-einen-schneck-behaucht",
+   "id": "c5d62a839d94",
+   "desc": "Gastspiel von TheaterKorona, Frank schenke und Maria König, ab 12 Jahren"
   },
   {
    "d": "2026-12-29",
@@ -4077,15 +3823,14 @@
   {
    "d": "2026-12-29",
    "t": "20:00",
-   "title": "Asta und Ringel: Wie man einen Schneck behaucht",
-   "venue": "Puppentheater Sterntaler",
+   "title": "PETTICOAT - Das Rockabilly-Varieté",
+   "venue": "Krystallpalast Varieté",
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/asta-und-ringel-wie-man-einen-schneck-behaucht",
-   "id": "c5d62a839d94",
-   "desc": "Gastspiel von TheaterKorona, Frank schenke und Maria König, ab 12 Jahren"
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/petticoat-das-rockabilly-variete-62",
+   "id": "c81ad655708c"
   },
   {
    "d": "2026-12-29",
@@ -4103,14 +3848,15 @@
   {
    "d": "2026-12-29",
    "t": "20:00",
-   "title": "PETTICOAT - Das Rockabilly-Varieté",
-   "venue": "Krystallpalast Varieté",
+   "title": "Harakiri To Go - Sabine Kühne-Londa, Bernd Herold, Sven Reese, Hartmut Schwarze",
+   "venue": "Leipziger Pfeffermühle",
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/petticoat-das-rockabilly-variete-62",
-   "id": "c81ad655708c"
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/harakiri-to-go-sabine-kuehne-londa-bernd-herold-sven-reese-hartmut-schwarze-18",
+   "id": "9aa146448e0f",
+   "desc": "Wir sitzen in Haft. In Lachhaft. Die Welt hält sich den Bauch vor Lachen - Deutschland macht mal wieder Spaß. Wir sind der Vorreiter auf dem Schlachtross. Der Staat geht voran, aber der Bürger kommt nicht mehr mit. Jeder hat eine Meinung, aber keine Ahnung. Wir lassen uns jede Menge einfallen – auch unsere Brücken. Früher wurde die Bahn geschätzt, heute schätzt man die Fahrzeiten. E-Mail, E-Auto, E-Goisten. Wir machen weiter, als ob es kein Morgen gäbe."
   },
   {
    "d": "2026-12-29",
@@ -4134,8 +3880,8 @@
    "km": 0,
    "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/running-city-tours-6b3fccc50614ab59b4a032e9b18ccef3",
-   "id": "537cf0f36fe1",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/running-city-tours-2400eb5d19ec7920fb8d2058d7c01820",
+   "id": "f581f5d7c7d0",
    "desc": "Sightrunning at its best mit vielen lokalen Eindrücken. Wir freuen uns auf dich! Unsere Lauftouren sind ganz auf dich zugeschnitten. Du entscheidest wie schnell wir laufen, wen du mit auf die Lauftour nehmen möchtest über die Routenlänge zwischen 6 und 12 Kilometern wo und wann wir halten für Fotos oder für eine kurze Pause. Dauer: 60 – 120 Minuten (je nach Tempo, Routenlänge, Pausengestaltung)."
   },
   {
@@ -4207,27 +3953,14 @@
   {
    "d": "2026-12-30",
    "t": "11:00",
-   "title": "Der Passagen-Rundgang in der Altstadt",
-   "venue": "Leipzig Details",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-passagen-rundgang-in-der-altstadt-20261230-1",
-   "id": "8f0e416a2124",
-   "desc": "Wir nehmen Sie mit auf einem Spaziergang durch die zahlreichen Passagen, Höfe und Durchgänge in der Leipziger Innenstadt. Dabei können Sie die Vielfalt der architektonischen Gestaltung bestaunen und erfahren Wissenswertes über Geschichte und Gegenwart, hören spannende Geschichten über berühmte Bewohner und Besucher. Auf unserem Rundgang stellen wir Ihnen die bekanntesten Passagen vor wie etwa Specks Hof oder die Mädler-Passage mit Auerbachs Keller."
-  },
-  {
-   "d": "2026-12-30",
-   "t": "11:00",
    "title": "Rundgang Geschichten und Geschichte",
    "venue": "Leipzig Erleben",
    "city": "Leipzig",
    "km": 0,
    "cat": "Fest",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261230-7",
-   "id": "411d0270e432",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261230-6",
+   "id": "343588de54fa",
    "desc": "Die Route des beliebten Rundganges führt entlang der wichtigsten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charmanten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist er nicht nur informativ, sondern auch eine Reise in die Welt der Leipziger Eigenheiten."
   },
   {
@@ -4245,6 +3978,31 @@
   {
    "d": "2026-12-30",
    "t": "11:00",
+   "title": "Der Passagen-Rundgang in der Altstadt",
+   "venue": "Leipzig Details",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-passagen-rundgang-in-der-altstadt-20261230-1",
+   "id": "8f0e416a2124",
+   "desc": "Wir nehmen Sie mit auf einem Spaziergang durch die zahlreichen Passagen, Höfe und Durchgänge in der Leipziger Innenstadt. Dabei können Sie die Vielfalt der architektonischen Gestaltung bestaunen und erfahren Wissenswertes über Geschichte und Gegenwart, hören spannende Geschichten über berühmte Bewohner und Besucher. Auf unserem Rundgang stellen wir Ihnen die bekanntesten Passagen vor wie etwa Specks Hof oder die Mädler-Passage mit Auerbachs Keller."
+  },
+  {
+   "d": "2026-12-30",
+   "t": "11:00",
+   "title": "Öffentliche Führung zum Panorama „Antarktis“",
+   "venue": "Panometer Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261230-16",
+   "id": "8c1d809eb03f"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "11:00",
    "title": "Kuscheltierzirkus (UA)",
    "venue": "tjg. theater junge generation",
    "city": "Dresden",
@@ -4254,19 +4012,6 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/kuscheltierzirkus-ua-2/",
    "id": "b48b421dd392"
-  },
-  {
-   "d": "2026-12-30",
-   "t": "14:00",
-   "title": "Altstadtrundgang",
-   "venue": "Leipzig Details",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/altstadtrundgang-20261230-2",
-   "id": "6626ef09a508",
-   "desc": "Entdecken Sie mit uns die wechselvolle Geschichte und spannende Gegenwart Leipzigs. Wir gehen durch die Messehäuser und Passagen, erzählen von der Kaffeehaustradition und Musikgeschichte der jahrhundertealten Bürgerstadt. Auf dem Rundgang zeigen wir Ihnen die Mädler-Passage mit Auerbachs Keller, die 1989 berühmt gewordene Nikolaikirche, den Universitätsneubau und vieles mehr."
   },
   {
    "d": "2026-12-30",
@@ -4284,6 +4029,19 @@
   {
    "d": "2026-12-30",
    "t": "14:00",
+   "title": "Altstadtrundgang",
+   "venue": "Leipzig Details",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/altstadtrundgang-20261230-2",
+   "id": "6626ef09a508",
+   "desc": "Entdecken Sie mit uns die wechselvolle Geschichte und spannende Gegenwart Leipzigs. Wir gehen durch die Messehäuser und Passagen, erzählen von der Kaffeehaustradition und Musikgeschichte der jahrhundertealten Bürgerstadt. Auf dem Rundgang zeigen wir Ihnen die Mädler-Passage mit Auerbachs Keller, die 1989 berühmt gewordene Nikolaikirche, den Universitätsneubau und vieles mehr."
+  },
+  {
+   "d": "2026-12-30",
+   "t": "14:00",
    "title": "Dresdner Weihnachts-Circus - Nachmittags-Show 14:00 Uhr",
    "venue": "Dresdner Weihnachts-Circus",
    "city": "Dresden",
@@ -4294,18 +4052,6 @@
    "url": "https://rausgegangen.de/events/dresdner-weihnachts-circus-nachmittags-show-1400-uhr-4/",
    "id": "951e1df55776",
    "desc": "Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Balkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzplatz."
-  },
-  {
-   "d": "2026-12-30",
-   "t": "15:00",
-   "title": "Öffentliche Führung zum Panorama „Antarktis“",
-   "venue": "Panometer Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20261230-27",
-   "id": "9f3c024a6f66"
   },
   {
    "d": "2026-12-30",
@@ -4479,16 +4225,15 @@
   {
    "d": "2026-12-30",
    "t": "19:30",
-   "title": "Arsen und Spitzenhäubchen",
-   "venue": "Schauspiel Leipzig",
+   "title": "Alles Liebe - Hannah Blank & Philip Dobraß",
+   "venue": "academixer",
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
-   "price": "16,00–35,00 €",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/arsen-und-spitzenhaeubchen",
-   "id": "7c7cbd573cf5",
-   "desc": "Arsen und Spitzenhäubchen von Joseph Kesselring Regie: Tina Lanik Im Haus der Schwestern Abby und Martha ist die Welt in Ordnung — wie in guten alten Zeiten. Unangenehm nur, dass ihr Neffe Mortimer plötzlich so einen Aufstand macht, als er in der Truhe im Wohnzimmer eine fast noch warme Leiche findet. Schließlich ist das doch Privatangelegenheit und muss auch die Polizisten, die zum Tee eingeladen sind, gar nicht weiter interessieren."
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/alles-liebe-hannah-blank-philip-dobrass-2",
+   "id": "fbbf98d9fa4e",
+   "desc": "Romy und Julian stehen kurz vor ihrer Hölzernen Hochzeit: Fünf Jahre Ehe – und so viel Leben übrig! Sex war gestern, Romantik vorgestern, eine Balkonszene gibt es nur, wenn er wieder vergessen hat, die Geranien zu gießen. Was soll jetzt noch kommen? Stress, natürlich."
   },
   {
    "d": "2026-12-30",
@@ -4507,15 +4252,16 @@
   {
    "d": "2026-12-30",
    "t": "19:30",
-   "title": "Alles Liebe - Hannah Blank & Philip Dobraß",
-   "venue": "academixer",
+   "title": "Arsen und Spitzenhäubchen",
+   "venue": "Schauspiel Leipzig",
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
+   "price": "16,00–35,00 €",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/alles-liebe-hannah-blank-philip-dobrass-2",
-   "id": "fbbf98d9fa4e",
-   "desc": "Romy und Julian stehen kurz vor ihrer Hölzernen Hochzeit: Fünf Jahre Ehe – und so viel Leben übrig! Sex war gestern, Romantik vorgestern, eine Balkonszene gibt es nur, wenn er wieder vergessen hat, die Geranien zu gießen. Was soll jetzt noch kommen? Stress, natürlich."
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/arsen-und-spitzenhaeubchen",
+   "id": "7c7cbd573cf5",
+   "desc": "Arsen und Spitzenhäubchen von Joseph Kesselring Regie: Tina Lanik Im Haus der Schwestern Abby und Martha ist die Welt in Ordnung — wie in guten alten Zeiten. Unangenehm nur, dass ihr Neffe Mortimer plötzlich so einen Aufstand macht, als er in der Truhe im Wohnzimmer eine fast noch warme Leiche findet. Schließlich ist das doch Privatangelegenheit und muss auch die Polizisten, die zum Tee eingeladen sind, gar nicht weiter interessieren."
   },
   {
    "d": "2026-12-30",
@@ -4559,19 +4305,6 @@
   {
    "d": "2026-12-30",
    "t": "20:00",
-   "title": "Harakiri To Go - Sabine Kühne-Londa, Bernd Herold, Sven Reese, Hartmut Schwarze",
-   "venue": "Leipziger Pfeffermühle",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/harakiri-to-go-sabine-kuehne-londa-bernd-herold-sven-reese-hartmut-schwarze-19",
-   "id": "c574dcf99eb3",
-   "desc": "Wir sitzen in Haft. In Lachhaft. Die Welt hält sich den Bauch vor Lachen - Deutschland macht mal wieder Spaß. Wir sind der Vorreiter auf dem Schlachtross. Der Staat geht voran, aber der Bürger kommt nicht mehr mit. Jeder hat eine Meinung, aber keine Ahnung. Wir lassen uns jede Menge einfallen – auch unsere Brücken. Früher wurde die Bahn geschätzt, heute schätzt man die Fahrzeiten. E-Mail, E-Auto, E-Goisten. Wir machen weiter, als ob es kein Morgen gäbe."
-  },
-  {
-   "d": "2026-12-30",
-   "t": "20:00",
    "title": "Punch Cats - Comedy Show",
    "venue": "Phat Cat Comedy Club",
    "city": "Leipzig",
@@ -4599,6 +4332,18 @@
   {
    "d": "2026-12-30",
    "t": "20:00",
+   "title": "PETTICOAT - Das Rockabilly-Varieté",
+   "venue": "Krystallpalast Varieté",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/petticoat-das-rockabilly-variete-63",
+   "id": "732e72b16a90"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "20:00",
    "title": "Ich habe eine Ahnung vom Ende",
    "venue": "Schaubühne Lindenfels",
    "city": "Leipzig",
@@ -4613,14 +4358,15 @@
   {
    "d": "2026-12-30",
    "t": "20:00",
-   "title": "PETTICOAT - Das Rockabilly-Varieté",
-   "venue": "Krystallpalast Varieté",
+   "title": "Harakiri To Go - Sabine Kühne-Londa, Bernd Herold, Sven Reese, Hartmut Schwarze",
+   "venue": "Leipziger Pfeffermühle",
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/petticoat-das-rockabilly-variete-63",
-   "id": "732e72b16a90"
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/harakiri-to-go-sabine-kuehne-londa-bernd-herold-sven-reese-hartmut-schwarze-19",
+   "id": "c574dcf99eb3",
+   "desc": "Wir sitzen in Haft. In Lachhaft. Die Welt hält sich den Bauch vor Lachen - Deutschland macht mal wieder Spaß. Wir sind der Vorreiter auf dem Schlachtross. Der Staat geht voran, aber der Bürger kommt nicht mehr mit. Jeder hat eine Meinung, aber keine Ahnung. Wir lassen uns jede Menge einfallen – auch unsere Brücken. Früher wurde die Bahn geschätzt, heute schätzt man die Fahrzeiten. E-Mail, E-Auto, E-Goisten. Wir machen weiter, als ob es kein Morgen gäbe."
   },
   {
    "d": "2026-12-30",
@@ -4644,8 +4390,8 @@
    "km": 0,
    "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/running-city-tours-f40f98defaea09de3db0583aa23eccab",
-   "id": "4f2439ad37c0",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/running-city-tours-1919cd65fe8d0f7cda67669b3680289f",
+   "id": "8974dfcc5ee9",
    "desc": "Sightrunning at its best mit vielen lokalen Eindrücken. Wir freuen uns auf dich! Unsere Lauftouren sind ganz auf dich zugeschnitten. Du entscheidest wie schnell wir laufen, wen du mit auf die Lauftour nehmen möchtest über die Routenlänge zwischen 6 und 12 Kilometern wo und wann wir halten für Fotos oder für eine kurze Pause. Dauer: 60 – 120 Minuten (je nach Tempo, Routenlänge, Pausengestaltung)."
   },
   {
@@ -4690,6 +4436,32 @@
   {
    "d": "2026-12-31",
    "t": "11:00",
+   "title": "Der Klassiker – die Innenstadt kulinarisch erleben",
+   "venue": "Leipzig Food Tours",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-klassiker-die-innenstadt-kulinarisch-erleben-20261231-3",
+   "id": "a4830af892bd",
+   "desc": "Diese kulinarische Stadtführung ist ideal für alle, die Leipzig kennen und lieben lernen möchten: Eine Prise Kultur, Kaffeeduft einatmen, eine raffinierte Kleinigkeit auf dem Teller genießen und dabei der allgegenwärtigen Straßenmusik lauschen – in der Leipziger Innenstadt kommt alles zusammen. Fixpunkte im vielfältigen Angebot? Natürlich die Thomas- und Nikolaikirche und der mit wunderschönen Fassaden umschmeichelte Marktplatz."
+  },
+  {
+   "d": "2026-12-31",
+   "t": "11:00",
+   "title": "Rundgang Geschichten und Geschichte",
+   "venue": "Leipzig Erleben",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261231-7",
+   "id": "99787085a100",
+   "desc": "Die Route des beliebten Rundganges führt entlang der wichtigsten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charmanten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist er nicht nur informativ, sondern auch eine Reise in die Welt der Leipziger Eigenheiten."
+  },
+  {
+   "d": "2026-12-31",
+   "t": "11:00",
    "title": "Der Passagen-Rundgang in der Altstadt",
    "venue": "Leipzig Details",
    "city": "Leipzig",
@@ -4703,19 +4475,6 @@
   {
    "d": "2026-12-31",
    "t": "11:00",
-   "title": "Rundgang Geschichten und Geschichte",
-   "venue": "Leipzig Erleben",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/rundgang-geschichten-und-geschichte-20261231-8",
-   "id": "467f738b2647",
-   "desc": "Die Route des beliebten Rundganges führt entlang der wichtigsten Sehenswürdigkeiten der Leipziger Altstadt und überrascht mit charmanten Anekdoten sowie spannenden Legenden aus der Stadtgeschichte. So ist er nicht nur informativ, sondern auch eine Reise in die Welt der Leipziger Eigenheiten."
-  },
-  {
-   "d": "2026-12-31",
-   "t": "11:00",
    "title": "Offene Kreativwerkstatt",
    "venue": "The Emotionfactory",
    "city": "Leipzig",
@@ -4725,19 +4484,6 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/offene-kreativwerkstatt-11",
    "id": "d4394e33735f",
    "desc": "Kreativ-WorkshopTauche ein in die Welt des kreativen Selbermachens und gestalte Dein eigenes Unikat aus Glas, Porzellan oder Raysin. In 2,5 Stunden wählst Du aus verschiedenen Rohlingen und bemalst Dein Lieblingsstück. Freue Dich auf eine kreative Zeit voller Inspiration und persönlicher Gestaltung."
-  },
-  {
-   "d": "2026-12-31",
-   "t": "11:00",
-   "title": "Der Klassiker – die Innenstadt kulinarisch erleben",
-   "venue": "Leipzig Food Tours",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-klassiker-die-innenstadt-kulinarisch-erleben-20261231-3",
-   "id": "a4830af892bd",
-   "desc": "Diese kulinarische Stadtführung ist ideal für alle, die Leipzig kennen und lieben lernen möchten: Eine Prise Kultur, Kaffeeduft einatmen, eine raffinierte Kleinigkeit auf dem Teller genießen und dabei der allgegenwärtigen Straßenmusik lauschen – in der Leipziger Innenstadt kommt alles zusammen. Fixpunkte im vielfältigen Angebot? Natürlich die Thomas- und Nikolaikirche und der mit wunderschönen Fassaden umschmeichelte Marktplatz."
   },
   {
    "d": "2026-12-31",
@@ -4832,19 +4578,6 @@
   {
    "d": "2026-12-31",
    "t": "15:00",
-   "title": "da capo - D. Richter, B. Damrau, P. Percy, B. Korward, H. Schwarze",
-   "venue": "Leipziger Pfeffermühle",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/da-capo-d-richter-b-damrau-p-percy-b-korward-h-schwarze-9",
-   "id": "52c9a32811ea",
-   "desc": "da capo …Wiedersehen macht Freude. Besonders dort, wo sowieso Freude angesagt ist – im Kabarett. In der Pfeffermühle gibt es ein Wiedersehen der besonderen Art: unvergessene Klassiker aus älteren und gnadenlos gute Highlights aus aktuellen Programmen, bunt gemixt und mit Pfeffer serviert von Burkhard Damrau, Dieter Richter, Peter Percy, Bob Korward (dr.) & Hartmut Schwarze (p). Eine satirische Partie mit da capo – Effekt."
-  },
-  {
-   "d": "2026-12-31",
-   "t": "15:00",
    "title": "Plagwitz: Vom Westen in die Welt",
    "venue": "Leipzig Food Tours",
    "city": "Leipzig",
@@ -4854,6 +4587,19 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/plagwitz-vom-westen-in-die-welt-20261231-1",
    "id": "c756c1aba2db",
    "desc": "Der Leipziger Westen steht für den Aufbruch! Hier treffen historische Bauten auf moderne Architektur, Gewerbe auf Kunst und platzt das Leben aus allen Nähten. Kaum eine Ecke Leipzigs ist so spannend wie der Westen. So rasant sich derzeit der Stadtteils ändert, so gut erhalten ist noch das alte Erscheinungsbild des Stadtteils, der die ganze Welt beliefert hat. Werfen wir einen Blick auf den Wandel in Plagwitz."
+  },
+  {
+   "d": "2026-12-31",
+   "t": "15:00",
+   "title": "da capo - D. Richter, B. Damrau, P. Percy, B. Korward, H. Schwarze",
+   "venue": "Leipziger Pfeffermühle",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/da-capo-d-richter-b-damrau-p-percy-b-korward-h-schwarze-9",
+   "id": "52c9a32811ea",
+   "desc": "da capo …Wiedersehen macht Freude. Besonders dort, wo sowieso Freude angesagt ist – im Kabarett. In der Pfeffermühle gibt es ein Wiedersehen der besonderen Art: unvergessene Klassiker aus älteren und gnadenlos gute Highlights aus aktuellen Programmen, bunt gemixt und mit Pfeffer serviert von Burkhard Damrau, Dieter Richter, Peter Percy, Bob Korward (dr.) & Hartmut Schwarze (p). Eine satirische Partie mit da capo – Effekt."
   },
   {
    "d": "2026-12-31",
@@ -4935,15 +4681,15 @@
   {
    "d": "2026-12-31",
    "t": "17:00",
-   "title": "Philharmonie Leipzig - Silversterkonzert im Gewandhaus",
-   "venue": "Gewandhaus zu Leipzig",
+   "title": "Reise ins Herz der deutschen Justiz: Erleben Sie das Bundesverwaltungsgericht",
+   "venue": "Leipziger Stadtevents",
    "city": "Leipzig",
    "km": 0,
-   "cat": "Musik",
+   "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/philharmonie-leipzig-silversterkonzert-im-gewandhaus-1",
-   "id": "356627ba4049",
-   "desc": "Beethovens 9. Sinfonie, das Silvesterkonzert wird live im Gewandhaus-Radio unter www.gewandhausradio.de übertragen"
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/reise-ins-herz-der-deutschen-justiz-erleben-sie-das-bundesverwaltungsgericht-20261231-5",
+   "id": "9e7c4b2631fd",
+   "desc": "Es wahrt die Rechtseinheit in der Bundesrepublik Deutschland und ist damit ein Herzstück unserer Demokratie: das Bundesverwaltungsgericht. Die Tour ermöglicht eine spannende Reise mitten hinein in dieses Herz der deutschen Justiz. Entdecken Sie mit uns hautnah die deutsche Rechtsgeschichte in dem faszinierenden Gebäudekomplex. Das Bundesverwaltungsgericht ist das höchste Verwaltungsgericht Deutschlands."
   },
   {
    "d": "2026-12-31",
@@ -4960,19 +4706,6 @@
   {
    "d": "2026-12-31",
    "t": "17:00",
-   "title": "Reise ins Herz der deutschen Justiz: Erleben Sie das Bundesverwaltungsgericht",
-   "venue": "Leipziger Stadtevents",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/reise-ins-herz-der-deutschen-justiz-erleben-sie-das-bundesverwaltungsgericht-20261231-5",
-   "id": "9e7c4b2631fd",
-   "desc": "Es wahrt die Rechtseinheit in der Bundesrepublik Deutschland und ist damit ein Herzstück unserer Demokratie: das Bundesverwaltungsgericht. Die Tour ermöglicht eine spannende Reise mitten hinein in dieses Herz der deutschen Justiz. Entdecken Sie mit uns hautnah die deutsche Rechtsgeschichte in dem faszinierenden Gebäudekomplex. Das Bundesverwaltungsgericht ist das höchste Verwaltungsgericht Deutschlands."
-  },
-  {
-   "d": "2026-12-31",
-   "t": "17:00",
    "title": "Jahresausklang am Silvesterabend mit Band OSTLICHT",
    "venue": "Emmauskirche Sellerhausen",
    "city": "Leipzig",
@@ -4981,6 +4714,19 @@
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/jahresausklang-am-silvesterabend-mit-band-ostlicht",
    "id": "5148ba6b12d7"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "17:00",
+   "title": "Philharmonie Leipzig - Silversterkonzert im Gewandhaus",
+   "venue": "Gewandhaus zu Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Musik",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/philharmonie-leipzig-silversterkonzert-im-gewandhaus-1",
+   "id": "356627ba4049",
+   "desc": "Beethovens 9. Sinfonie, das Silvesterkonzert wird live im Gewandhaus-Radio unter www.gewandhausradio.de übertragen"
   },
   {
    "d": "2026-12-31",
@@ -5037,18 +4783,6 @@
   {
    "d": "2026-12-31",
    "t": "18:30",
-   "title": "Silvesterkonzert „… mit frischem Wind ins neue Jahr“ - HALF and HALF Quartett",
-   "venue": "St. Laurentiuskirche Markranstädt",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvesterkonzert-mit-frischem-wind-ins-neue-jahr-half-and-half-quartett",
-   "id": "57c2f29ecef0"
-  },
-  {
-   "d": "2026-12-31",
-   "t": "18:30",
    "title": "Silvester am See 2026 – MS Frieda",
    "venue": "amSee Leipzig (MS Frieda)",
    "city": "Leipzig",
@@ -5074,6 +4808,31 @@
   },
   {
    "d": "2026-12-31",
+   "t": "18:30",
+   "title": "Silvesterkonzert „… mit frischem Wind ins neue Jahr“ - HALF and HALF Quartett",
+   "venue": "St. Laurentiuskirche Markranstädt",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvesterkonzert-mit-frischem-wind-ins-neue-jahr-half-and-half-quartett",
+   "id": "57c2f29ecef0"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "18:30",
+   "title": "Improtheater Kurs Leipzig Connewitz | Donnerstags 18:30 Uhr",
+   "venue": "raum hoch drei",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "price": "Solidarisch",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/improtheater-kurs-leipzig-connewitz-donnerstags-1830-uhr-12/",
+   "id": "16f2addad9ee"
+  },
+  {
+   "d": "2026-12-31",
    "t": "19:00",
    "title": "Silvestertanz im Naumanns",
    "venue": "Naumanns Gaststube",
@@ -5084,6 +4843,19 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvestertanz-im-naumanns",
    "id": "197faaf52d92",
    "desc": "Feiern Sie den Jahreswechsel stilvoll im Naumanns am Felsenkeller Leipzig und erleben Sie eine unvergessliche Silvesternacht auf zwei Etagen im historischen Ensemble des Felsenkellers. Freuen Sie sich auf gutes Essen, Getränke und eine große Silvesterparty mit Musik von den 70ern bis heute. Buffet & Getränke Starten Sie den Silvesterabend mit unserem reichhaltigen Silvesterbuffet aus der Küche der Naumanns Gaststube."
+  },
+  {
+   "d": "2026-12-31",
+   "t": "19:00",
+   "title": "Silvester im Haus Leipzig",
+   "venue": "Haus Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvester-im-haus-leipzig",
+   "id": "f12072bfe10e",
+   "desc": "Leipzig tanzt ins neue Jahr Die Silvester-Nacht verspricht auch in diesem Jahr wieder zu einem magischen Abend zu werden. Freuen Sie sich auf eine ausgelassene Silvester-Party im Haus Leipzig. Freuen Sie sich auf: • Live-Musik der Band Cosmic Light • Dance-Sounds von DJ Dundee (UEFA EURO DJ 2024) • Moderation und Entertainment von Marcus Bräuer • ein breitgefächertes Buffet • ein Inklusiv-Getränkepaket bis 1:00 Uhr* • ein festlisches Ambiente mit stimmungsvoller Dekoration • …"
   },
   {
    "d": "2026-12-31",
@@ -5115,15 +4887,15 @@
   {
    "d": "2026-12-31",
    "t": "19:00",
-   "title": "Silvester im Haus Leipzig",
-   "venue": "Haus Leipzig",
+   "title": "Improtheater Kurs Leipzig Zentrum | Donnerstags 19:00 Uhr",
+   "venue": "Lortzingstraße 15",
    "city": "Leipzig",
    "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvester-im-haus-leipzig",
-   "id": "f12072bfe10e",
-   "desc": "Leipzig tanzt ins neue Jahr Die Silvester-Nacht verspricht auch in diesem Jahr wieder zu einem magischen Abend zu werden. Freuen Sie sich auf eine ausgelassene Silvester-Party im Haus Leipzig. Freuen Sie sich auf: • Live-Musik der Band Cosmic Light • Dance-Sounds von DJ Dundee (UEFA EURO DJ 2024) • Moderation und Entertainment von Marcus Bräuer • ein breitgefächertes Buffet • ein Inklusiv-Getränkepaket bis 1:00 Uhr* • ein festlisches Ambiente mit stimmungsvoller Dekoration • …"
+   "cat": "Bühne",
+   "price": "Solidarisch",
+   "src": "rausgegangen",
+   "url": "https://rausgegangen.de/events/improtheater-kurs-leipzig-zentrum-donnerstags-1900-uhr-42/",
+   "id": "3d759279ef7d"
   },
   {
    "d": "2026-12-31",
@@ -5181,19 +4953,6 @@
   {
    "d": "2026-12-31",
    "t": "20:00",
-   "title": "Silvesterkonzert „Sternensuche“",
-   "venue": "Kirche Baalsdorf",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvesterkonzert-sternensuche",
-   "id": "07906a9c9cd9",
-   "desc": "Sternensuche – Programm zum Dreikönigsfest Das Programm erinnert an die biblischen Sternsucher und ihre Ankunft an der Weihnachtskrippe. Ausgehend von den Inhalten alter Weihnachts- und Wintermusik der britischen Inseln werden die Besucher:innen eingeladen, der Suche nach dem Stern zu folgen. In abwechslungsreicher Vokal- und Instrumentalmusik geht das Konzert der Frage nach, was im Leben wirklich wichtig ist."
-  },
-  {
-   "d": "2026-12-31",
-   "t": "20:00",
    "title": "Silvester-Musical-Gala im Riverboat",
    "venue": "Kulturhafen Riverboat",
    "city": "Leipzig",
@@ -5203,6 +4962,19 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvester-musical-gala-im-riverboat",
    "id": "6b0541e09a39",
    "desc": "Musicalzauber am Silvester-Abend Das beliebte Veranstaltungsformat kommt erneut auf die Bühne: Verena Everding und Uwe Oberthür entführen Sie weit weg vom Trubel der lauten Großstadt auf eine faszinierende Zeitreise durch die Welt der Musicals. Lehnen Sie sich entspannt zurück und genießen Sie einen stimmungsvollen Abend voller musikalischer Highlights."
+  },
+  {
+   "d": "2026-12-31",
+   "t": "20:00",
+   "title": "Silvesterkonzert „Sternensuche“",
+   "venue": "Kirche Baalsdorf",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvesterkonzert-sternensuche",
+   "id": "07906a9c9cd9",
+   "desc": "Sternensuche – Programm zum Dreikönigsfest Das Programm erinnert an die biblischen Sternsucher und ihre Ankunft an der Weihnachtskrippe. Ausgehend von den Inhalten alter Weihnachts- und Wintermusik der britischen Inseln werden die Besucher:innen eingeladen, der Suche nach dem Stern zu folgen. In abwechslungsreicher Vokal- und Instrumentalmusik geht das Konzert der Frage nach, was im Leben wirklich wichtig ist."
   },
   {
    "d": "2026-12-31",
@@ -5220,18 +4992,6 @@
   {
    "d": "2026-12-31",
    "t": "20:00",
-   "title": "Silvesterkonzert - Musik zum Jahresausklang",
-   "venue": "St.-Moritz-Kirche",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvesterkonzert-musik-zum-jahresausklang",
-   "id": "6aa987c06f62"
-  },
-  {
-   "d": "2026-12-31",
-   "t": "20:00",
    "title": "Silvesterparty",
    "venue": "Villa Rosental",
    "city": "Leipzig",
@@ -5240,6 +5000,18 @@
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvesterparty",
    "id": "d5df88a520a7"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "20:00",
+   "title": "Silvesterkonzert - Musik zum Jahresausklang",
+   "venue": "St.-Moritz-Kirche",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvesterkonzert-musik-zum-jahresausklang",
+   "id": "6aa987c06f62"
   },
   {
    "d": "2026-12-31",
@@ -5257,28 +5029,28 @@
   {
    "d": "2026-12-31",
    "t": "20:30",
-   "title": "Gruseltour Leipzig",
-   "venue": "Augustusplatz",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gruseltour-leipzig-8b7df48543a2a761aeb0d5d86579762c",
-   "id": "2bbfc243116e",
-   "desc": "Erlebe eine außergewöhnliche und besondere Stadtführung in Leipzig bei Nacht! Wenn du dich traust, dann lass dich von uns in eine Welt voller gruseliger Legenden, unheimlicher Geheimnisse aus der Vergangenheit und Furcht einflößender Begebenheiten entführen! Erfahre unter anderem, warum Leipzig ein begehrtes Ziel für Geistergläubige war, emsige Totengräber Menschen bei lebendigen Leibe begraben haben und Leipziger Angst vor Vampiren hatten."
-  },
-  {
-   "d": "2026-12-31",
-   "t": "20:30",
    "title": "Running City Tours",
    "venue": "S-Punkt Markt Leipzig",
    "city": "Leipzig",
    "km": 0,
    "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/running-city-tours-98248821fb6c0a1d098f0547620ade4f",
-   "id": "740b3bff6f45",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/running-city-tours-54eb402e72723d290ecf12cc825942f0",
+   "id": "4f7a6f1220b9",
    "desc": "Sightrunning at its best mit vielen lokalen Eindrücken. Wir freuen uns auf dich! Unsere Lauftouren sind ganz auf dich zugeschnitten. Du entscheidest wie schnell wir laufen, wen du mit auf die Lauftour nehmen möchtest über die Routenlänge zwischen 6 und 12 Kilometern wo und wann wir halten für Fotos oder für eine kurze Pause. Dauer: 60 – 120 Minuten (je nach Tempo, Routenlänge, Pausengestaltung)."
+  },
+  {
+   "d": "2026-12-31",
+   "t": "20:30",
+   "title": "Gruseltour Leipzig",
+   "venue": "Augustusplatz",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gruseltour-leipzig-f7810a8b08a229bc6856e2c8de78ab36",
+   "id": "e41e7e658da8",
+   "desc": "Erlebe eine außergewöhnliche und besondere Stadtführung in Leipzig bei Nacht! Wenn du dich traust, dann lass dich von uns in eine Welt voller gruseliger Legenden, unheimlicher Geheimnisse aus der Vergangenheit und Furcht einflößender Begebenheiten entführen! Erfahre unter anderem, warum Leipzig ein begehrtes Ziel für Geistergläubige war, emsige Totengräber Menschen bei lebendigen Leibe begraben haben und Leipziger Angst vor Vampiren hatten."
   },
   {
    "d": "2026-12-31",
@@ -5292,6 +5064,18 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/was-frauen-wirklich-wollen-59/",
    "id": "384042f43e56"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "21:00",
+   "title": "Silvesterkonzert",
+   "venue": "Nikolaikirche",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvesterkonzert",
+   "id": "5c8f1fac5ed7"
   },
   {
    "d": "2026-12-31",
@@ -5318,18 +5102,6 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/swinging-horns-silvester-2026",
    "id": "2b79c0165ed8",
    "desc": "Die legendäre Silvesternacht im Horns Erben: Wie in jedem Jahr verwandelt sich die kuschelige Location an diesem Abend in einen Tanzpalast im Stil der Goldenen Zwanziger Bands SMILE Swinging New Year: „Smile“ lädt zum Silvestertanz im Horns Erben Leipzig Das goldene Zeitalter des Jazz erwacht im Horns Erben Leipzig zum Leben."
-  },
-  {
-   "d": "2026-12-31",
-   "t": "21:00",
-   "title": "Silvesterkonzert",
-   "venue": "Nikolaikirche",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvesterkonzert",
-   "id": "5c8f1fac5ed7"
   },
   {
    "d": "2026-12-31",
@@ -5373,19 +5145,6 @@
   {
    "d": "2026-12-31",
    "t": "22:00",
-   "title": "Die Moritzbastei Silvesterparty",
-   "venue": "Moritzbastei",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-moritzbastei-silvesterparty",
-   "id": "e91df1403f44",
-   "desc": "2026 macht die Tür zu – aber nicht ohne ein ordentliches Abschiedsfest! Der coolste Partykeller der Stadt steht bereit und serviert euch einen feinen Musikmix, mit dem wir gemeinsam ins neue Jahr starten. Auf drei Floors gibt’s alles, was das Tanzherz begehrt: von echten Klassikern über die besten Banger bis zu 80s und 90s – hier bleibt garantiert niemand still stehen."
-  },
-  {
-   "d": "2026-12-31",
-   "t": "22:00",
    "title": "Silvester - Orgelkonzert im Kezenschein",
    "venue": "Taborkirche",
    "city": "Leipzig",
@@ -5407,6 +5166,19 @@
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/silvester-xxl-5-party-in-the-mix",
    "id": "404b9c50c13d"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "22:00",
+   "title": "Die Moritzbastei Silvesterparty",
+   "venue": "Moritzbastei",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-moritzbastei-silvesterparty",
+   "id": "e91df1403f44",
+   "desc": "2026 macht die Tür zu – aber nicht ohne ein ordentliches Abschiedsfest! Der coolste Partykeller der Stadt steht bereit und serviert euch einen feinen Musikmix, mit dem wir gemeinsam ins neue Jahr starten. Auf drei Floors gibt’s alles, was das Tanzherz begehrt: von echten Klassikern über die besten Banger bis zu 80s und 90s – hier bleibt garantiert niemand still stehen."
   },
   {
    "d": "2026-12-31",
@@ -5450,6 +5222,19 @@
   {
    "d": "2027-01-01",
    "t": "14:00",
+   "title": "Stadtspaziergang Leipzig",
+   "venue": "Leipzig Erleben",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/stadtspaziergang-leipzig-20270101",
+   "id": "2ab4f1786e99",
+   "desc": "Leipzig erleben – Vielfalt, Geschichte & sächsische Lebensart Leipzig zählt zu den dynamischsten Städten Europas und begeistert Besucher mit einer einzigartigen Mischung aus Kultur, Geschichte und Lebensfreude."
+  },
+  {
+   "d": "2027-01-01",
+   "t": "14:00",
    "title": "Altstadtrundgang",
    "venue": "Leipzig Details",
    "city": "Leipzig",
@@ -5459,31 +5244,6 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/altstadtrundgang-20270101-4",
    "id": "e27f69dd24cb",
    "desc": "Entdecken Sie mit uns die wechselvolle Geschichte und spannende Gegenwart Leipzigs. Wir gehen durch die Messehäuser und Passagen, erzählen von der Kaffeehaustradition und Musikgeschichte der jahrhundertealten Bürgerstadt. Auf dem Rundgang zeigen wir Ihnen die Mädler-Passage mit Auerbachs Keller, die 1989 berühmt gewordene Nikolaikirche, den Universitätsneubau und vieles mehr."
-  },
-  {
-   "d": "2027-01-01",
-   "t": "14:00",
-   "title": "Stadtspaziergang Leipzig",
-   "venue": "Leipzig Erleben",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Ausstellung",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/stadtspaziergang-leipzig-20270101-1",
-   "id": "f4dc6f99bc3d",
-   "desc": "Leipzig erleben – Vielfalt, Geschichte & sächsische Lebensart Leipzig zählt zu den dynamischsten Städten Europas und begeistert Besucher mit einer einzigartigen Mischung aus Kultur, Geschichte und Lebensfreude."
-  },
-  {
-   "d": "2027-01-01",
-   "t": "17:00",
-   "title": "J.S. Bach: Weihnachtsoratorium (Kantaten IV-VI)",
-   "venue": "Thomaskirche",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Musik",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/js-bach-weihnachtsoratorium-kantaten-iv-vi",
-   "id": "434d2d8445b4"
   },
   {
    "d": "2027-01-01",
@@ -5500,6 +5260,18 @@
   },
   {
    "d": "2027-01-01",
+   "t": "17:00",
+   "title": "J.S. Bach: Weihnachtsoratorium (Kantaten IV-VI)",
+   "venue": "Thomaskirche",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Musik",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/js-bach-weihnachtsoratorium-kantaten-iv-vi",
+   "id": "434d2d8445b4"
+  },
+  {
+   "d": "2027-01-01",
    "t": "19:00",
    "title": "Nachtwächter-Rundgang Leipzig",
    "venue": "Leipzig Erleben",
@@ -5507,8 +5279,8 @@
    "km": 0,
    "cat": "Fest",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/nachtwaechter-rundgang-leipzig-20270101-1",
-   "id": "07ccebf82592",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/nachtwaechter-rundgang-leipzig-20270101",
+   "id": "b9e90e0c324e",
    "desc": "Still ist die Stadt – doch ihre Geschichten sind wach, so das Motto des Nachtwächters in Leipzig. „Eh das elektrische Licht die Dunkelheit vertreibt, will ich euch erzählen, wie’s einst war in Leipzigs finstren Gassen. Seit Jahrhunderten wacht meine Familie über Leipzigs Nächte – nun ist’s an mir, von alten Zeiten zu berichten.“ Wenn diese Worte in der abendlichen Dämmerung des Barthels Hofs erklingen, beginnt eine ganz besondere Reise durch das historische Leipzig."
   },
   {
@@ -5566,15 +5338,15 @@
   {
    "d": "2027-01-02",
    "t": "10:00",
-   "title": "Anouk - Das Kindermusical",
-   "venue": "Historischer Spiegelpalast",
+   "title": "„Die Partei hat immer recht“. Die SED im Alltag der DDR",
+   "venue": "Bundesarchiv – Stasi-Unterlagen-Archiv Leipzig",
    "city": "Leipzig",
    "km": 0,
-   "cat": "Bühne",
+   "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/anouk-das-kindermusical-17",
-   "id": "b178b3e58f9b",
-   "desc": "Entdecken Sie mit ANOUK das neue und mit Spannung erwartete Kindermusical für die ganze Familie. Basierend auf den beliebten Kinderbüchern von Hendrikje Balsmeyer und Peter Maffay entsteht derzeit eine beeindruckende Inszenierung für Kinder ab vier Jahren. Anouk ist ein liebenswertes und hilfsbereites Mädchen."
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-partei-hat-immer-recht-die-sed-im-alltag-der-ddr-2",
+   "id": "fcf525de8d74",
+   "desc": "Die von der Bundestiftung Aufarbeitung herausgegebene Ausstellung entstand anlässlich des 80. Jahrestages der Zwangsvereinigung von SPD und KPD im April 1946, ihr Autor ist der Historiker Stefan Wolle"
   },
   {
    "d": "2027-01-02",
@@ -5592,15 +5364,15 @@
   {
    "d": "2027-01-02",
    "t": "10:00",
-   "title": "„Die Partei hat immer recht“. Die SED im Alltag der DDR",
-   "venue": "Bundesarchiv – Stasi-Unterlagen-Archiv Leipzig",
+   "title": "Anouk - Das Kindermusical",
+   "venue": "Historischer Spiegelpalast",
    "city": "Leipzig",
    "km": 0,
-   "cat": "Ausstellung",
+   "cat": "Bühne",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-partei-hat-immer-recht-die-sed-im-alltag-der-ddr-2",
-   "id": "fcf525de8d74",
-   "desc": "Die von der Bundestiftung Aufarbeitung herausgegebene Ausstellung entstand anlässlich des 80. Jahrestages der Zwangsvereinigung von SPD und KPD im April 1946, ihr Autor ist der Historiker Stefan Wolle"
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/anouk-das-kindermusical-17",
+   "id": "b178b3e58f9b",
+   "desc": "Entdecken Sie mit ANOUK das neue und mit Spannung erwartete Kindermusical für die ganze Familie. Basierend auf den beliebten Kinderbüchern von Hendrikje Balsmeyer und Peter Maffay entsteht derzeit eine beeindruckende Inszenierung für Kinder ab vier Jahren. Anouk ist ein liebenswertes und hilfsbereites Mädchen."
   },
   {
    "d": "2027-01-02",
@@ -5649,8 +5421,8 @@
    "km": 0,
    "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20270102-32",
-   "id": "a2d0dfe393c3"
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20270102-24",
+   "id": "9dd70da3dbba"
   },
   {
    "d": "2027-01-02",
@@ -5675,35 +5447,22 @@
    "km": 0,
    "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/turmfuehrung-thomaskirche-20270102-2",
-   "id": "bebbadf03db3",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/turmfuehrung-thomaskirche-20270102-1",
+   "id": "94f17c399b62",
    "desc": "Leipzig aus 50 Metern Höhe erleben! Erleben Sie Leipzig aus einer völlig neuen Perspektive! Steigen Sie die 232 Stufen des Turms der Thomaskirche hinauf und genießen Sie in 50 Metern Höhe einen fantastischen Rundumblick über die Stadt. Doch nicht nur das atemberaubende Panorama macht die Turmführung einzigartig – schon der Aufstieg hält viele spannende Entdeckungen bereit."
   },
   {
    "d": "2027-01-02",
    "t": "14:00",
-   "title": "Auf den Spuren der Friedlichen Revolution",
-   "venue": "Museum in der \"Runden Ecke\"",
+   "title": "Stadtspaziergang Leipzig",
+   "venue": "Leipzig Erleben",
    "city": "Leipzig",
    "km": 0,
    "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/auf-den-spuren-der-friedlichen-revolution-20270102",
-   "id": "d9206ca94e00",
-   "desc": "Stadtrundgang, Treff: Hauptportal Nikolaikirche"
-  },
-  {
-   "d": "2027-01-02",
-   "t": "14:00",
-   "title": "Altstadtrundgang",
-   "venue": "Leipzig Details",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/altstadtrundgang-20270102-5",
-   "id": "d1c50c2a3e76",
-   "desc": "Entdecken Sie mit uns die wechselvolle Geschichte und spannende Gegenwart Leipzigs. Wir gehen durch die Messehäuser und Passagen, erzählen von der Kaffeehaustradition und Musikgeschichte der jahrhundertealten Bürgerstadt. Auf dem Rundgang zeigen wir Ihnen die Mädler-Passage mit Auerbachs Keller, die 1989 berühmt gewordene Nikolaikirche, den Universitätsneubau und vieles mehr."
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/stadtspaziergang-leipzig-20270102-1",
+   "id": "65bed78f1365",
+   "desc": "Leipzig erleben – Vielfalt, Geschichte & sächsische Lebensart Leipzig zählt zu den dynamischsten Städten Europas und begeistert Besucher mit einer einzigartigen Mischung aus Kultur, Geschichte und Lebensfreude."
   },
   {
    "d": "2027-01-02",
@@ -5734,15 +5493,28 @@
   {
    "d": "2027-01-02",
    "t": "14:00",
-   "title": "Stadtspaziergang Leipzig",
-   "venue": "Leipzig Erleben",
+   "title": "Altstadtrundgang",
+   "venue": "Leipzig Details",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/altstadtrundgang-20270102-5",
+   "id": "d1c50c2a3e76",
+   "desc": "Entdecken Sie mit uns die wechselvolle Geschichte und spannende Gegenwart Leipzigs. Wir gehen durch die Messehäuser und Passagen, erzählen von der Kaffeehaustradition und Musikgeschichte der jahrhundertealten Bürgerstadt. Auf dem Rundgang zeigen wir Ihnen die Mädler-Passage mit Auerbachs Keller, die 1989 berühmt gewordene Nikolaikirche, den Universitätsneubau und vieles mehr."
+  },
+  {
+   "d": "2027-01-02",
+   "t": "14:00",
+   "title": "Auf den Spuren der Friedlichen Revolution",
+   "venue": "Museum in der \"Runden Ecke\"",
    "city": "Leipzig",
    "km": 0,
    "cat": "Ausstellung",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/stadtspaziergang-leipzig-20270102-2",
-   "id": "e9bbe4b2feff",
-   "desc": "Leipzig erleben – Vielfalt, Geschichte & sächsische Lebensart Leipzig zählt zu den dynamischsten Städten Europas und begeistert Besucher mit einer einzigartigen Mischung aus Kultur, Geschichte und Lebensfreude."
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/auf-den-spuren-der-friedlichen-revolution-20270102",
+   "id": "d9206ca94e00",
+   "desc": "Stadtrundgang, Treff: Hauptportal Nikolaikirche"
   },
   {
    "d": "2027-01-02",
@@ -5786,19 +5558,6 @@
   {
    "d": "2027-01-02",
    "t": "16:00",
-   "title": "Annekatrin Michler - Säggsisch fier de innerdeidsche Endwigglung",
-   "venue": "Kabarett SanftWut in der Mädler-Passage",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/annekatrin-michler-saeggsisch-fier-de-innerdeidsche-endwigglung-13",
-   "id": "62b1480deb7f",
-   "desc": "Sommertheater im Bürgercenter Colditz. Das Kabarett-Theater-Sanft Wut aus Leipzig präsentiert: Säggsisch und die innerdeidsche Entwigglung - Damit dr Dialoch nich abruppt Von und mit Annekatrin Michler - Die Ändertainerin®Gewinnerin des Kleinkunstpreises „Oelsnitzer Barhocker“. Erleben Sie ein einzigartiges Programm für Touristen und Sachsen."
-  },
-  {
-   "d": "2027-01-02",
-   "t": "16:00",
    "title": "Stasi intern",
    "venue": "Museum in der \"Runden Ecke\"",
    "city": "Leipzig",
@@ -5808,6 +5567,19 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/stasi-intern-20270102-1",
    "id": "061d079aacf6",
    "desc": "Führung durch die ehemalige Stasi-Zentrale"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "16:00",
+   "title": "Annekatrin Michler - Säggsisch fier de innerdeidsche Endwigglung",
+   "venue": "Kabarett SanftWut in der Mädler-Passage",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/annekatrin-michler-saeggsisch-fier-de-innerdeidsche-endwigglung-13",
+   "id": "62b1480deb7f",
+   "desc": "Sommertheater im Bürgercenter Colditz. Das Kabarett-Theater-Sanft Wut aus Leipzig präsentiert: Säggsisch und die innerdeidsche Entwigglung - Damit dr Dialoch nich abruppt Von und mit Annekatrin Michler - Die Ändertainerin®Gewinnerin des Kleinkunstpreises „Oelsnitzer Barhocker“. Erleben Sie ein einzigartiges Programm für Touristen und Sachsen."
   },
   {
    "d": "2027-01-02",
@@ -5889,6 +5661,19 @@
   {
    "d": "2027-01-02",
    "t": "18:30",
+   "title": "Der 60. Geburtstag, oder: Dinner für vier statt fünf",
+   "venue": "Mühlstraße 14 e.V.",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-60-geburtstag-oder-dinner-fuer-vier-statt-fuenf-20270102-6",
+   "id": "cba1ebc8c78b",
+   "desc": "Alle kennen ihren 90. Geburtstag, an dem der alte Butler die vier Gäste, die aus verständlichen Gründen nicht persönlich erscheinen können vertritt. Doch wie hat das eigentlich angefangen? Vor drei Jahren zeigten die Eumeniden, damals auch schon leicht ägyptologisch angehaucht, in Eric Jattkes Dinner for one: Wie alles begann Miss Sophies 20., 30. und 40. Geburtstag. Diesmal sehen Sie ein Dinner für vier statt fünf zu ihrem 60. Ehrentag."
+  },
+  {
+   "d": "2027-01-02",
+   "t": "18:30",
    "title": "Die Feuerzangenbowle",
    "venue": "Blauer Salon",
    "city": "Leipzig",
@@ -5901,16 +5686,28 @@
   },
   {
    "d": "2027-01-02",
-   "t": "18:30",
-   "title": "Der 60. Geburtstag, oder: Dinner für vier statt fünf",
-   "venue": "Mühlstraße 14 e.V.",
+   "t": "19:00",
+   "title": "My Fair Lady",
+   "venue": "Musikalische Komödie",
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-60-geburtstag-oder-dinner-fuer-vier-statt-fuenf-20270102-6",
-   "id": "cba1ebc8c78b",
-   "desc": "Alle kennen ihren 90. Geburtstag, an dem der alte Butler die vier Gäste, die aus verständlichen Gründen nicht persönlich erscheinen können vertritt. Doch wie hat das eigentlich angefangen? Vor drei Jahren zeigten die Eumeniden, damals auch schon leicht ägyptologisch angehaucht, in Eric Jattkes Dinner for one: Wie alles begann Miss Sophies 20., 30. und 40. Geburtstag. Diesmal sehen Sie ein Dinner für vier statt fünf zu ihrem 60. Ehrentag."
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/my-fair-lady-2",
+   "id": "4fbea85045ad"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "19:00",
+   "title": "Nachtwächter-Rundgang Leipzig",
+   "venue": "Leipzig Erleben",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Fest",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/nachtwaechter-rundgang-leipzig-20270102-1",
+   "id": "e5bb634a7609",
+   "desc": "Still ist die Stadt – doch ihre Geschichten sind wach, so das Motto des Nachtwächters in Leipzig. „Eh das elektrische Licht die Dunkelheit vertreibt, will ich euch erzählen, wie’s einst war in Leipzigs finstren Gassen. Seit Jahrhunderten wacht meine Familie über Leipzigs Nächte – nun ist’s an mir, von alten Zeiten zu berichten.“ Wenn diese Worte in der abendlichen Dämmerung des Barthels Hofs erklingen, beginnt eine ganz besondere Reise durch das historische Leipzig."
   },
   {
    "d": "2027-01-02",
@@ -5940,31 +5737,6 @@
   {
    "d": "2027-01-02",
    "t": "19:00",
-   "title": "My Fair Lady",
-   "venue": "Musikalische Komödie",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/my-fair-lady-2",
-   "id": "4fbea85045ad"
-  },
-  {
-   "d": "2027-01-02",
-   "t": "19:00",
-   "title": "Nachtwächter-Rundgang Leipzig",
-   "venue": "Leipzig Erleben",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Fest",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/nachtwaechter-rundgang-leipzig-20270102-3",
-   "id": "27d411e27b9d",
-   "desc": "Still ist die Stadt – doch ihre Geschichten sind wach, so das Motto des Nachtwächters in Leipzig. „Eh das elektrische Licht die Dunkelheit vertreibt, will ich euch erzählen, wie’s einst war in Leipzigs finstren Gassen. Seit Jahrhunderten wacht meine Familie über Leipzigs Nächte – nun ist’s an mir, von alten Zeiten zu berichten.“ Wenn diese Worte in der abendlichen Dämmerung des Barthels Hofs erklingen, beginnt eine ganz besondere Reise durch das historische Leipzig."
-  },
-  {
-   "d": "2027-01-02",
-   "t": "19:00",
    "title": "Das Firmafest",
    "venue": "FRESSTheater",
    "city": "Chemnitz",
@@ -5974,19 +5746,6 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/das-firmafest-34/",
    "id": "a669852b3750"
-  },
-  {
-   "d": "2027-01-02",
-   "t": "19:30",
-   "title": "HAPPY NEW YEAR - Die große Musicalgala",
-   "venue": "Kammertheater",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/happy-new-year-die-grosse-musicalgala-20270102-1",
-   "id": "ab3bf732893f",
-   "desc": "Happy New Year – Die große Musicalgala Feiern Sie den Jahreswechsel mit einem unvergesslichen Abend voller Musik, Emotionen und großer Bühnenmomente! Bei unserer Silvester-Musicalgala erwartet Sie ein mitreißendes Best-of der beliebtesten Musicals – live, intensiv und voller Leidenschaft. Freuen Sie sich auf die größten Hits aus bekannten Klassikern und modernen Musical-Erfolgen – von gefühlvollen Balladen bis hin zu energiegeladenen Showstoppern."
   },
   {
    "d": "2027-01-02",
@@ -6003,16 +5762,16 @@
   },
   {
    "d": "2027-01-02",
-   "t": "20:00",
-   "title": "Urlaub vom Gehirn",
-   "venue": "Leipziger Pfeffermühle",
+   "t": "19:30",
+   "title": "HAPPY NEW YEAR - Die große Musicalgala",
+   "venue": "Kammertheater",
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/urlaub-vom-gehirn-18",
-   "id": "2c5a39864e1a",
-   "desc": "Grundsätzlich müssen wir davon ausgehen, dass man zum Denken auch ein Gehirn benötigt. Jedenfalls behauptet das die Wissenschaft. Rein physisch gesehen ist Denken ein Prozess, der abhängig von der Anzahl der Synapsen sein sollte. Je mehr Windungen das Gehirn hat, desto mehr Gehirnoberfläche passt in den Schädel und umso klüger müsste der Mensch sein."
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/happy-new-year-die-grosse-musicalgala-20270102-1",
+   "id": "ab3bf732893f",
+   "desc": "Happy New Year – Die große Musicalgala Feiern Sie den Jahreswechsel mit einem unvergesslichen Abend voller Musik, Emotionen und großer Bühnenmomente! Bei unserer Silvester-Musicalgala erwartet Sie ein mitreißendes Best-of der beliebtesten Musicals – live, intensiv und voller Leidenschaft. Freuen Sie sich auf die größten Hits aus bekannten Klassikern und modernen Musical-Erfolgen – von gefühlvollen Balladen bis hin zu energiegeladenen Showstoppern."
   },
   {
    "d": "2027-01-02",
@@ -6026,6 +5785,19 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/letzte-station-torgau-2",
    "id": "5dc9749ee597",
    "desc": "Letzte Station Torgau. Eine kalte Umarmung (UA) Dokumentartheaterprojekt von dura & kroesinger Regie: Regine Dura & Hans-Werner Kroesinger Der Geschlossene Jugendwerkhof Torgau war Gipfelpunkt eines Systems der Zwangserziehung in der DDR. Jugendliche, die in anderen Einrichtungen der Heimerziehung als „schwer erziehbar“ oder nicht anpassungsfähig auffielen, wurden in Torgau mit erschütternder Härte diszipliniert, meist mit lebenslangen Folgen."
+  },
+  {
+   "d": "2027-01-02",
+   "t": "20:00",
+   "title": "Urlaub vom Gehirn",
+   "venue": "Leipziger Pfeffermühle",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/urlaub-vom-gehirn-18",
+   "id": "2c5a39864e1a",
+   "desc": "Grundsätzlich müssen wir davon ausgehen, dass man zum Denken auch ein Gehirn benötigt. Jedenfalls behauptet das die Wissenschaft. Rein physisch gesehen ist Denken ein Prozess, der abhängig von der Anzahl der Synapsen sein sollte. Je mehr Windungen das Gehirn hat, desto mehr Gehirnoberfläche passt in den Schädel und umso klüger müsste der Mensch sein."
   },
   {
    "d": "2027-01-02",
@@ -6070,6 +5842,18 @@
   {
    "d": "2027-01-03",
    "t": "10:00",
+   "title": "Kiezflohmarkt",
+   "venue": "Westwerk",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Markt",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/kiezflohmarkt-20270103",
+   "id": "5835d61bddcd"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "10:00",
    "title": "Travestie-Brunch: HERR-lich genüsslich",
    "venue": "Blauer Salon",
    "city": "Leipzig",
@@ -6092,18 +5876,6 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/anouk-das-kindermusical-18",
    "id": "65713dcefc36",
    "desc": "Entdecken Sie mit ANOUK das neue und mit Spannung erwartete Kindermusical für die ganze Familie. Basierend auf den beliebten Kinderbüchern von Hendrikje Balsmeyer und Peter Maffay entsteht derzeit eine beeindruckende Inszenierung für Kinder ab vier Jahren. Anouk ist ein liebenswertes und hilfsbereites Mädchen."
-  },
-  {
-   "d": "2027-01-03",
-   "t": "10:00",
-   "title": "Kiezflohmarkt",
-   "venue": "Westwerk",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Markt",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/kiezflohmarkt-20270103",
-   "id": "5835d61bddcd"
   },
   {
    "d": "2027-01-03",
@@ -6144,6 +5916,18 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/fuehrung-durch-das-bundesverwaltungsgericht-leipzig-20270103-3",
    "id": "85ecc3628efa",
    "desc": "Gehen Sie auf eine architektonische und justizgeschichtliche Reise durch das Gebäude des ehemaligen Reichsgerichtes.1879 wurde das Reichsgericht als oberstes Gericht des Deutschen Reiches gegründet und dafür das repräsentative Gebäude gebaut. Außen und innen spiegelt es die Justiztradition wieder. Karl Liebknecht verteidigte sich hier gegen den Vorwurf des Hochverrates und 1933 fand der Reichstagsbrandprozess statt."
+  },
+  {
+   "d": "2027-01-03",
+   "t": "12:00",
+   "title": "Öffentliche Führung zum Panorama „Antarktis“",
+   "venue": "Panometer Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20270103-29",
+   "id": "ff6bb733b7de"
   },
   {
    "d": "2027-01-03",
@@ -6212,19 +5996,6 @@
   {
    "d": "2027-01-03",
    "t": "16:00",
-   "title": "König Ödipus - Armin Zarbock, Claudius Bruns",
-   "venue": "academixer",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/koenig-oedipus-armin-zarbock-claudius-bruns-1",
-   "id": "3baf996866c1",
-   "desc": "Vergiss alles, was du über antike Tragödien zu wissen glaubst: Bodo Wartke verwandelt den Klassiker von Sophokles in ein mitreißendes Bühnenfeuerwerk voller Tempo, Witz und Rhythmus! „König Ödipus“ – so hast du ihn noch nie erlebt: Ein epischer Thronkampf, düstere Prophezeiungen, Verrat, Liebe und Abgründe – erzählt als furioser Sprechgesang zwischen Hip-Hop, Theater und Comedy."
-  },
-  {
-   "d": "2027-01-03",
-   "t": "16:00",
    "title": "Roman Raschke - ICH MUSS HIER NICHTS!",
    "venue": "Kabarett SanftWut in der Mädler-Passage",
    "city": "Leipzig",
@@ -6234,6 +6005,19 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/roman-raschke-ich-muss-hier-nichts-34",
    "id": "7e5ab1eed7b7",
    "desc": "ROMAN RASCHKE wurde die Kunst buchstäblich in die Wiege gelegt. In einer Künstlerfamilie aufgewachsen, erhielt er durch seine Großmutter, eine Musikpädagogin, früh Klavierunterricht. Doch statt sich ausschließlich der Klassik zu widmen, entdeckte er schon bald seine Leidenschaft für Rock und Pop."
+  },
+  {
+   "d": "2027-01-03",
+   "t": "16:00",
+   "title": "König Ödipus - Armin Zarbock, Claudius Bruns",
+   "venue": "academixer",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/koenig-oedipus-armin-zarbock-claudius-bruns-1",
+   "id": "3baf996866c1",
+   "desc": "Vergiss alles, was du über antike Tragödien zu wissen glaubst: Bodo Wartke verwandelt den Klassiker von Sophokles in ein mitreißendes Bühnenfeuerwerk voller Tempo, Witz und Rhythmus! „König Ödipus“ – so hast du ihn noch nie erlebt: Ein epischer Thronkampf, düstere Prophezeiungen, Verrat, Liebe und Abgründe – erzählt als furioser Sprechgesang zwischen Hip-Hop, Theater und Comedy."
   },
   {
    "d": "2027-01-03",
@@ -6303,19 +6087,6 @@
   {
    "d": "2027-01-03",
    "t": "17:00",
-   "title": "Die drei kleinen Schweinchen",
-   "venue": "Theater der Jungen Welt",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-drei-kleinen-schweinchen-10",
-   "id": "3ec7e030b71a",
-   "desc": "Borste, Hauke und Locke sind drei kleine Schweinchen – ein Hausschwein, ein Wildschwein und ein Meerschwein (manche sagen, das wäre gar kein richtiges Schwein, aber egal). Gute Freunde sind die drei auf jeden Fall. Eigentlich. Doch gerade haben sie richtig Stress. Und eigentlich sollten sie den gar nicht miteinander haben. Auf ihrem Weg durch den Wald hat sie nämlich etwas Unbekanntes erschreckt, ihnen richtig Angst gemacht, dunkel, unheimlich und bedrohlich war das."
-  },
-  {
-   "d": "2027-01-03",
-   "t": "17:00",
    "title": "Eugen Onegin",
    "venue": "Oper Leipzig",
    "city": "Leipzig",
@@ -6328,15 +6099,16 @@
   },
   {
    "d": "2027-01-03",
-   "t": "18:00",
-   "title": "GANS GANZ ANDERS - Eisen, Dampf und roter Plüsch - Die extravagante Dinnershow",
-   "venue": "Historischer Spiegelpalast",
+   "t": "17:00",
+   "title": "Die drei kleinen Schweinchen",
+   "venue": "Theater der Jungen Welt",
    "city": "Leipzig",
    "km": 0,
    "cat": "Bühne",
    "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-dinnershow-30",
-   "id": "677696eaa178"
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-drei-kleinen-schweinchen-10",
+   "id": "3ec7e030b71a",
+   "desc": "Borste, Hauke und Locke sind drei kleine Schweinchen – ein Hausschwein, ein Wildschwein und ein Meerschwein (manche sagen, das wäre gar kein richtiges Schwein, aber egal). Gute Freunde sind die drei auf jeden Fall. Eigentlich. Doch gerade haben sie richtig Stress. Und eigentlich sollten sie den gar nicht miteinander haben. Auf ihrem Weg durch den Wald hat sie nämlich etwas Unbekanntes erschreckt, ihnen richtig Angst gemacht, dunkel, unheimlich und bedrohlich war das."
   },
   {
    "d": "2027-01-03",
@@ -6364,6 +6136,18 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-feuerzangenbowle-8",
    "id": "6e904d283a30",
    "desc": "3-stündige Erlebnisgastronomie und Schulspaß frei nach Heinz Rühmann mit Jost Naumann, Peter Schmidt und Alexander Martin und einem 4-Gänge-Menü. Diese Dinnershow ist ein Loblied auf die Schule, aber es ist möglich, daß die Schule es nicht merkt. „Das Gymnasium bleibt heute geschlossen!“ Dies gilt aber nicht für Sie, meine ehrenwerten Damen und Herren."
+  },
+  {
+   "d": "2027-01-03",
+   "t": "18:00",
+   "title": "GANS GANZ ANDERS - Eisen, Dampf und roter Plüsch - Die extravagante Dinnershow",
+   "venue": "Historischer Spiegelpalast",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gans-ganz-anders-eisen-dampf-und-roter-pluesch-die-extravagante-dinnershow-30",
+   "id": "677696eaa178"
   },
   {
    "d": "2027-01-03",
@@ -6421,19 +6205,6 @@
   {
    "d": "2027-01-03",
    "t": "20:00",
-   "title": "Ost (UA)",
-   "venue": "Schauspiel Leipzig",
-   "city": "Leipzig",
-   "km": 0,
-   "cat": "Bühne",
-   "src": "leipzig.de",
-   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/ost-ua-2",
-   "id": "98c3f4c6dee7",
-   "desc": "Auftragswerk des Schauspiel Leipzig OST (UA) von Wolfram Höll Regie: Thirza Bruncken OST — erst mal eine relationale Angabe. Östlich wovon? Und was soll uns das sagen über die Menschen, deren Leben dort stattfindet, damals und heute? Über einen Bogen von fast hundert Jahren porträtiert dieses Stück beispielhafte Schicksale der Kategorie OST. Verortet zwischen der Ukraine, Russland, Polen und den Gebieten der ehemaligen DDR erweist sich dieses Label als äußert wandelbar …."
-  },
-  {
-   "d": "2027-01-03",
-   "t": "20:00",
    "title": "Test Cats - Comedy Show",
    "venue": "Phat Cat Comedy Club",
    "city": "Leipzig",
@@ -6443,6 +6214,19 @@
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/test-cats-comedy-show-27",
    "id": "72a01fb3ca5b",
    "desc": "TEST CATS AM DIENSTAG Die perfekte Mischung aus Comedy und Bad-Vibe-Detox: 4 Comedians präsentieren je bis zu 15 Minuten ihr neues und bestes Material. Dazu das Rage-Cats-Special: Gäste schreiben ihren Alltagsfrust auf einen Zettel – Gemeinsam mit dem Publikum befreien wir dich von deinem Rage und dein schlechter Tag wird zur besten Pointe des Abends."
+  },
+  {
+   "d": "2027-01-03",
+   "t": "20:00",
+   "title": "Ost (UA)",
+   "venue": "Schauspiel Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/ost-ua-2",
+   "id": "98c3f4c6dee7",
+   "desc": "Auftragswerk des Schauspiel Leipzig OST (UA) von Wolfram Höll Regie: Thirza Bruncken OST — erst mal eine relationale Angabe. Östlich wovon? Und was soll uns das sagen über die Menschen, deren Leben dort stattfindet, damals und heute? Über einen Bogen von fast hundert Jahren porträtiert dieses Stück beispielhafte Schicksale der Kategorie OST. Verortet zwischen der Ukraine, Russland, Polen und den Gebieten der ehemaligen DDR erweist sich dieses Label als äußert wandelbar …."
   },
   {
    "d": "2027-01-03",
@@ -6485,6 +6269,31 @@
   },
   {
    "d": "2027-01-04",
+   "t": "12:00",
+   "title": "Öffentliche Führung zum Panorama „Antarktis“",
+   "venue": "Panometer Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffentliche-fuehrung-zum-panorama-antarktis-20270104-33",
+   "id": "aa5d3ab27243"
+  },
+  {
+   "d": "2027-01-04",
+   "t": "16:00",
+   "title": "Anouk - Das Kindermusical",
+   "venue": "Historischer Spiegelpalast",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/anouk-das-kindermusical-19",
+   "id": "09449ed644f6",
+   "desc": "Entdecken Sie mit ANOUK das neue und mit Spannung erwartete Kindermusical für die ganze Familie. Basierend auf den beliebten Kinderbüchern von Hendrikje Balsmeyer und Peter Maffay entsteht derzeit eine beeindruckende Inszenierung für Kinder ab vier Jahren. Anouk ist ein liebenswertes und hilfsbereites Mädchen."
+  },
+  {
+   "d": "2027-01-04",
    "t": "17:00",
    "title": "Leipziger Familienchor",
    "venue": "Stadtbibliothek",
@@ -6512,6 +6321,19 @@
   {
    "d": "2027-01-04",
    "t": "19:30",
+   "title": "Karli Comedy Open Mic Theater Sanftwut",
+   "venue": "Kabarett SanftWut in der Mädler-Passage",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/karli-comedy-open-mic-theater-sanftwut",
+   "id": "e3e3eff016f6",
+   "desc": "KARLI COMEDY OpenMic - hier entsteht Comedy! Hier erwarten euch immer 6–8 Comedians auf der Bühne, die euch zum Lachen bringen. Bei einem Open Mic testen erfahrene Comedians und Neulinge ihre Ideen und spielen ihr Material rund. Das funktioniert natürlich nur mit Publikum, denn eure Reaktionen entscheiden, ob ein Gag sitzt oder noch einmal überarbeitet werden muss. Dabei steht eines im Vordergrund: Spaß und gute Laune! :) Die Show ist spendenbasiert."
+  },
+  {
+   "d": "2027-01-04",
+   "t": "19:30",
    "title": "Karli Comedy - Open Mic | Stand Up Comedy Testbühne",
    "venue": "Kabarett-Theater Sanftwut",
    "city": "Leipzig",
@@ -6521,6 +6343,32 @@
    "src": "rausgegangen",
    "url": "https://rausgegangen.de/events/karli-comedy-open-mic-stand-up-comedy-testbuhne-961/",
    "id": "482cee99b483"
+  },
+  {
+   "d": "2027-01-04",
+   "t": "20:00",
+   "title": "ABBA Gold - The Concert Show",
+   "venue": "Gewandhaus zu Leipzig",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Bühne",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/abba-gold-the-concert-show",
+   "id": "99b7c46adac2",
+   "desc": "ABBA GOLD – The Concert Show geht auch 2025 auf ausgedehnte Gastspielreise in Deutschland, Europa und außerhalb des Kontinents. ABBA GOLD – The Concert Show führt den Zuschauer in eine Welt, in der die zeitlosen Hits einer der größten Bands aller Zeiten wieder lebendig werden. Diese Konzertshow ist eine hoch anspruchsvolle und deshalb hoch erfolgreiche Hommage an das Original – und ist doch auch so viel mehr."
+  },
+  {
+   "d": "2027-01-05",
+   "t": "09:00",
+   "title": "Leipzig im Winterzauber – Deine Weihnachtsschatzsuche",
+   "venue": "Kurt-Masur-Platz",
+   "city": "Leipzig",
+   "km": 0,
+   "cat": "Ausstellung",
+   "src": "leipzig.de",
+   "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipzig-im-winterzauber-deine-weihnachtsschatzsuche-21",
+   "id": "0ab4ddb628d2",
+   "desc": "Entdeckt Leipzig bei einer Weihnachtsschatzsuche. Löst Rätsel und erkundet gemeinsam die Stadt. 25 € pro Team für 1–4 Personen. Täglich flexibel von 09:00 bis 23:00 Uhr bis zum 12.01.2027 buchbar."
   },
   {
    "d": "2027-01-05",
@@ -8367,7 +8215,8 @@
    "src": "leipzig.de",
    "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-eistraum-1-1-1",
    "e": "2027-02-28",
-   "id": "d87164faf3ff"
+   "id": "d87164faf3ff",
+   "desc": "Eine bunte Welt von weißen Hütten und Pagoden, kleine Bars und überdachter Biergarten, Feuerschalen zum Aufwärmen, eine Eisstockbahn sowie ein Riesenrad laden Leipzigerinnen und Leipziger und die Gäste der Stadt zum Bummeln, Genießen und sportlichem Treiben ein. Das besondere Highlight ist die größte runde Eisbahn Deutschlands, die zum Eislaufen einlädt. Der Eintritt auf das Festgelände ist kostenfrei."
   },
   {
    "d": "2027-01-16",

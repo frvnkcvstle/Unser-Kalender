@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b3c0a68b5105@unsere-unternehmungen
-DTSTAMP:20261224T041710Z
+DTSTAMP:20261225T041901Z
 DTSTART;TZID=Europe/Berlin:20261225T190000
 DTEND;TZID=Europe/Berlin:20261225T210000
 SUMMARY:Christmas Get-Together
 LOCATION:Garage Ost\, Leipzig
-DESCRIPTION:Auf Spendenbasis\n\nhttps://rausgegangen.de/events/christmas-
- get-together-0/
+DESCRIPTION:Wir laden euch herzlich zum Christmas Get-Together ein. Wie l
+ etztes Jahr öffnen wir die Türen an Weihnachten und wollen einen gemüt
+ lichen Abend zu Gesellschaftsspielen\, Glühwein auf Spendenbasis und eur
+ er Lieblingsmusik verbringen.\n\nAuf Spendenbasis\n\nhttps://rausgegangen
+ .de/events/christmas-get-together-0/
 URL:https://rausgegangen.de/events/christmas-get-together-0/
 BEGIN:VALARM
 ACTION:DISPLAY

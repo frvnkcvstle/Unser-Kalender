@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fed7056e72c4@unsere-unternehmungen
-DTSTAMP:20261224T041710Z
+DTSTAMP:20261225T041901Z
 DTSTART;TZID=Europe/Berlin:20261225T140000
 DTEND;TZID=Europe/Berlin:20261225T160000
 SUMMARY:SOUTH AFRICA UND LEIPZIG -  Begegnungen im Experimentierfeld
 LOCATION:MÄDLER ART FORUM\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/south-africa-und-leipz
- ig-begegnungen-im-experimentierfeld-66/
+DESCRIPTION:Don’t forget to play! Oupa Sibekos Leitspruch wurde zu unse
+ rem Motto. Geschichte verstehen und Widersprüche erkennen wollen\, das U
+ nbequeme annehmen\, Mut zum Scheitern haben\, die Kraft von Fragmenten sc
+ hätzen\, Archive befragen\, unterschiedlich sein\, zusammen spinnen. Die
+ se Ausstellung entstand aus den Begegnungen zwischen südafrikanischen un
+ d Leipziger Künstler*innen auf unbekanntem Gebiet.\n\nfrei\n\nhttps://ra
+ usgegangen.de/events/south-africa-und-leipzig-begegnungen-im-experimentie
+ rfeld-66/
 URL:https://rausgegangen.de/events/south-africa-und-leipzig-begegnungen-i
  m-experimentierfeld-66/
 BEGIN:VALARM
