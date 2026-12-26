@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:10271f7dd447@unsere-unternehmungen
-DTSTAMP:20261225T041901Z
+DTSTAMP:20261226T041111Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Nachtflohmarkt Riesa / WT Arena
 LOCATION:Projektzentrum 2.0 (überdacht)\, Riesa
-DESCRIPTION:https://www.marktcom.de/veranstaltung/nachtflohmarkt-riesa-wt
- -arena-in-01587-riesa?term_id=1177787
+DESCRIPTION:Wir begrüßen Sie zu Sachsens bestem Nachtflohmarkt! Jedes M
+ al mit weit über 150 Händler und mehr als 3000 Besuchern. In der Tröde
+ lszene ist Riesa ist ein Muß. Regelmäßig strömen tausende Flohmarktfa
+ ns herbei\, ebenso regelmäßig ist die ganze Halle mit Händlern ausgebu
+ cht. Die WT Arena (ehemals Sachsenarena) ist die Topadresse in der Region
+  und durch Konzerthighlights und Sportevents bestens bekannt. Die exquisi
+ te Halle ist mit dem Auto befahrbar\, gut beheizt und beleuchtet.\n\nhttp
+ s://www.marktcom.de/veranstaltung/nachtflohmarkt-riesa-wt-arena-in-01587-
+ riesa?term_id=1177787
 URL:https://www.marktcom.de/veranstaltung/nachtflohmarkt-riesa-wt-arena-i
  n-01587-riesa?term_id=1177787
 BEGIN:VALARM

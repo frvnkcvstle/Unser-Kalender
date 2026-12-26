@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:005b66a3fece@unsere-unternehmungen
+DTSTAMP:20261226T041111Z
+DTSTART;TZID=Europe/Berlin:20270102T160000
+DTEND;TZID=Europe/Berlin:20270102T180000
+SUMMARY:FKK mit Urne
+LOCATION:Kabarett academixer\, Leipzig
+DESCRIPTION:FKK mit Urne Was würden Sie für ein Millionen-Erbe tun? Mit
+  der Urne Ihres Vaters quer durchs Land fahren? Seine Asche am FKK-Strand
+  verbuddeln? Nackt? Na dann: einsteigen! Frank aus dem Osten und Konstant
+ in aus dem Westen sind Halbbrüder – wissen aber kaum etwas voneinander
+ . Gemeinsam haben sie eigentlich nur drei Dinge: den Nachnamen Krüger\, 
+ einen toten Vater und die Aussicht auf ziemlich viel Geld. Dummerweise gi
+ bt’s das Erbe erst\, wenn Papas letzter Wille erfüllt ist.\n\n24\,00
+ –30\,00 €\n\nhttps://rausgegangen.de/events/fkk-mit-urne-54/
+URL:https://rausgegangen.de/events/fkk-mit-urne-54/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

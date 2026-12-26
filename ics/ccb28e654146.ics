@@ -21,13 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ccb28e654146@unsere-unternehmungen
-DTSTAMP:20261225T041901Z
+DTSTAMP:20261226T041111Z
 DTSTART;TZID=Europe/Berlin:20270116T093000
 DTEND;TZID=Europe/Berlin:20270116T113000
 SUMMARY:Tag der offenen Tür
 LOCATION:Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/tag-der-offenen-tur-36
- 9/
+DESCRIPTION:Tag der offenen Tür\, bei der die Schule vorgestellt wird. B
+ ei uns kannst du von 09:30 - 14:30 Uhr spannende Experimente durchführen
+  und die Welt der Naturwissenschaften kennen lernen.\n\nfrei\n\nhttps://r
+ ausgegangen.de/events/tag-der-offenen-tur-369/
 URL:https://rausgegangen.de/events/tag-der-offenen-tur-369/
 BEGIN:VALARM
 ACTION:DISPLAY

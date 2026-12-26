@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cba1ebc8c78b@unsere-unternehmungen
-DTSTAMP:20261225T041901Z
+DTSTAMP:20261226T041111Z
 DTSTART;TZID=Europe/Berlin:20270102T183000
 DTEND;TZID=Europe/Berlin:20270102T203000
 SUMMARY:Der 60. Geburtstag\, oder: Dinner für vier statt fünf
@@ -32,9 +32,9 @@ DESCRIPTION:Alle kennen ihren 90. Geburtstag\, an dem der alte Butler die
  hren zeigten die Eumeniden\, damals auch schon leicht ägyptologisch ange
  haucht\, in Eric Jattkes Dinner for one: Wie alles begann Miss Sophies 20
  .\, 30. und 40. Geburtstag. Diesmal sehen Sie ein Dinner für vier statt 
- fünf zu ihrem 60. Ehrentag.\n\nhttps://www.leipzig.de/kultur-und-freizei
- t/veranstaltungen/eventsingle/event/der-60-geburtstag-oder-dinner-fuer-vi
- er-statt-fuenf-20270102-6
+ fünf zu ihrem 60. Ehrentag.\n\n15\,00–20\,00 €\n\nhttps://www.leipzi
+ g.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/der-60-geburts
+ tag-oder-dinner-fuer-vier-statt-fuenf-20270102-6
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/der-60-geburtstag-oder-dinner-fuer-vier-statt-fuenf-20270102-6
 BEGIN:VALARM

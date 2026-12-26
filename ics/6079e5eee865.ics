@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6079e5eee865@unsere-unternehmungen
-DTSTAMP:20261225T041901Z
+DTSTAMP:20261226T041111Z
 DTSTART;TZID=Europe/Berlin:20270116T140000
 DTEND;TZID=Europe/Berlin:20270116T160000
 SUMMARY:vibe:ost Flohmarkt & RAVE
 LOCATION:KRAFTVERKEHR Chemnitz\, Chemnitz
-DESCRIPTION:5\,90–26\,04 €\n\nhttps://rausgegangen.de/events/vibeost-
- 0/
+DESCRIPTION:vibe:ost kommt in den KRAFTVERKEHR Chemnitz! Wir laden euch t
+ agsüber zum Flohmarkt und Nachts zum Rave ein. Das Flohmarkt Programm un
+ d Rave Line Up werden am Wochenende veröffentlicht\, dann startet auch d
+ er Vorverkauf! Folgt unserer Seite für weitere Infos: https://www.instag
+ ram.com/vibeost.events/ Hier könnt ihr einen Stand anmelden: https://www
+ .kraftverkehr-chemnitz.de/vibe-ost-flohmarkt#standanmeldung\n\n5\,90–26
+ \,04 €\n\nhttps://rausgegangen.de/events/vibeost-0/
 URL:https://rausgegangen.de/events/vibeost-0/
 BEGIN:VALARM
 ACTION:DISPLAY

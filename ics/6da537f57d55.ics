@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6da537f57d55@unsere-unternehmungen
-DTSTAMP:20261225T041901Z
+DTSTAMP:20261226T041111Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:ANTIK- und FLOHMARKT // MESSEHALLEN // HALLE-SAALE
 LOCATION:Herzog Märkte (seit 1998) (überdacht)\, Halle (Saale)
-DESCRIPTION:https://www.marktcom.de/veranstaltung/antik-und-flohmarkt-mes
- sehallen-halle-saale-in-06116-halle-saale-bruckdorf?term_id=1178677
+DESCRIPTION:Auf der Messe in Halle findet einmal im Monat für ein Wochen
+ ende der Antik-und Flohmarkt statt\, welcher mit mehr als 200 Ausstellern
+  als der größte in Sachsen-Anhalt gilt. Veranstaltungsort sind bereits 
+ seit 15 Jahren die Hallen der Messe. Die genaue Adresse lautet: "Messestr
+ aße 10"\, 6116 Halle (Saale). Geöffnet hat der Markt immer Samstag´s u
+ nd in den Wintermonaten auch am Sonntag von 09:00 bis 15:00 Uhr. Ein Haup
+ taugenmerk des Marktes liegt natürlich auf Antiquitäten.\n\nhttps://www
+ .marktcom.de/veranstaltung/antik-und-flohmarkt-messehallen-halle-saale-in
+ -06116-halle-saale-bruckdorf?term_id=1178677
 URL:https://www.marktcom.de/veranstaltung/antik-und-flohmarkt-messehallen
  -halle-saale-in-06116-halle-saale-bruckdorf?term_id=1178677
 BEGIN:VALARM

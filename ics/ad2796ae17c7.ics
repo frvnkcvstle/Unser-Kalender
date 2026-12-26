@@ -21,13 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ad2796ae17c7@unsere-unternehmungen
-DTSTAMP:20261225T041901Z
+DTSTAMP:20261226T041111Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:GLOBUS Isserstedt
 LOCATION:Lampert Projekt GmbH (Freigelände)\, Jena
-DESCRIPTION:https://www.marktcom.de/veranstaltung/globus-isserstedt-07751
- -jena-isserstedt?term_id=1179866
+DESCRIPTION:direkt an der B 7 Jena Richtung Weimar überwiegend Altware +
+  zusätzlich einige Plätze für Neuwaren Standmieten: - für Trödel / A
+ ltware: pro lfdm. 9\,00 € / oder pauschal 4 lfdm. 27\,00 € oder pausc
+ hal 10 lfdm. 60\,00 € - für Neuware pro lfdm.: 10\,00 € / ab 6 lfdm.
+ \n\nhttps://www.marktcom.de/veranstaltung/globus-isserstedt-07751-jena-is
+ serstedt?term_id=1179866
 URL:https://www.marktcom.de/veranstaltung/globus-isserstedt-07751-jena-is
  serstedt?term_id=1179866
 BEGIN:VALARM

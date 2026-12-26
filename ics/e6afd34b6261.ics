@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e6afd34b6261@unsere-unternehmungen
+DTSTAMP:20261226T041111Z
+DTSTART;TZID=Europe/Berlin:20261226T203000
+DTEND;TZID=Europe/Berlin:20261226T223000
+SUMMARY:Gruseltour Leipzig
+LOCATION:Augustusplatz\, Leipzig
+DESCRIPTION:Erlebe eine außergewöhnliche und besondere Stadtführung in
+  Leipzig bei Nacht! Wenn du dich traust\, dann lass dich von uns in eine 
+ Welt voller gruseliger Legenden\, unheimlicher Geheimnisse aus der Vergan
+ genheit und Furcht einflößender Begebenheiten entführen! Erfahre unter
+  anderem\, warum Leipzig ein begehrtes Ziel für Geistergläubige war\, e
+ msige Totengräber Menschen bei lebendigen Leibe begraben haben und Leipz
+ iger Angst vor Vampiren hatten.\n\n14\,00–16\,00 €\n\nhttps://www.lei
+ pzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/gruseltour-
+ leipzig-0b0bc81d0f0a80720f3979e101ad7b28
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/gruseltour-leipzig-0b0bc81d0f0a80720f3979e101ad7b28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
