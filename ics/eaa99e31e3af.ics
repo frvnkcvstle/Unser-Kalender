@@ -21,13 +21,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eaa99e31e3af@unsere-unternehmungen
-DTSTAMP:20261226T041111Z
+DTSTAMP:20261227T041620Z
 DTSTART;TZID=Europe/Berlin:20261227T100000
 DTEND;TZID=Europe/Berlin:20261227T120000
 SUMMARY:Dresdner Weihnachts-Circus - Vormittags-Show 10:00 Uhr
 LOCATION:Dresdner Weihnachts-Circus\, Dresden
-DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/dresdner-
- weihnachts-circus-vormittags-show-1000-uhr-1/
+DESCRIPTION:Balkon Loge- 8 Polsterstühle mit freier Platzwahl in der Ba
+ lkon-Loge- ebenerdige Platzierung innerhalb der Balkon-Loge - Nur gesamt 
+ buchbarSchoßkinder Schoßkind bis einschl. 2 Jahre > kein eigener Sitzpl
+ atz.\n\nkeine Preisangabe\n\nhttps://rausgegangen.de/events/dresdner-weih
+ nachts-circus-vormittags-show-1000-uhr-1/
 URL:https://rausgegangen.de/events/dresdner-weihnachts-circus-vormittags-
  show-1000-uhr-1/
 BEGIN:VALARM

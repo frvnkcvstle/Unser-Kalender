@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:61b0669d4c06@unsere-unternehmungen
-DTSTAMP:20261226T041111Z
+DTSTAMP:20261227T041620Z
 DTSTART;TZID=Europe/Berlin:20261227T140000
 DTEND;TZID=Europe/Berlin:20261227T160000
 SUMMARY:"Stars & Glamour" - Sonntagsspecial
 LOCATION:Carte Blanche Theater\, Dresden
-DESCRIPTION:35\,00–47\,00 €\n\nhttps://rausgegangen.de/events/stars-g
- lamour-travestie-revue-95/
+DESCRIPTION:Vorhang auf für „Stars & Glamour” Der rote Teppich wird 
+ ausgerollt - unzählige Kristalle\, schwindelerregende Eleganz und pure E
+ xtravaganz: „Stars & Glamour” entführt Sie in die glanzvolle Welt de
+ r großen Filmikonen und unvergesslichen Stars. Mit einer einzigartigen M
+ ischung aus Travestie\, Musik und fesselndem Entertainment wird die Bühn
+ e zur Leinwand für Ihre Träume. Ein Abend im Stil der großen Hollywood
+ -Legenden.\n\n35\,00–47\,00 €\n\nhttps://rausgegangen.de/events/stars
+ -glamour-travestie-revue-95/
 URL:https://rausgegangen.de/events/stars-glamour-travestie-revue-95/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:df3e6d46e098@unsere-unternehmungen
+DTSTAMP:20261227T041620Z
+DTSTART;TZID=Europe/Berlin:20270106T193000
+DTEND;TZID=Europe/Berlin:20270106T213000
+SUMMARY:Gunter Böhnke & Steps - Mir Saggsn gehn nich under
+LOCATION:academixer\, Leipzig
+DESCRIPTION:MIR SAGGSN GEHN NICH UNDER - na und? Wer hat denn das Gegente
+ il behauptet? – Alle! Und immer wieder. Der Sachse sollte soo klein gem
+ acht werden wie sein Besitz an Land und Leuten nach dem Wiener Kongress v
+ on 1815. Aber 200 Jahre später ist der Sachse immer noch da. Und geniale
+ r denn je. Die sächsische Geniedichte ist die größte in der EU. Der Sa
+ chse ist allgegenwärtig. Ob als Erfinder\, Dichter oder Skispringer. Und
+  das stößt nicht nur auf Gegenliebe.\n\nhttps://www.leipzig.de/kultur-u
+ nd-freizeit/veranstaltungen/eventsingle/event/gunter-boehnke-steps-mir-sa
+ ggsn-gehn-nich-under
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/gunter-boehnke-steps-mir-saggsn-gehn-nich-under
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
