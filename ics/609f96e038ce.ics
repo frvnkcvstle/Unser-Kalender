@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:609f96e038ce@unsere-unternehmungen
+DTSTAMP:20261228T042315Z
+DTSTART;TZID=Europe/Berlin:20270107T150000
+DTEND;TZID=Europe/Berlin:20270107T170000
+SUMMARY:Hidden Places in der Deutschen Nationalbibliothek
+LOCATION:Deutsche Nationalbibliothek\, Leipzig
+DESCRIPTION:Was gibt es Spannenderes als einen Blick hinter die Kulissen?
+  Mit über 600 Räumen ist die Deutsche Nationalbibliothek in Leipzig ein
+  Eldorado an einzigartigen Orten und Geschichten. Der Rundgang bietet ein
+ en Blick hinter die ein oder andere sonst verschlossene Tür in einer der
+  größten Bibliotheken des Landes.\n\nhttps://www.leipzig.de/kultur-und-
+ freizeit/veranstaltungen/eventsingle/event/hidden-places-in-der-deutschen
+ -nationalbibliothek-3-20270107-2
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/hidden-places-in-der-deutschen-nationalbibliothek-3-20270107-2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

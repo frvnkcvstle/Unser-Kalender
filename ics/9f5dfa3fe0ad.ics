@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9f5dfa3fe0ad@unsere-unternehmungen
+DTSTAMP:20261228T042315Z
+DTSTART;TZID=Europe/Berlin:20270107T193000
+DTEND;TZID=Europe/Berlin:20270107T213000
+SUMMARY:Dr. Mark Benecke - Insekten auf Leichen
+LOCATION:Kongresshalle am Zoo Leipzig\, Leipzig
+DESCRIPTION:DR. MARK BENECKE - Fälle am Rande des Möglichen Am Rand lie
+ gen die Fälle\, die selbst den Kolleg*innen von Mark Benecke zu schräg 
+ werden: Unfall oder Mord? Kann man Menschen mit Körperteilen töten? Hat
+  ein Mann\, der mit Waffen handelt und ein Bordell betreibt\, dieses eine
+  Mal wirklich nicht auf den nun toten Mann in seiner Bar geschossen? Kön
+ nen Polizisten Spuren so fälschen\, dass genau derjenige\, der als letzt
+ er mit der nun toten Frau gesehen wurde\, zu Unrecht in Verdacht …\n\nh
+ ttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/eve
+ nt/dr-mark-benecke-insekten-auf-leichen
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/dr-mark-benecke-insekten-auf-leichen
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

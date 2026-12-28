@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:00cf3b6c900c@unsere-unternehmungen
+DTSTAMP:20261228T042315Z
+DTSTART;TZID=Europe/Berlin:20270107T163000
+DTEND;TZID=Europe/Berlin:20270107T183000
+SUMMARY:Hakuna Matata - Die einzigartige große Kindermusical-Gala
+LOCATION:Haus Leipzig\, Leipzig
+DESCRIPTION:Eine zauberhafte Reise durch die bunte Welt der Musicals\, de
+ n bekanntesten Disney-Filmen\, sowie den beliebtesten Kinderfilmen-und Se
+ rien. Die Kindermusical-Gala „Hakuna Matata“ verspricht eine zauberha
+ fte Reise durch die bunte Welt der Musicals\, den bekanntesten Disney-Fil
+ men\, sowie den beliebtesten Kinderfilmen-und Serien und berührt die Her
+ zen aller Generationen.\n\nhttps://www.leipzig.de/kultur-und-freizeit/ver
+ anstaltungen/eventsingle/event/hakuna-matata-die-einzigartige-grosse-kind
+ ermusical-gala
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/hakuna-matata-die-einzigartige-grosse-kindermusical-gala
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
