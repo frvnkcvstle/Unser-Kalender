@@ -21,14 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:da04f55400d3@unsere-unternehmungen
-DTSTAMP:20261228T042315Z
+DTSTAMP:20261229T052157Z
 DTSTART;TZID=Europe/Berlin:20270119T090000
 DTEND;TZID=Europe/Berlin:20270119T110000
 SUMMARY:KarriereStart 2027 – Messe für Bildung\, Job und Gründung in 
  Sachsen
 LOCATION:Messe Dresden\, Dresden
-DESCRIPTION:keine Preisangabe\n\nhttps://rausgegangen.de/events/karrieres
- tart-2027-messe-fur-bildung-job-und-grundung-in-sac-0/
+DESCRIPTION:KarriereStart 2027 ist eine Fachmesse\, die von Freitag bis S
+ onntag in Dresden zahlreiche Themen rund um Bildung\, Beruf und Unternehm
+ ensgründung unter einem Dach vereint. Sie richtet sich an ein vielseitig
+ es Publikum – von Schüler:innen über Studierende bis hin zu Berufsein
+ steiger:innen\, erfahrenen Fachkräften und Menschen\, die einen beruflic
+ hen Neustart planen.\n\nkeine Preisangabe\n\nhttps://rausgegangen.de/even
+ ts/karrierestart-2027-messe-fur-bildung-job-und-grundung-in-sac-0/
 URL:https://rausgegangen.de/events/karrierestart-2027-messe-fur-bildung-j
  ob-und-grundung-in-sac-0/
 BEGIN:VALARM

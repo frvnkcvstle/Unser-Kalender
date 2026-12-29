@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b5cd4ecdb2f6@unsere-unternehmungen
+DTSTAMP:20261229T052157Z
+DTSTART;TZID=Europe/Berlin:20270108T170000
+DTEND;TZID=Europe/Berlin:20270108T190000
+SUMMARY:Taschenlampenführung - Museum bei Nacht!
+LOCATION:Museum für Druckkunst\, Leipzig
+DESCRIPTION:Was passiert\, wenn im Museum die Lichter ausgeschaltet werde
+ n? Fangen die Druckmaschinen dann an zu tanzen? Mit Taschenlampen ausger
+ üstet folgen wir den Geräuschen und lösen kleine Rätsel\n\nhttps://ww
+ w.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/tasche
+ nlampenfuehrung-museum-bei-nacht-20270108
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/taschenlampenfuehrung-museum-bei-nacht-20270108
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

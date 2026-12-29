@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9faef8c09c44@unsere-unternehmungen
+DTSTAMP:20261229T052157Z
+DTSTART;TZID=Europe/Berlin:20270108T200000
+DTEND;TZID=Europe/Berlin:20270108T220000
+SUMMARY:Improvisationstheater mit „SCHLICHT & ergreifend“
+LOCATION:Haus Steinstraße\, Leipzig
+DESCRIPTION:Ob schnelle Games\, ein langes Format oder Teamwork mit ander
+ en Leipziger Improgruppen: Bei den Auftritten von SCHLICHT & ergreifend i
+ m Haus Steinstraße wird Improvisationstheater vom Feinsten gespielt. Vom
+  aufregenden Abenteuer über eine romantische Lovestory bis hin zum tiefb
+ erührenden Drama kann alles dabei sein.\n\nhttps://www.leipzig.de/kultur
+ -und-freizeit/veranstaltungen/eventsingle/event/improvisationstheater-mit
+ -schlicht-ergreifend
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/improvisationstheater-mit-schlicht-ergreifend
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

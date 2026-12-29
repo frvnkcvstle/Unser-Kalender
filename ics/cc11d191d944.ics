@@ -21,15 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cc11d191d944@unsere-unternehmungen
-DTSTAMP:20261228T042315Z
+DTSTAMP:20261229T052157Z
 DTSTART;TZID=Europe/Berlin:20261229T140000
 DTEND;TZID=Europe/Berlin:20261229T160000
 SUMMARY:«Красавица и Чудовище» Премьера в Л
  ейпциге! "Die Schöne und das Biest" Theater - Premiere in Leipzig
  !
 LOCATION:Puppentheater Buratino\, Leipzig
-DESCRIPTION:15\,00 €\n\nhttps://rausgegangen.de/events/die-schone-und-d
- as-biest-theater-premiere-in-leipzig-1/
+DESCRIPTION:Das Buratino Theater lädt Sie zur lang erwarteten Premiere d
+ es Stücks "Die Schöne und das Biest" ein – eine magische Geschichte 
+ über Liebe\, die keine Grenzen kennt\, über wahre Schönheit\, die sich
+  nicht am Aussehen messen lässt\, und über Gefühle\, die selbst das sc
+ hwierigste Schicksal verändern können.\n\n15\,00 €\n\nhttps://rausgeg
+ angen.de/events/die-schone-und-das-biest-theater-premiere-in-leipzig-1/
 URL:https://rausgegangen.de/events/die-schone-und-das-biest-theater-premi
  ere-in-leipzig-1/
 BEGIN:VALARM

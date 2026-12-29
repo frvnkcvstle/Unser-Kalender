@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:41eefa616fd0@unsere-unternehmungen
-DTSTAMP:20261228T042315Z
+DTSTAMP:20261229T052157Z
 DTSTART;TZID=Europe/Berlin:20270101T110000
 DTEND;TZID=Europe/Berlin:20270101T130000
 SUMMARY:Ausstellung „Life_Ticker. Bildpublizistik im 20. Jahrhundert“
 LOCATION:Kunsthalle Erfurt\, Erfurt
-DESCRIPTION:Kasse vor Ort\n\nhttps://rausgegangen.de/events/ausstellung-l
- ife-ticker-bildpublizistik-im-20-jahrhundert-28/
+DESCRIPTION:Vom 29. November 2026 bis 21. Februar 2027 zeigt die Kunsthal
+ le Erfurt die Ausstellung „Life_Ticker. Bildpublizistik im 20. Jahrhund
+ ert“. Life_Ticker lädt zu einer ebenso dichten wie faszinierenden Reis
+ e durch 100 Jahre Fotografie und Bildjournalismus ein. Seit den 1920er-Ja
+ hren prägen fotografische Bilder unseren Blick auf die Welt – verbreit
+ et durch Zeitschriften und Massenmedien\, die zugleich Arbeitsgrundlage u
+ nd Bühne für Fotografinnen und Fotografen waren.\n\nKasse vor Ort\n\nht
+ tps://rausgegangen.de/events/ausstellung-life-ticker-bildpublizistik-im-2
+ 0-jahrhundert-28/
 URL:https://rausgegangen.de/events/ausstellung-life-ticker-bildpublizisti
  k-im-20-jahrhundert-28/
 BEGIN:VALARM

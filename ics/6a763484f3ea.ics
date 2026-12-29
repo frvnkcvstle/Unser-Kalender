@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6a763484f3ea@unsere-unternehmungen
+DTSTAMP:20261229T052157Z
+DTSTART;TZID=Europe/Berlin:20261229T170000
+DTEND;TZID=Europe/Berlin:20261229T190000
+SUMMARY:Offene Zweierbeziehung - Komödie von Franca Rame/Dario Fo - Eine
+  Inszenierung des TheaterPACK
+LOCATION:Laden auf Zeit\, Leipzig
+DESCRIPTION:Giovanni verkündet Ehefrau Antonia seine Ambitionen\, ihre B
+ eziehung offener zu gestalten. Also: für ihn offen\, mit wechselnden Ges
+ chlechtspartnerinnen und so. Die Gattin findet das nicht lustig\, sucht e
+ rst sehr häufig den Tod\, dann aber als bessere Alternative sich selbst 
+ einen Liebhaber. Das hat Giovanni nun auch nicht gewollt ... So wird aus 
+ einer Farce eine Tragikomödie\, denn nur wahres Elend ist wirklich komis
+ ch. mit: Katja A.\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstal
+ tungen/eventsingle/event/offene-zweierbeziehung-komoedie-von-franca-ramed
+ ario-fo-eine-inszenierung-des-theaterpack-1
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/offene-zweierbeziehung-komoedie-von-franca-ramedario-fo-eine-insz
+ enierung-des-theaterpack-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

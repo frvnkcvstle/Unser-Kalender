@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0035ee5c9281@unsere-unternehmungen
-DTSTAMP:20261228T042315Z
+DTSTAMP:20261229T052157Z
 DTSTART;TZID=Europe/Berlin:20261229T110000
 DTEND;TZID=Europe/Berlin:20261229T130000
 SUMMARY:Der Maulwurf und die Sterne (ab 3 J.)
 LOCATION:Theater Waidspeicher\, Erfurt
-DESCRIPTION:4\,00–11\,00 €\n\nhttps://rausgegangen.de/events/der-maul
- wurf-und-die-sterne-ab-3-j-51/
+DESCRIPTION:Der Maulwurf und die Sterne nach dem Kinderbuch von Britta Te
+ ckentrup | Uraufführung Puppentheater ab 3 Jahre | Dauer: 40 Minuten Reg
+ ie: Julia Sontag Bühne\, Kostüme und Puppen: Betty Wirtz Komposition un
+ d Sound: Katharina Lattke Es spielen: Karoline Vogel\, Maurice Voß Eine 
+ Geschichte von Hell und Dunkel\, von Sternen und Gefunkel Tief unter der 
+ Erde hat der kleine Maulwurf sein Zuhause. Doch allein so im Dunkeln ist 
+ er manchmal ganz schön einsam.\n\n4\,00–11\,00 €\n\nhttps://rausgega
+ ngen.de/events/der-maulwurf-und-die-sterne-ab-3-j-51/
 URL:https://rausgegangen.de/events/der-maulwurf-und-die-sterne-ab-3-j-51/
 BEGIN:VALARM
 ACTION:DISPLAY
