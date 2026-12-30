@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9920b2c6e8bb@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270110T110000
+DTEND;TZID=Europe/Berlin:20270110T130000
+SUMMARY:Highlights der Leipziger Stadtgeschichte
+LOCATION:Stadtgeschichtliches Museum / Altes Rathaus\, Leipzig
+DESCRIPTION:Als ein Wahrzeichen der Stadt dominiert der Renaissancebau de
+ s Alten Rathauses direkt am Markt. Von den Resten alter Gefängniszellen 
+ im Keller über die historischen Räume des Hauptgeschosses bis zur Turmk
+ ugel verkörpert das Haus durch und durch Leipziger Stadtgeschichte – i
+ st damit selbst wertvollstes Museumsobjekt. Hinter der Fassade werden auf
+  drei Etagen hunderte Objekte und tausende Geschichten in der Ausstellung
+  des Museums vorgestellt.\n\nhttps://www.leipzig.de/kultur-und-freizeit/v
+ eranstaltungen/eventsingle/event/highlights-der-leipziger-stadtgeschichte
+ -20270110
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/highlights-der-leipziger-stadtgeschichte-20270110
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

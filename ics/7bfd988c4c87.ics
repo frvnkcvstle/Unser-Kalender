@@ -21,12 +21,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7bfd988c4c87@unsere-unternehmungen
-DTSTAMP:20261229T052157Z
+DTSTAMP:20261230T041741Z
 DTSTART;TZID=Europe/Berlin:20261230T200000
 DTEND;TZID=Europe/Berlin:20261230T220000
 SUMMARY:Staubfrau (DE)
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:17\,00 €\n\nhttps://rausgegangen.de/events/staubfrau-de-19/
+DESCRIPTION:https://rausgegangen.de/events/staubfrau-de-19/
 URL:https://rausgegangen.de/events/staubfrau-de-19/
 BEGIN:VALARM
 ACTION:DISPLAY

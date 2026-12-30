@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3a0581f8bd83@unsere-unternehmungen
-DTSTAMP:20261229T052157Z
+DTSTAMP:20261230T041741Z
 DTSTART;TZID=Europe/Berlin:20261230T180000
 DTEND;TZID=Europe/Berlin:20261230T200000
 SUMMARY:Hallen\, Höfe\, Terrassen – Die besondere Architektur des MdbK
 LOCATION:Museum der bildenden Künste Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/hallen-hofe-terrassen-
- die-besondere-architektur-des-mdbk-1/
+DESCRIPTION:Architektur Führung durch das Haus mit Ulrike Brinkmann Die 
+ Architektur des Mdbk: Der gläserne Kubus nach Plänen der Berliner Archi
+ tekten Hufnagel / Pütz / Rafaelian überragt mit seiner Höhe von 36 m d
+ ie umgebende Bebauung. Bereits von außen sichtbar sind die Höfe und Ter
+ rassen\, die das Museum zur Stadt hin öffnen und das Prinzip der Leipzig
+ er Passagen aufgreifen.\n\nfrei\n\nhttps://rausgegangen.de/events/hallen-
+ hofe-terrassen-die-besondere-architektur-des-mdbk-1/
 URL:https://rausgegangen.de/events/hallen-hofe-terrassen-die-besondere-ar
  chitektur-des-mdbk-1/
 BEGIN:VALARM

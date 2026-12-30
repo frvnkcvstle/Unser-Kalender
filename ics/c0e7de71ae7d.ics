@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c0e7de71ae7d@unsere-unternehmungen
-DTSTAMP:20261229T052157Z
+DTSTAMP:20261230T041741Z
 DTSTART;TZID=Europe/Berlin:20270107T193000
 DTEND;TZID=Europe/Berlin:20270107T213000
 SUMMARY:Die Jungfrau von Orleans
@@ -30,9 +30,9 @@ DESCRIPTION:Die Jungfrau von Orleans von Friedrich Schiller Regie: Nuran
  David Calis Inmitten der Wirren des 100-jährigen Krieges zwischen Englan
  d und Frankreich wächst eine junge Frau auf. In Erscheinungen ist ihr ei
  ne heilige Mission aufgegeben worden\, der sie bedingungslos folgt: Sie s
- oll die Engländer aus Frankreich vertreiben.\n\nhttps://www.leipzig.de/k
- ultur-und-freizeit/veranstaltungen/eventsingle/event/die-jungfrau-von-orl
- eans
+ oll die Engländer aus Frankreich vertreiben.\n\nAbgesagt\n\nhttps://www.
+ leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/die-jung
+ frau-von-orleans
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/die-jungfrau-von-orleans
 BEGIN:VALARM

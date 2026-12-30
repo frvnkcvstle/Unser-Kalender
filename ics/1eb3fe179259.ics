@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1eb3fe179259@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270109T190000
+DTEND;TZID=Europe/Berlin:20270109T210000
+SUMMARY:Wine & Paint Event
+LOCATION:Me and All Hotel Leipzig\, Leipzig
+DESCRIPTION:Wine & Paint bekommt ein neues Zuhause mitten in Leipzig. Fre
+ ut euch auf einen kreativen Abend in einer brandneuen\, besonderen Locati
+ on – mit guter Musik\, Drinks und entspannter Atmosphäre. Egal ob mit 
+ Freunden\, als Date\, mit Kollegen oder einfach für euch selbst: Bei Win
+ e & Paint geht es nicht darum\, perfekt malen zu können\, sondern gemein
+ sam eine gute Zeit zu haben und kreativ zu werden.\n\nhttps://www.leipzig
+ .de/kultur-und-freizeit/veranstaltungen/eventsingle/event/wine-paint-even
+ t-1
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/wine-paint-event-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

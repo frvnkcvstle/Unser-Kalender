@@ -21,14 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1ba0e88bd6fb@unsere-unternehmungen
-DTSTAMP:20261229T052157Z
+DTSTAMP:20261230T041741Z
 DTSTART;TZID=Europe/Berlin:20261230T100000
 DTEND;TZID=Europe/Berlin:20261230T120000
 SUMMARY:Ich-wünschte-ich-hätte… – Meditations-Retreat über den Sin
  n des Lebens
 LOCATION:Kadampa Meditationszentrum Dresden e.V\, Dresden
-DESCRIPTION:25\,00 €\n\nhttps://rausgegangen.de/events/ich-wunschte-ich
- -hatte-meditations-retreat-uber-den-sinn-des-0/
+DESCRIPTION:Ich-wünschte-ich-hätte… – Meditations-Retreat über den
+  Sinn des Lebens Die Zeit\, wenn ein Jahr zu Ende geht und ein neues begi
+ nnt\, ist für viele Menschen eine Zeit des Nachdenkens und der Reflexion
+ . Und irgendwann endet für uns alle nicht nur das Jahr\, sondern das Leb
+ en. Die anfängliche Ausrichtung des Lamrim bietet Meditationen\, die uns
+  darauf vorbereiten und uns helfen\, tief über den Sinn unseres Lebens n
+ achzudenken\, zu meditieren und zu diskutieren.\n\n25\,00 €\n\nhttps://
+ rausgegangen.de/events/ich-wunschte-ich-hatte-meditations-retreat-uber-de
+ n-sinn-des-0/
 URL:https://rausgegangen.de/events/ich-wunschte-ich-hatte-meditations-ret
  reat-uber-den-sinn-des-0/
 BEGIN:VALARM

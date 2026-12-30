@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f228466d5390@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270109T130000
+DTEND;TZID=Europe/Berlin:20270109T150000
+SUMMARY:Little Winter Gathering
+LOCATION:Cafe Fenchel Amadeus\, Leipzig
+DESCRIPTION:Der Dezember war viel zu schnell vorbei\, also holen wir die 
+ Gemütlichkeit im Januar nach! Bei unserem Little Winter Gathering erwart
+ en euch Slow House & Disco vom DJ\, Glühwein\, alkoholfreier Punsch\, he
+ iße vegane Waffeln und ein Wunschbaum für eure Wünsche für 2027. Quas
+ i ein kleiner Wintermarkt im Außenbereich unseres Cafés. Zum Aufwärmen
+  geht es dann nach drinnen Für jede verkaufte Waffel spenden wir 50 Cent
+  an den Tierschutzverein unseres Hundes Fenchel Amadeus.\n\nfrei\n\nhttps
+ ://rausgegangen.de/events/cozy-winter-gathering-0/
+URL:https://rausgegangen.de/events/cozy-winter-gathering-0/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e9b68b6b7786@unsere-unternehmungen
-DTSTAMP:20261229T052157Z
+DTSTAMP:20261230T041741Z
 DTSTART;TZID=Europe/Berlin:20261230T170000
 DTEND;TZID=Europe/Berlin:20261230T190000
 SUMMARY:Stille Stunde "Wie geht's"
 LOCATION:Deutsches Hygiene-Museum\, Dresden
-DESCRIPTION:6\,00–6\,00 €\n\nhttps://rausgegangen.de/events/stille-st
- unde-wie-gehts-0/
+DESCRIPTION:Viele Menschen verzichten auf den Besuch von Museen\, weil di
+ e Rahmenbedingungen oft als zu reizintensiv empfunden werden – sei es d
+ urch große Menschenmengen\, starke Beleuchtung\, Gerüche\, Hintergrundm
+ usik oder bestimmte Verhaltensregeln. In der „ Stillen Stunde “ passe
+ n wir diese Bedingungen so an\, dass eine ruhige und reizarme Atmosphäre
+  entsteht. Ziel ist es\, allen einen entspannten und unbeschwerten Besuch
+  zu ermöglichen.\n\n6\,00–6\,00 €\n\nhttps://rausgegangen.de/events/
+ stille-stunde-wie-gehts-0/
 URL:https://rausgegangen.de/events/stille-stunde-wie-gehts-0/
 BEGIN:VALARM
 ACTION:DISPLAY

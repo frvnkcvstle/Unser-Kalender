@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:859bb464896e@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270110T140000
+DTEND;TZID=Europe/Berlin:20270110T160000
+SUMMARY:Kuratoren-Führung: Fragen an Sokrates. Ein Gespräch über antik
+ e Porträts
+LOCATION:Antikenmuseum der Universität Leipzig\, Leipzig
+DESCRIPTION:Sokrates Fragen sind berüchtigt. Bei dieser Führung sind Si
+ e an der Reihe! Kurator und Kustos des Antikenmuseums Jörn Lang lädt Si
+ e ein\, mit ihm über antike Porträts und die Konzeption der Ausstellung
+ \n\n2\,00–4\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veran
+ staltungen/eventsingle/event/kuratoren-fuehrung-fragen-an-sokrates-ein-ge
+ spraech-ueber-antike-portraets
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/kuratoren-fuehrung-fragen-an-sokrates-ein-gespraech-ueber-antike-
+ portraets
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

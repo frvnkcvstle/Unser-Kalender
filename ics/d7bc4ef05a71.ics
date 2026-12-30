@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d7bc4ef05a71@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270110T110000
+DTEND;TZID=Europe/Berlin:20270110T130000
+SUMMARY:Der Leipziger Hauptbahnhof - die Bahnhofsführung
+LOCATION:Leipzig Details\, Leipzig
+DESCRIPTION:Mit dem imposanten Bau in einer Länge von 300 m und den 26 B
+ ahnsteigen wurde 1915 eine Kathedrale für die Eisenbahn eröffnet. Die a
+ lten Wartesäle\, der Speisensaal und der Querbahnsteig mit seiner Länge
+  von 270 m sind Zeugnisse der Eisenbahnepoche. Wo heute der Hauptbahnhof 
+ steht\, gab es vormals vier alte Bahnhöfe. Vom Dresdner Bahnhof fuhr 183
+ 9 die erste deutsche Ferneisenbahn ins 120 km entfernte Dresden.\n\nhttps
+ ://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/d
+ er-leipziger-hauptbahnhof-die-bahnhofsfuehrung-20270110
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/der-leipziger-hauptbahnhof-die-bahnhofsfuehrung-20270110
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

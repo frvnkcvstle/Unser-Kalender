@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:da9da5f84d37@unsere-unternehmungen
-DTSTAMP:20261229T052157Z
+DTSTAMP:20261230T041741Z
 DTSTART;TZID=Europe/Berlin:20261230T190000
 DTEND;TZID=Europe/Berlin:20261230T210000
 SUMMARY:Ungewöhnlich Sächsi
 LOCATION:FRESSTheater\, Chemnitz
-DESCRIPTION:64\,50–99\,40 €\n\nhttps://rausgegangen.de/events/ungewoh
- nlich-sachsi-9/
+DESCRIPTION:Komödie von Bettine Zweigler - Dauer ca. 3 StundenDie Sybil
+ le hat wieder was am Laufen. Und einen mitlaufen sowieso. Da lädt die j
+ eden im Dorf ein für die große Ankündigung. So mit handgeschöpftem
+  Papier und silberner Schrift\, so ganz vornehm! Aber keiner weiß Besche
+ id! Wo gibt's denn sowas? Sonst weiß doch bei uns jeder alles von allen.
+  Sogar die Sachen\, die man gar nicht wissen will.\n\n64\,50–99\,40 €
+ \n\nhttps://rausgegangen.de/events/ungewohnlich-sachsi-9/
 URL:https://rausgegangen.de/events/ungewohnlich-sachsi-9/
 BEGIN:VALARM
 ACTION:DISPLAY

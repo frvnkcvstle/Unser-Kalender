@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c199569be25a@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270109T200000
+DTEND;TZID=Europe/Berlin:20270109T220000
+SUMMARY:Schwanensee - United Classic Ballet
+LOCATION:Gewandhaus zu Leipzig\, Leipzig
+DESCRIPTION:Im Januar 2027 erwartet Ballettliebhaber ein kulturelles High
+ light der Extraklasse: Das United Classic Ballet bringt den zeitlosen Kla
+ ssiker „Schwanensee“ in seiner reinsten\, unverfälschten Form auf di
+ e großen Bühnen. Mit einer beeindruckenden Inszenierung\, die technisch
+ e Brillanz und tiefe Emotionalität vereint\, verspricht das Ensemble ein
+  unvergessliches Erlebnis.\n\nhttps://www.leipzig.de/kultur-und-freizeit/
+ veranstaltungen/eventsingle/event/schwanensee-united-classic-ballet
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/schwanensee-united-classic-ballet
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

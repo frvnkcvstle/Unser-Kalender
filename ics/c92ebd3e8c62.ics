@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c92ebd3e8c62@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270109T170000
+DTEND;TZID=Europe/Berlin:20270109T190000
+SUMMARY:Alles gut
+LOCATION:Theater der Jungen Welt\, Leipzig
+DESCRIPTION:Ein grüner Flur\, mit vielen Türen. Irgendwo in einem Büro
+  oder in der Schule. Fünf Erwachsene tauchen auf und beginnen mit der Ar
+ beit. Papierstapel wirbeln durch die Luft\, Türen klappen auf und zu\, K
+ affeebecher werden leer geschlürft\, und zwischendurch ruft der Chef an.
+  ALLES GUT! Doch die Aufgaben werden immer mehr und mehr und damit geht a
+ uch immer mehr schief. Was sich anfangs noch verstecken lässt\, führt z
+ u einem aberwitzigen Chaos der Überforderung.\n\nhttps://www.leipzig.de/
+ kultur-und-freizeit/veranstaltungen/eventsingle/event/alles-gut-5
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/alles-gut-5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

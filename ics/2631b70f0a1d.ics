@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2631b70f0a1d@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270109T200000
+DTEND;TZID=Europe/Berlin:20270109T220000
+SUMMARY:Das legendäre Leipziger Neujahrssingen inkl. After-Show-Party
+LOCATION:Felsenkeller\, Leipzig
+DESCRIPTION:Das legendäre LEIPZIGER NEUJAHRSSINGEN der Gastro- und Medie
+ nszene erlebt am 9. Januar 2027 seine 20. Auflage und öffnet sich mit se
+ inem Gastgeberwechsel für mehr Vielfalt auf der Bühne. Die Regionalstar
+ s und Szene-Menschen der Stadt zelebrieren live mit Leidenschaft und eine
+ m Augenzwinkern Hits\, Chartstürmer und ihre persönlichen Herzenssongs 
+ aus verschiedenen Zeitepochen.\n\nhttps://www.leipzig.de/kultur-und-freiz
+ eit/veranstaltungen/eventsingle/event/das-legendaere-leipziger-neujahrssi
+ ngen-inkl-after-show-party
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/das-legendaere-leipziger-neujahrssingen-inkl-after-show-party
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

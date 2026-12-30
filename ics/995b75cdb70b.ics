@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:995b75cdb70b@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270110T113000
+DTEND;TZID=Europe/Berlin:20270110T133000
+SUMMARY:Plagwitzer Naschmarkt
+LOCATION:Felsenkeller\, Leipzig
+DESCRIPTION:Nach dem wunderbaren Auftakt im letzten Jahr\, wird auch 2027
+  der Weihnachtsmarkt im Felsenkeller Biergarten vom Naschmarkt abgelöst.
+  Vom 8.-31. Januar verwandelt sich der Biergarten im Felsenkeller wieder 
+ in einen internationalen kulinarischen Wintermarkt\, abseits des kulinari
+ schen Mainstreams. Euch erwarten süße und herzhafte moderne Naschereien
+  aus Europa\, Korea und Japan\, aber auch Klassiker wie Baumstrietzel\, M
+ andelstand und Bratwurst sind zu finden.\n\nhttps://www.leipzig.de/kultur
+ -und-freizeit/veranstaltungen/eventsingle/event/plagwitzer-naschmarkt-202
+ 70110-10
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/plagwitzer-naschmarkt-20270110-10
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

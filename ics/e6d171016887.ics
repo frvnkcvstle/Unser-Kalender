@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e6d171016887@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270109T193000
+DTEND;TZID=Europe/Berlin:20270109T213000
+SUMMARY:Theaterturbine: Hin und Weg
+LOCATION:Moritzbastei\, Leipzig
+DESCRIPTION:Drei Improvisateur*innen treten gegeneinander an und präsent
+ ieren ihre Story. Das Publikum entscheidet: Welche Geschichte wird weiter
+ erzählt und welche muss gehen? Es kann nur eine geben! Und diese ist am 
+ Ende des Abends die Superstory! Eine aufregende Reise in fantastische Wel
+ ten\, durch aberwitzige Momente und Musik. Drei Groschen Roman\, ein aben
+ teuerlicher Western\, ein spannender Krimi oder das ganz schräge Musical
+ ? An diesem Abend ist alles möglich!\n\nhttps://www.leipzig.de/kultur-un
+ d-freizeit/veranstaltungen/eventsingle/event/theaterturbine-hin-und-weg-2
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/theaterturbine-hin-und-weg-2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

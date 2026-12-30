@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b48b421dd392@unsere-unternehmungen
-DTSTAMP:20261229T052157Z
+DTSTAMP:20261230T041741Z
 DTSTART;TZID=Europe/Berlin:20261230T110000
 DTEND;TZID=Europe/Berlin:20261230T130000
 SUMMARY:Kuscheltierzirkus (UA)
 LOCATION:tjg. theater junge generation\, Dresden
-DESCRIPTION:8\,00–16\,00 €\n\nhttps://rausgegangen.de/events/kuschelt
- ierzirkus-ua-2/
+DESCRIPTION:Liebes Publikum: Bringt alle ein eigenes Kuscheltier mit und 
+ dann hereinspaziert und mitgefiebert! Eure Kuscheltiere werden zu mutigen
+  Stars in der Zirkusmanege\, machen Zaubertricks\, verwandeln sich\, vers
+ chwinden und tauchen wieder auf\, rauschen rasant in die Tiefe\, wippen v
+ om Schleuderbrett bis in den Bühnenhimmel\, fliegen durch glühende Reif
+ en\, zeigen übermächtige Kräfte oder bewahren Ruhe und Witz in Momente
+ n der Gefahr.\n\n8\,00–16\,00 €\n\nhttps://rausgegangen.de/events/kus
+ cheltierzirkus-ua-2/
 URL:https://rausgegangen.de/events/kuscheltierzirkus-ua-2/
 BEGIN:VALARM
 ACTION:DISPLAY

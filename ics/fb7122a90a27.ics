@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fb7122a90a27@unsere-unternehmungen
+DTSTAMP:20261230T041741Z
+DTSTART;TZID=Europe/Berlin:20270109T200000
+DTEND;TZID=Europe/Berlin:20270109T220000
+SUMMARY:Matthias Jung - In Würde Eltern - Gemeinsam gelacht ist besser a
+ ls alleine...
+LOCATION:Kabarett SanftWut in der Mädler-Passage\, Leipzig
+DESCRIPTION:Matthias Jung - In Würde Eltern – Gemeinsam gelacht ist be
+ sser als alleine verzweifelt Einlass: 18 Uhr Beginn: 19 Uhr Schieben Sie 
+ Gläser automatisch vom Tischrand in die Mitte? Denken Sie oft über das 
+ Zusammenspiel von Wetter und Kleidung für andere nach? Haben Sie immer F
+ euchttücher dabei – und benutzen Sie diese auch bei Erwachsenen? Dann 
+ erst mal Glückwunsch! Sie sind Eltern. Und damit Zauberkünstler\, Alles
+ könner\, Superhelden.\n\nhttps://www.leipzig.de/kultur-und-freizeit/vera
+ nstaltungen/eventsingle/event/matthias-jung-in-wuerde-eltern-gemeinsam-ge
+ lacht-ist-besser-als-alleine
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/matthias-jung-in-wuerde-eltern-gemeinsam-gelacht-ist-besser-als-a
+ lleine
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
