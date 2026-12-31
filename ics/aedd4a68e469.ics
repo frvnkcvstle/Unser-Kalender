@@ -21,13 +21,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:aedd4a68e469@unsere-unternehmungen
-DTSTAMP:20261230T041741Z
+DTSTAMP:20261231T041814Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270518
 SUMMARY:[mehr]
 LOCATION:Veranstaltungsbüro Nolden GmbH (Freigelände)\, Leipzig
-DESCRIPTION:https://www.marktcom.de/veranstaltung/28-leipziger-bierboerse
- -in-04299-leipzig-suedost
+DESCRIPTION:Bummeln auf Deutschlands größtem mobilen Kultmarkt für Ant
+ iquitäten- & Nostalgie-Liebhaber\, Sammler\, Kunstfreunde & Retrofans Ei
+ nmal monatlich immer am letzten Wochenende werden 500 -1000 Händler*inne
+ n aus ganz Deutschland und International mit frischer Ware und Raritäten
+  aus anno dazumal erwartet. In zwei großen Messehallen mit je 5000 m² F
+ läche und auf der riesigen Freifläche von nahezu 2 Hektar Größe entst
+ eht 2 Tage lang bei jedem Wetter ein Paradies für Sammlerherzen.\n\nhttp
+ s://www.marktcom.de/veranstaltung/28-leipziger-bierboerse-in-04299-leipzi
+ g-suedost
 URL:https://www.marktcom.de/veranstaltung/28-leipziger-bierboerse-in-0429
  9-leipzig-suedost
 BEGIN:VALARM

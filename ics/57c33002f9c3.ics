@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:57c33002f9c3@unsere-unternehmungen
-DTSTAMP:20261230T041741Z
+DTSTAMP:20261231T041814Z
 DTSTART;TZID=Europe/Berlin:20270109T110000
 DTEND;TZID=Europe/Berlin:20270109T130000
 SUMMARY:Keramik bemalen – Alles außer Alltag
 LOCATION:Tirod Art Keramik\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/keramik-bemalen-alles-ausser-alltag-5
+DESCRIPTION:Keramik bemalen Alles außer Alltag Lass den Alltag hinter di
+ r und entdecke die Freude am kreativen Gestalten! In unserem liebevoll ge
+ stalteten Kreativatelier Tirod Art Keramik im Leipziger Westen erwarten d
+ ich eine entspannte Atmosphäre\, eine außergewöhnlich vielfältige Ker
+ amikauswahl und jede Menge Raum für eigenen Ideen.\n\nhttps://www.leipzi
+ g.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/keramik-bemale
+ n-alles-ausser-alltag-5
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/keramik-bemalen-alles-ausser-alltag-5
 BEGIN:VALARM

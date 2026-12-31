@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:184743c4a871@unsere-unternehmungen
-DTSTAMP:20261230T041741Z
+DTSTAMP:20261231T041814Z
 DTSTART;TZID=Europe/Berlin:20270121T100000
 DTEND;TZID=Europe/Berlin:20270121T120000
 SUMMARY:Großer Pflanzenverkauf - Dresden
 LOCATION:Impact Hub Dresden Standort Galerie\, Dresden
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/groer-pflanzenverkauf-
- dresden-1/
+DESCRIPTION:Der großer Pflanzenverkauf in deiner Nähe: Direkt vom Züch
+ ter\, kleine Preise\, eine große Auswahl an Pflanzenarten ! Über 80 Zim
+ merpflanzenarten ab 1\,99 € – nur für drei Tage! Vom 21 . bis 23. Ja
+ nuar verwandeln wir die Impact Hub Galerie in einen echten Urban Jungle. 
+ Entdecke über 80 verschiedene Arten an Zimmerpflanzen \, stilvolle Über
+ töpfe und praktisches Pflanzenzubehör – alles zu besonders attraktive
+ n Preisen.\n\nfrei\n\nhttps://rausgegangen.de/events/groer-pflanzenverkau
+ f-dresden-1/
 URL:https://rausgegangen.de/events/groer-pflanzenverkauf-dresden-1/
 BEGIN:VALARM
 ACTION:DISPLAY

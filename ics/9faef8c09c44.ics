@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9faef8c09c44@unsere-unternehmungen
-DTSTAMP:20261230T041741Z
+DTSTAMP:20261231T041814Z
 DTSTART;TZID=Europe/Berlin:20270108T200000
 DTEND;TZID=Europe/Berlin:20270108T220000
 SUMMARY:Improvisationstheater mit „SCHLICHT & ergreifend“
@@ -30,9 +30,9 @@ DESCRIPTION:Ob schnelle Games\, ein langes Format oder Teamwork mit ander
  en Leipziger Improgruppen: Bei den Auftritten von SCHLICHT & ergreifend i
  m Haus Steinstraße wird Improvisationstheater vom Feinsten gespielt. Vom
   aufregenden Abenteuer über eine romantische Lovestory bis hin zum tiefb
- erührenden Drama kann alles dabei sein.\n\nhttps://www.leipzig.de/kultur
- -und-freizeit/veranstaltungen/eventsingle/event/improvisationstheater-mit
- -schlicht-ergreifend
+ erührenden Drama kann alles dabei sein.\n\n6\,00–8\,00 €\n\nhttps://
+ www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/impr
+ ovisationstheater-mit-schlicht-ergreifend
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/improvisationstheater-mit-schlicht-ergreifend
 BEGIN:VALARM

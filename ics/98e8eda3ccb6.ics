@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:98e8eda3ccb6@unsere-unternehmungen
+DTSTAMP:20261231T041814Z
+DTSTART;TZID=Europe/Berlin:20270111T150000
+DTEND;TZID=Europe/Berlin:20270111T170000
+SUMMARY:Das singende klingende Bäumchen
+LOCATION:Mühlstraße 14 e.V.\, Leipzig
+DESCRIPTION:Eine wunderschöne Prinzessin\, ein verliebter Prinz und ein 
+ geheimnisvolles singendes\, klingendes Bäumchen nehmen euch mit auf eine
+  märchenhafte Reise. Wird es gelingen\, das Geheimnis um das wundersame 
+ Bäumchens zu lüften? Und schaffen sie es\, das listige Männlein zu bes
+ iegen? Es warten spannende Abenteuer\, lustige Momente und so manche Übe
+ rraschung. ?? Ein liebevoll inszeniertes Märchen voller Musik\, Fantasie
+  und magischer Augenblicke.\n\nhttps://www.leipzig.de/kultur-und-freizeit
+ /veranstaltungen/eventsingle/event/das-singende-klingende-baeumchen-20270
+ 111
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/das-singende-klingende-baeumchen-20270111
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

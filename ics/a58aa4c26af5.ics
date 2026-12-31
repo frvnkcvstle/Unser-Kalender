@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a58aa4c26af5@unsere-unternehmungen
-DTSTAMP:20261230T041741Z
+DTSTAMP:20261231T041814Z
 DTSTART;TZID=Europe/Berlin:20270108T193000
 DTEND;TZID=Europe/Berlin:20270108T213000
 SUMMARY:Traumschöff 2 - Die Chefstewardess kehrt zurück
@@ -31,9 +31,9 @@ DESCRIPTION:TRAUMSCHÖFF 2 – Die Chefstewardess kehrt zurück Willkomme
  ÖFF 2 geht die schrille Erfolgskomödie in die nächste Runde und legt e
  rneut im Kammertheater Leipzig ab. Freuen Sie sich auf ein Wiedersehen mi
  t liebgewonnenen Figuren – und auf jede Menge neue Überraschungen. Die
-  Chefstewardess ist zurück – und mit ihr das pure Chaos.\n\nhttps://ww
- w.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/traums
- choeff-2-die-chefstewardess-kehrt-zurueck-20270108
+  Chefstewardess ist zurück – und mit ihr das pure Chaos.\n\n20\,00–4
+ 2\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/traumschoeff-2-die-chefstewardess-kehrt-zurueck-20270108
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/traumschoeff-2-die-chefstewardess-kehrt-zurueck-20270108
 BEGIN:VALARM
