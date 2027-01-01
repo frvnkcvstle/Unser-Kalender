@@ -21,11 +21,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:df469ca80861@unsere-unternehmungen
-DTSTAMP:20261231T041814Z
+DTSTAMP:20270101T042118Z
 DTSTART;TZID=Europe/Berlin:20270107T200000
 DTEND;TZID=Europe/Berlin:20270107T220000
 SUMMARY:Sogno Numero Sette
-LOCATION:Theaterhaus - Probebühne\, Jena
+LOCATION:Theaterhaus Jena -Unterbühne\, Jena
 DESCRIPTION:Ein Roadtrip durch reale und imaginierte Landschaften: schmel
  -zende Gletscher\, der Amazonas\, mediterrane Inseln\, verlassene Dörfe
  r. Räume\, die sich im Wandel befinden und zugleich als Pro-jektionsfla

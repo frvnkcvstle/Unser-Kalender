@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2505d90f57b6@unsere-unternehmungen
-DTSTAMP:20261231T041814Z
+DTSTAMP:20270101T042118Z
 DTSTART;TZID=Europe/Berlin:20270109T130000
 DTEND;TZID=Europe/Berlin:20270109T150000
 SUMMARY:Führung technisches Kabinett
@@ -29,8 +29,9 @@ LOCATION:Oper Leipzig\, Leipzig
 DESCRIPTION:Entdecken Sie das Technische Kabinett der Oper Leipzig! Über
   300 historische Beleuchtungsgeräte erzählen fast 150 Jahre Theatergesc
  hichte. Nehmen Sie an einer Führung teil und erfahren Sie mehr über die
-  faszinierenden Exponate.\n\nhttps://www.leipzig.de/kultur-und-freizeit/v
- eranstaltungen/eventsingle/event/fuehrung-technisches-kabinett-7
+  faszinierenden Exponate.\n\n10\,00 €\n\nhttps://www.leipzig.de/kultur-
+ und-freizeit/veranstaltungen/eventsingle/event/fuehrung-technisches-kabin
+ ett-7
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/fuehrung-technisches-kabinett-7
 BEGIN:VALARM

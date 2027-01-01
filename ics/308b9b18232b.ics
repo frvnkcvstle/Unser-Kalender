@@ -21,11 +21,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:308b9b18232b@unsere-unternehmungen
-DTSTAMP:20261231T041814Z
+DTSTAMP:20270101T042118Z
 DTSTART;TZID=Europe/Berlin:20270123T200000
 DTEND;TZID=Europe/Berlin:20270123T220000
 SUMMARY:Music Off - the cassette revolution
-LOCATION:Theaterhaus - Probebühne\, Jena
+LOCATION:Theaterhaus Jena -Unterbühne\, Jena
 DESCRIPTION:20\,00 €\n\nhttps://rausgegangen.de/events/music-off-the-ca
  ssette-revolution-1/
 URL:https://rausgegangen.de/events/music-off-the-cassette-revolution-1/

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:199b0f07de59@unsere-unternehmungen
+DTSTAMP:20270101T042118Z
+DTSTART;TZID=Europe/Berlin:20270111T190000
+DTEND;TZID=Europe/Berlin:20270111T210000
+SUMMARY:Film des Monats: Und der Zukunft zugewandt
+LOCATION:Zeitgeschichtliches Forum\, Leipzig
+DESCRIPTION:Spielfilm\, D 2019\, 108 Min\, Regie: Bernd Bröhlich Filmvor
+ führung In der Reihe „Selbstbestimmt und verdächtig. Lebensgeschichte
+ n aus der DDR“ Eintritt frei Nach einer zehnjährigen Haftstrafe in ein
+ em sowjetischen Gulag kehrt Antonia im Jahr 1952 nach Deutschland in die 
+ DDR zurück. Ihr werden eine Wohnung und eine Arbeit zugewiesen und man k
+ ümmert sich um ihre kranke Tochter.\n\nhttps://www.leipzig.de/kultur-und
+ -freizeit/veranstaltungen/eventsingle/event/film-des-monats-und-der-zukun
+ ft-zugewandt
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/film-des-monats-und-der-zukunft-zugewandt
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
