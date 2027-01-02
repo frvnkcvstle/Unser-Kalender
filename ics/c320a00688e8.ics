@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c320a00688e8@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270102T140000
 DTEND;TZID=Europe/Berlin:20270102T160000
 SUMMARY:Highlight-Werke im MdbK
 LOCATION:Museum der bildenden Künste Leipzig\, Leipzig
-DESCRIPTION:frei\n\nhttps://rausgegangen.de/events/highlight-werke-im-mdb
- k-0/
+DESCRIPTION:Führung in der Sammlung mit Regina Kuban\n\nfrei\n\nhttps://
+ rausgegangen.de/events/highlight-werke-im-mdbk-0/
 URL:https://rausgegangen.de/events/highlight-werke-im-mdbk-0/
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,13 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:381d79ec3402@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Sparkassen- Arena
 LOCATION:Marktagentur Mörstedt (überdacht)\, Zwickau
-DESCRIPTION:https://www.marktcom.de/veranstaltung/sparkassen-arena-in-080
- 56-zwickau-schedewitz
+DESCRIPTION:Ein Muss für alle Schnäppchenjäger! Zahlreiche Händler la
+ den zum Bummeln und Stöbern ein. Eintritt: 3 €/ Erwachsene\, 1 €/ Ki
+ nder von 6-14 Jahren\n\nhttps://www.marktcom.de/veranstaltung/sparkassen-
+ arena-in-08056-zwickau-schedewitz
 URL:https://www.marktcom.de/veranstaltung/sparkassen-arena-in-08056-zwick
  au-schedewitz
 BEGIN:VALARM

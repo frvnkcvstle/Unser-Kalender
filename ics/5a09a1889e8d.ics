@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5a09a1889e8d@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270123T100000
 DTEND;TZID=Europe/Berlin:20270123T120000
 SUMMARY:Experimentierfest
 LOCATION:Verkehrsmuseum Dresden\, Dresden
-DESCRIPTION:12\,00 €\n\nhttps://rausgegangen.de/events/experimentierfes
- t-0/
+DESCRIPTION:Lust auf verblüffende Experimente und jede Menge Aha-Momente
+ ? Am 23. Januar 2027 verwandelt sich das Verkehrsmuseum in ein großes Ex
+ perimentierlabor! Hochschulen\, Unternehmen und Forschungseinrichtungen a
+ us Dresden laden Kinder\, Jugendliche und Erwachsene zum Tüfteln und Exp
+ erimentieren ein. Entdeckt spannende Mitmach-Angebote rund um Physik\, Te
+ chnik und Naturwissenschaften.\n\n12\,00 €\n\nhttps://rausgegangen.de/e
+ vents/experimentierfest-0/
 URL:https://rausgegangen.de/events/experimentierfest-0/
 BEGIN:VALARM
 ACTION:DISPLAY

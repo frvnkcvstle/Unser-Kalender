@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a669852b3750@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270102T190000
 DTEND;TZID=Europe/Berlin:20270102T210000
 SUMMARY:Das Firmafest
 LOCATION:FRESSTheater\, Chemnitz
-DESCRIPTION:64\,50–99\,40 €\n\nhttps://rausgegangen.de/events/das-fir
- mafest-34/
+DESCRIPTION:Komödie von Andreas Zweigler und Gerd Ulbricht - Dauer ca. 
+ 3 StundenDie Firma "Baumann Hoch- und Tief" hat ihr 35-jähriges Firmenj
+ ubiläum. Der Chef lädt zum Firmafest und fast alle kommen. Die nicht 
+ kommen sind selber schuld\, denn die werden als erste durchgehechelt. Abe
+ r im Laufe des Abends kommt auch der Rest noch dran. Bauarbeiter sind ja 
+ auch nicht direkt für die feine Klinge berühmt\, da geht's schonmal d
+ eftig\, derb und dreist zur Sache.\n\n64\,50–99\,40 €\n\nhttps://raus
+ gegangen.de/events/das-firmafest-34/
 URL:https://rausgegangen.de/events/das-firmafest-34/
 BEGIN:VALARM
 ACTION:DISPLAY

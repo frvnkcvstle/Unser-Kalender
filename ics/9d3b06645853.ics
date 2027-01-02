@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9d3b06645853@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270109T193000
 DTEND;TZID=Europe/Berlin:20270109T213000
 SUMMARY:Das Vermächtnis
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/das-vermaechtnis-7-20270109
+DESCRIPTION:20\,00–46\,00 €\n\nhttps://www.leipzig.de/kultur-und-frei
+ zeit/veranstaltungen/eventsingle/event/das-vermaechtnis-7-20270109
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/das-vermaechtnis-7-20270109
 BEGIN:VALARM

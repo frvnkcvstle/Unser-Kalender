@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:673f553fd6d9@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270109T150000
 DTEND;TZID=Europe/Berlin:20270109T170000
 SUMMARY:Das singende klingende Bäumchen
@@ -32,9 +32,9 @@ DESCRIPTION:Eine wunderschöne Prinzessin\, ein verliebter Prinz und ein
  Bäumchens zu lüften? Und schaffen sie es\, das listige Männlein zu bes
  iegen? Es warten spannende Abenteuer\, lustige Momente und so manche Übe
  rraschung. ?? Ein liebevoll inszeniertes Märchen voller Musik\, Fantasie
-  und magischer Augenblicke.\n\nhttps://www.leipzig.de/kultur-und-freizeit
- /veranstaltungen/eventsingle/event/das-singende-klingende-baeumchen-20270
- 109-2
+  und magischer Augenblicke.\n\n5\,00–10\,00 €\n\nhttps://www.leipzig.
+ de/kultur-und-freizeit/veranstaltungen/eventsingle/event/das-singende-kli
+ ngende-baeumchen-20270109-2
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/das-singende-klingende-baeumchen-20270109-2
 BEGIN:VALARM

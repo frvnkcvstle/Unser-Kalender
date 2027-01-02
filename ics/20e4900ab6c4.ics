@@ -21,13 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20e4900ab6c4@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270102T200000
 DTEND;TZID=Europe/Berlin:20270102T220000
 SUMMARY:Schwanensee
 LOCATION:Kulturpalast\, Dresden
-DESCRIPTION:50\,00–89\,00 €\n\nhttps://rausgegangen.de/events/schwane
- nsee-406/
+DESCRIPTION:Ein Fluch bestimmt Odettes Tagesablauf: Tagsüber ist sie ein
+  Schwan\, nachts ein Mensch. Ihre Geschichte erzählt Dir Crown Ballet in
+  seiner Fassung von Schwanensee 🧚‍♀️\n\n50\,00–89\,00 €\n\nh
+ ttps://rausgegangen.de/events/schwanensee-406/
 URL:https://rausgegangen.de/events/schwanensee-406/
 BEGIN:VALARM
 ACTION:DISPLAY

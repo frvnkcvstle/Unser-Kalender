@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9868d42ae08b@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270102T140000
 DTEND;TZID=Europe/Berlin:20270102T160000
 SUMMARY:Hausführung Oper
 LOCATION:Oper Leipzig\, Leipzig
-DESCRIPTION:10\,00 €\n\nhttps://rausgegangen.de/events/hausfuhrung-oper
- -14/
+DESCRIPTION:Hausführung Oper am 02.01.2027 in Leipzig ► Alle Infos & T
+ ickets auf Rausgegangen!\n\n10\,00 €\n\nhttps://rausgegangen.de/events/
+ hausfuhrung-oper-14/
 URL:https://rausgegangen.de/events/hausfuhrung-oper-14/
 BEGIN:VALARM
 ACTION:DISPLAY

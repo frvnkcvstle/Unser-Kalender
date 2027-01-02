@@ -21,13 +21,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9a5ad719929b@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Floh- & Antikmarkt in der Kulturweberei
 LOCATION:Schwarzmaerkte (überdacht)\, Finsterwalde
-DESCRIPTION:https://www.marktcom.de/veranstaltung/floh-antikmarkt-in-der-
- kulturweberei-in-03238-finsterwalde
+DESCRIPTION:Marktcom\, das Verzeichnis für Flohmarkt\, Termine und Freiz
+ eit\n\nhttps://www.marktcom.de/veranstaltung/floh-antikmarkt-in-der-kultu
+ rweberei-in-03238-finsterwalde
 URL:https://www.marktcom.de/veranstaltung/floh-antikmarkt-in-der-kulturwe
  berei-in-03238-finsterwalde
 BEGIN:VALARM

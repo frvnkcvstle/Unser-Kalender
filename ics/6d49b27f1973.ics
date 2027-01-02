@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6d49b27f1973@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270102T180000
 DTEND;TZID=Europe/Berlin:20270102T200000
 SUMMARY:Weihnachtsausklang mit Shades of Gospel
 LOCATION:Trinitatiskirche Dresden\, Dresden
-DESCRIPTION:19\,00 €\n\nhttps://rausgegangen.de/events/weihnachtsauskla
- ng-mit-shades-of-gospel-0/
+DESCRIPTION:Manche Melodie setzt sich im Herzen fest. Und versetzt mit nu
+ r wenigen Takten auch zwanzig Jahre alte Freundschaften wieder in Schwung
+ . Als sich im Dezember 2025 einige ehemalige Mitglieder der „Young Gosp
+ el Voices“ (nicht mehr ganz so young allerdings) wiedertrafen\, sollte 
+ es eigentlich ein gemütlicher Vorweihnachtsabend werden.\n\n19\,00 €\
+ n\nhttps://rausgegangen.de/events/weihnachtsausklang-mit-shades-of-gospel
+ -0/
 URL:https://rausgegangen.de/events/weihnachtsausklang-mit-shades-of-gospe
  l-0/
 BEGIN:VALARM

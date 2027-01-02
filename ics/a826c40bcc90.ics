@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a826c40bcc90@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270103T150000
 DTEND;TZID=Europe/Berlin:20270103T170000
 SUMMARY:My Fair Lady
 LOCATION:Musikalische Komödie\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/my-fair-lady-3
+DESCRIPTION:12\,00–61\,00 €\n\nhttps://www.leipzig.de/kultur-und-frei
+ zeit/veranstaltungen/eventsingle/event/my-fair-lady-3
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/my-fair-lady-3
 BEGIN:VALARM

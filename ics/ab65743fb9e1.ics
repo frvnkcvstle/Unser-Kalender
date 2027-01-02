@@ -21,13 +21,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ab65743fb9e1@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270103T150000
 DTEND;TZID=Europe/Berlin:20270103T170000
 SUMMARY:PETTICOAT - Das Rockabilly-Varieté
 LOCATION:Krystallpalast Varieté\, Leipzig
-DESCRIPTION:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/ev
- entsingle/event/petticoat-das-rockabilly-variete-64
+DESCRIPTION:32\,00–69\,00€\n\nhttps://www.leipzig.de/kultur-und-freiz
+ eit/veranstaltungen/eventsingle/event/petticoat-das-rockabilly-variete-64
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/petticoat-das-rockabilly-variete-64
 BEGIN:VALARM

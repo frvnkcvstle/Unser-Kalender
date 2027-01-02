@@ -21,13 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20d110a4f59a@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270102T200000
 DTEND;TZID=Europe/Berlin:20270102T220000
 SUMMARY:Letzte Station Torgau. Eine kalte Umarmung (UA)
 LOCATION:Schauspiel Leipzig\, Leipzig
-DESCRIPTION:https://rausgegangen.de/events/letzte-station-torgau-eine-kal
- te-umarmung-ua-10/
+DESCRIPTION:Dokumentartheaterprojekt von dura & kroesinger Regie: Regine 
+ Dura & Hans-Werner KroesingerDer Geschlossene Jugendwerkhof Torgau war Gi
+ pfelpunkt eines Systems der Zwangserziehung in der DDR. Jugendliche\, die
+  in anderen Einrichtungen der Heimerziehung als „schwer erziehbar“ od
+ er nicht anpassungsfähig auffielen\, wurden in Torgau mit erschüttern
+ der Härte diszipliniert\, meist mit lebenslangen Folgen.\n\nhttps://rau
+ sgegangen.de/events/letzte-station-torgau-eine-kalte-umarmung-ua-10/
 URL:https://rausgegangen.de/events/letzte-station-torgau-eine-kalte-umarm
  ung-ua-10/
 BEGIN:VALARM

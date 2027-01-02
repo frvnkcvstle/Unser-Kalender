@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8cc5005d5a5c@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270103T143000
 DTEND;TZID=Europe/Berlin:20270103T163000
 SUMMARY:Bastion Cleve Rundführung
 LOCATION:Schweizer Milchkuranstalt\, Magdeburg
-DESCRIPTION:15\,00 €\n\nhttps://rausgegangen.de/events/bastion-cleve-ru
- ndfuhrung-4/
+DESCRIPTION:Bastion Cleve entdecken – Führung mit Glühwein Zwischen h
+ istorischen Mauern und den Lichtern des Wintergartens gibt es einiges zu 
+ entdecken: Lernt die Bastion Cleve im Fürstenwallpark bei einer einstün
+ digen Führung näher kennen und erfahrt mehr über diesen besonderen Ort
+  mitten in Magdeburg. Danach bleibt Zeit\, den Nachmittag im Wintergarten
+  der Schweizer Milchkuranstalt ausklingen zu lassen. Ein Glühwein ist in
+  eurem Ticket bereits enthalten.\n\n15\,00 €\n\nhttps://rausgegangen.de
+ /events/bastion-cleve-rundfuhrung-4/
 URL:https://rausgegangen.de/events/bastion-cleve-rundfuhrung-4/
 BEGIN:VALARM
 ACTION:DISPLAY

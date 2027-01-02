@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Unsere Unternehmungen//DE
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:94222331787f@unsere-unternehmungen
+DTSTAMP:20270102T040942Z
+DTSTART;TZID=Europe/Berlin:20270112T193000
+DTEND;TZID=Europe/Berlin:20270112T213000
+SUMMARY:European Outdoor Film Tour 26/27 - EOFT
+LOCATION:Werk 2\, Leipzig
+DESCRIPTION:Outdoor- und Abenteuerfilme gemeinsam erleben: Seit 25 Jahren
+  ist die European Outdoor Film Tour (EOFT) der Startschuss für eure Outd
+ oor-Saison. Das Basecamp\, in dem ihr eure Outdoor-Crew treffen\, euch au
+ stauschen und Ideen für eigenen Abenteuertrips sammeln könnt.\n\nhttps:
+ //www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/eu
+ ropean-outdoor-film-tour-2627-eoft-20270112-1
+URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
+ e/event/european-outdoor-film-tour-2627-eoft-20270112-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -21,13 +21,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d5c4321dd220@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270103T160000
 DTEND;TZID=Europe/Berlin:20270103T180000
 SUMMARY:VERY LONG FILMS: SÁTÁNTANGÓ (1994)
 LOCATION:Schaubühne Lindenfels\, Leipzig
-DESCRIPTION:10\,00–12\,00 €\n\nhttps://rausgegangen.de/events/very-lo
- ng-films-satantango-0/
+DESCRIPTION:NEUE FILMREIHE VERY LONG FILMS Wir möchten uns filmhistorisc
+ h bedeutenden\, aber auch aktuellen\, gesellschaftlich relevanten Filmen 
+ mit über drei Stunden Länge widmen\, um ein besonderes Kinoerlebnis zur
+ ück in unseren gemütlichen Grünen Salon zu holen. Als Anti-Binge Watch
+ ing Event zeigen wir die Filme mit einer kurzen Pause und Einführungen. 
+ SÁTÁNTÁNGO Ein leeres Dorf in Ungarn in den letzten Jahren des Kommuni
+ smus.\n\n10\,00–12\,00 €\n\nhttps://rausgegangen.de/events/very-long-
+ films-satantango-0/
 URL:https://rausgegangen.de/events/very-long-films-satantango-0/
 BEGIN:VALARM
 ACTION:DISPLAY

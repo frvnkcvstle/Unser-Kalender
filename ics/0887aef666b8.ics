@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0887aef666b8@unsere-unternehmungen
-DTSTAMP:20270101T042118Z
+DTSTAMP:20270102T040942Z
 DTSTART;TZID=Europe/Berlin:20270110T170000
 DTEND;TZID=Europe/Berlin:20270110T190000
 SUMMARY:Figaros Hochzeit
@@ -30,9 +30,9 @@ DESCRIPTION:Mit Revolutionen kennt man sich in Leipzig ja aus. In „Figa
  ros Hochzeit“ vermischen sich Revolutionäres und Amouröses auf turbul
  ente Art an einem wahrhaft tollen Tag – im Sinne von „Tollheit“ und
   im Sinne von „Meisterwerk“. Wolfgang Amadeus Mozart und Lorenzo Da P
- onte trafen gleich mit ihrer ersten Zusammenarbeit ins Schwarze.\n\nhttps
- ://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/f
- igaros-hochzeit-3
+ onte trafen gleich mit ihrer ersten Zusammenarbeit ins Schwarze.\n\n19\,0
+ 0–106\,00 €\n\nhttps://www.leipzig.de/kultur-und-freizeit/veranstaltu
+ ngen/eventsingle/event/figaros-hochzeit-3
 URL:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingl
  e/event/figaros-hochzeit-3
 BEGIN:VALARM
